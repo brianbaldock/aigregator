@@ -20,6 +20,588 @@
  },
  "items": [
   {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-1",
+   "url": "https://aigregator.news/digests/2026-12-05.html#models-amp-releases",
+   "external_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "title": "Multiverse Computing describes compact robot model Ash",
+   "content_text": "A Hugging Face post introduces Ash as a compact physical-AI model for edge deployment. Performance claims require independent evaluation; the feed provides no benchmark details.\n\nSources: HuggingFace https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "summary": "A Hugging Face post introduces Ash as a compact physical-AI model for edge deployment. Performance claims require independent evaluation; the feed provides no benchmark details.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "models",
+    "robotics"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "HuggingFace",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-2",
+   "url": "https://aigregator.news/digests/2026-12-05.html#research",
+   "external_url": "http://arxiv.org/abs/2612.06281v1",
+   "title": "Reward-modulated learning in linear recurrent networks",
+   "content_text": "The authors analyze sparse-reward learning under a linearized REINFORCE rule and find that recurrence changes temporal correlations and the likelihood of reward. The result is a theoretical account in a simplified teacher-student setting.\n\nSources: arXiv http://arxiv.org/abs/2612.06281v1",
+   "summary": "The authors analyze sparse-reward learning under a linearized REINFORCE rule and find that recurrence changes temporal correlations and the likelihood of reward. The result is a theoretical account in a simplified teacher-student setting.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "training"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "http://arxiv.org/abs/2612.06281v1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-3",
+   "url": "https://aigregator.news/digests/2026-12-05.html#research",
+   "external_url": "http://arxiv.org/abs/2612.06322v1",
+   "title": "Agentic Geometric Perception",
+   "content_text": "The paper explores agents that select tools and adapt intermediate steps when recovering 3D geometry and motion from images or video. It frames geometric perception as a variable workflow rather than one fixed pipeline.\n\nSources: arXiv http://arxiv.org/abs/2612.06322v1",
+   "summary": "The paper explores agents that select tools and adapt intermediate steps when recovering 3D geometry and motion from images or video. It frames geometric perception as a variable workflow rather than one fixed pipeline.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "agents",
+    "multimodal"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "http://arxiv.org/abs/2612.06322v1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-4",
+   "url": "https://aigregator.news/digests/2026-12-05.html#research",
+   "external_url": "http://arxiv.org/abs/2612.06233v1",
+   "title": "CADRoom3D reconstructs structured rooms from one image",
+   "content_text": "The proposed feed-forward model extracts shared geometry, object poses, CAD retrieval embeddings and room planes from a single image. The paper describes a compact structured 3D representation.\n\nSources: arXiv http://arxiv.org/abs/2612.06233v1",
+   "summary": "The proposed feed-forward model extracts shared geometry, object poses, CAD retrieval embeddings and room planes from a single image. The paper describes a compact structured 3D representation.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "multimodal",
+    "models"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "http://arxiv.org/abs/2612.06233v1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-5",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+   "title": "MI6 chief warns of AI-enabled conflict and weapons risks",
+   "content_text": "At the Doha Forum, MI6 chief Blaise Metreweli warned that AI can accelerate conflict and mistrust. She said the agency is tracking potential use in chemical, biological and autonomous weapons.\n\nSources: AP https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e, Reuters https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/, Guardian https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning, FT https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+   "summary": "At the Doha Forum, MI6 chief Blaise Metreweli warned that AI can accelerate conflict and mistrust. She said the agency is tracking potential use in chemical, biological and autonomous weapons.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 20,
+    "source_count": 4,
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/"
+     },
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+     },
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-6",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
+   "title": "Transcript of Jensen Huang's 11-hour House interview released",
+   "content_text": "Lawmakers released the transcript of an 11-hour closed-door interview with Nvidia CEO Jensen Huang. The disclosure adds primary material to congressional scrutiny of the chipmaker.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript, BBC https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Lawmakers released the transcript of an 11-hour closed-door interview with Nvidia CEO Jensen Huang. The disclosure adds primary material to congressional scrutiny of the chipmaker.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 13,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript"
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-7",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+   "title": "King Charles and technology companies set out human-centered AI principles",
+   "content_text": "King Charles convened technology companies to set out principles emphasizing human responsibility for AI development. The agreement states principles rather than binding regulation.\n\nSources: Reuters https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+   "summary": "King Charles convened technology companies to set out principles emphasizing human responsibility for AI development. The agreement states principles rather than binding regulation.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-8",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+   "title": "Reviews flag security gaps at Anthropic and OpenAI",
+   "content_text": "The FT reports that reviews found insufficient defenses against sophisticated attempts to steal model weights and sensitive research from the two labs. The finding concerns protection of existing systems, not a confirmed theft.\n\nSources: FT https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+   "summary": "The FT reports that reviews found insufficient defenses against sophisticated attempts to steal model weights and sensitive research from the two labs. The finding concerns protection of existing systems, not a confirmed theft.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "safety",
+    "models"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-9",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+   "title": "Anthropic investor Jaan Tallinn calls for tighter AI regulation",
+   "content_text": "Tallinn told the BBC that governments are not prepared for AI's potential impact and should regulate it. His warning about extinction is a risk assessment, not an observed outcome.\n\nSources: BBC https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+   "summary": "Tallinn told the BBC that governments are not prepared for AI's potential impact and should regulate it. His warning about extinction is a risk assessment, not an observed outcome.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-10",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
+   "title": "Anthropic declines to give UK lawmakers a confidential report",
+   "content_text": "Anthropic cited commercial confidentiality in declining to provide a report requested by MPs, according to the FT. The dispute reflects growing parliamentary pressure for AI-company accountability.\n\nSources: FT https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
+   "summary": "Anthropic cited commercial confidentiality in declining to provide a report requested by MPs, according to the FT. The dispute reflects growing parliamentary pressure for AI-company accountability.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-11",
+   "url": "https://aigregator.news/digests/2026-12-05.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "title": "Technology companies agree to ten AI development principles",
+   "content_text": "The Dumfries House Principles, announced after a meeting with King Charles, emphasize responsibility and human-centered AI. They are voluntary principles rather than a new law.\n\nSources: BBC https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Dumfries House Principles, announced after a meeting with King Charles, emphasize responsibility and human-centered AI. They are voluntary principles rather than a new law.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-12",
+   "url": "https://aigregator.news/digests/2026-12-05.html#cool-projects-amp-novel-applications",
+   "external_url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+   "title": "BBC profiles the person behind a viral AI chatbot",
+   "content_text": "The BBC interviews the person modeled by a chatbot whose interaction clips have reportedly drawn more than 70 million views. The case illustrates how a person's likeness can become the interface to an AI product.\n\nSources: BBC https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+   "summary": "The BBC interviews the person modeled by a chatbot whose interaction clips have reportedly drawn more than 70 million views. The case illustrates how a person's likeness can become the interface to an AI product.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "apps",
+    "voice"
+   ],
+   "_aigregator": {
+    "section": "projects",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-13",
+   "url": "https://aigregator.news/digests/2026-12-05.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+   "title": "Nvidia reports weaknesses in financial controls",
+   "content_text": "Nvidia says it found material weaknesses in its financial-reporting controls and cannot file its quarterly report on time. The disclosure comes as its board's investigation of Jensen Huang expands.\n\nSources: FT https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1, WSJ https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "summary": "Nvidia says it found material weaknesses in its financial-reporting controls and cannot file its quarterly report on time. The disclosure comes as its board's investigation of Jensen Huang expands.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "hardware",
+    "enterprise"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 13,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+     },
+     {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-14",
+   "url": "https://aigregator.news/digests/2026-12-05.html#industry-amp-funding",
+   "external_url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "OpenAI offers discounted ChatGPT Enterprise access to California agencies",
+   "content_text": "Eligible California state and local agencies can obtain ChatGPT Enterprise without a monthly per-user platform fee and with a stated 50% usage discount. Agencies must request a quote.\n\nSources: OpenAI https://openai.com/index/expanding-ai-access-california-government",
+   "summary": "Eligible California state and local agencies can obtain ChatGPT Enterprise without a monthly per-user platform fee and with a stated 50% usage discount. Agencies must request a quote.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "enterprise",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-15",
+   "url": "https://aigregator.news/digests/2026-12-05.html#industry-amp-funding",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "title": "Report: OpenAI trails internal revenue targets",
+   "content_text": "The Guardian reports OpenAI has struggled to increase sales since September and is missing internal revenue targets ahead of a possible IPO. The report links those concerns to a technology-stock selloff.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "summary": "The Guardian reports OpenAI has struggled to increase sales since September and is missing internal revenue targets ahead of a possible IPO. The report links those concerns to a technology-stock selloff.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "funding",
+    "enterprise"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-16",
+   "url": "https://aigregator.news/digests/2026-12-05.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+   "title": "Hon Hai reports 49% year-over-year monthly sales growth",
+   "content_text": "Hon Hai's monthly sales rose 49% from a year earlier, Bloomberg reports. The company is a supplier in the AI infrastructure buildout, though the figure is for total sales rather than AI sales alone.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+   "summary": "Hon Hai's monthly sales rose 49% from a year earlier, Bloomberg reports. The company is a supplier in the AI infrastructure buildout, though the figure is for total sales rather than AI sales alone.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-17",
+   "url": "https://aigregator.news/digests/2026-12-05.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+   "title": "YouTube to stop subscription royalty payments for AI-made music",
+   "content_text": "YouTube says it will stop paying subscription royalties for AI-generated music it considers low effort, according to the FT. The platform argues such tracks divert payments from human artists.\n\nSources: FT https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+   "summary": "YouTube says it will stop paying subscription royalties for AI-generated music it considers low effort, according to the FT. The platform argues such tracks divert payments from human artists.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "art",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-18",
+   "url": "https://aigregator.news/digests/2026-12-05.html#open-source-amp-emerging",
+   "external_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "title": "Qwen4-35B-A3B trends on Hugging Face",
+   "content_text": "The image-and-text model appears among trending Hugging Face models, with 4,821 likes and 63,617 downloads at collection time. These are platform totals, not evidence of growth over the last day.\n\nSources: HuggingFace https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "summary": "The image-and-text model appears among trending Hugging Face models, with 4,821 likes and 63,617 downloads at collection time. These are platform totals, not evidence of growth over the last day.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "models",
+    "opensource"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 6,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "HuggingFace",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-19",
+   "url": "https://aigregator.news/digests/2026-12-05.html#open-source-amp-emerging",
+   "external_url": "https://github.com/dualverse-ai/pocketrl",
+   "title": "PocketRL targets lower-cost RL training for language models",
+   "content_text": "The repository claims RLVR training for 7B models on one RTX 5090 and 27B models on four GPUs. It had 122 GitHub stars when collected; the hardware claim has not been independently checked.\n\nSources: GitHub dualverse-ai/pocketrl https://github.com/dualverse-ai/pocketrl",
+   "summary": "The repository claims RLVR training for 7B models on one RTX 5090 and 27B models on four GPUs. It had 122 GitHub stars when collected; the hardware claim has not been independently checked.",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [
+    "training",
+    "opensource"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 6,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "GitHub dualverse-ai/pocketrl",
+      "url": "https://github.com/dualverse-ai/pocketrl"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-20",
+   "url": "https://aigregator.news/digests/2026-12-05.html#discourse",
+   "external_url": "https://bsky.app/profile/scalzi.com/post/3n3ulxkm3nk2x",
+   "title": "John Scalzi disputes the size of his Anthropic settlement payment Scalzi says the check he received represents less than 9% of what he believes he is owed under the settlement. This is his account, not an independently established payment calculation.",
+   "content_text": "via @scalzi.com\n\nSources: bsky.app https://bsky.app/profile/scalzi.com/post/3n3ulxkm3nk2x",
+   "summary": "via @scalzi.com",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "bsky.app",
+      "url": "https://bsky.app/profile/scalzi.com/post/3n3ulxkm3nk2x"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-21",
+   "url": "https://aigregator.news/digests/2026-12-05.html#discourse",
+   "external_url": "https://github.com/needlestack/lest-c64",
+   "title": "HN shares a C64 first-person game reportedly written with an LLM The linked repository is described on Hacker News as a Commodore 64 3D game written in assembly with LLM assistance. The input does not establish how much code the model produced.",
+   "content_text": "via HN\n\nSources: github.com https://github.com/needlestack/lest-c64",
+   "summary": "via HN",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "github.com",
+      "url": "https://github.com/needlestack/lest-c64"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-22",
+   "url": "https://aigregator.news/digests/2026-12-05.html#discourse",
+   "external_url": "https://andonlabs.com/evals/mmm-bench",
+   "title": "HN discusses a benchmark for AI-run real-world companies The linked Make Me a Million-Bench describes an evaluation where AI systems build companies in the real world. The input contains no results or methodology to assess.",
+   "content_text": "via HN\n\nSources: andonlabs.com https://andonlabs.com/evals/mmm-bench",
+   "summary": "via HN",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "andonlabs.com",
+      "url": "https://andonlabs.com/evals/mmm-bench"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-05.html#item-23",
+   "url": "https://aigregator.news/digests/2026-12-05.html#discourse",
+   "external_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "title": "Anthropic publishes work on measuring frontier-model capabilities Hacker News links to an Anthropic research post on capability measurement and the pace of frontier development. No findings are supplied in the collected item.",
+   "content_text": "via HN\n\nSources: anthropic.com https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "summary": "via HN",
+   "date_published": "2026-12-05T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "anthropic.com",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+     }
+    ],
+    "edition": "2026-12-05"
+   }
+  },
+  {
    "id": "https://aigregator.news/digests/2026-12-04.html#item-1",
    "url": "https://aigregator.news/digests/2026-12-04.html#models-amp-releases",
    "external_url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
@@ -4200,617 +4782,6 @@
      }
     ],
     "edition": "2026-11-29"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-1",
-   "url": "https://aigregator.news/digests/2026-11-28.html#models-amp-releases",
-   "external_url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-   "title": "Mathematicians assess AI-assisted discoveries",
-   "content_text": "The FT examines how digitally assisted mathematical discoveries are changing researchers' workflows and raising questions about expert verification. The article is analysis rather than a newly validated theorem.\n\nSources: FT https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-   "summary": "The FT examines how digitally assisted mathematical discoveries are changing researchers' workflows and raising questions about expert verification. The article is analysis rather than a newly validated theorem.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "science",
-    "models"
-   ],
-   "_aigregator": {
-    "section": "models",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-2",
-   "url": "https://aigregator.news/digests/2026-11-28.html#models-amp-releases",
-   "external_url": "https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/",
-   "title": "Zvi assesses Astra 6.2's instruction-following limits",
-   "content_text": "Zvi Mowshowitz argues that Astra 6.2 can solve difficult problems while misreading what users want. This is an author's assessment, not an independent benchmark result.\n\nSources: thezvi.wordpress.com https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/",
-   "summary": "Zvi Mowshowitz argues that Astra 6.2 can solve difficult problems while misreading what users want. This is an author's assessment, not an independent benchmark result.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "models",
-    "evals"
-   ],
-   "_aigregator": {
-    "section": "models",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "thezvi.wordpress.com",
-      "url": "https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-3",
-   "url": "https://aigregator.news/digests/2026-11-28.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-   "title": "OpenAI countersues Apple in trade-secrets dispute",
-   "content_text": "OpenAI countersued Apple over alleged trade-secret theft and accused it of pressuring suppliers that work with both companies. These are allegations in an escalating legal dispute, not findings of fact.\n\nSources: FT https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1, BBC https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-   "summary": "OpenAI countersued Apple over alleged trade-secret theft and accused it of pressuring suppliers that work with both companies. These are allegations in an escalating legal dispute, not findings of fact.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "policy",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 13,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1"
-     },
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-4",
-   "url": "https://aigregator.news/digests/2026-11-28.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1?nbsp%3B%3Cbr%3EAs=",
-   "title": "Los Angeles schools disable Google's AI search summaries",
-   "content_text": "Los Angeles Unified disabled Google AI Overviews in searches on school-issued devices, AP reports. The decision separates district-managed search from Google's AI summaries.\n\nSources: AP https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1?nbsp%3B%3Cbr%3EAs=",
-   "summary": "Los Angeles Unified disabled Google AI Overviews in searches on school-issued devices, AP reports. The decision separates district-managed search from Google's AI summaries.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "policy",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 11,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1?nbsp%3B%3Cbr%3EAs="
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-5",
-   "url": "https://aigregator.news/digests/2026-11-28.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-   "title": "Researchers raise unverified concerns about AI and cryptography",
-   "content_text": "The Guardian reports that some researchers believe AI labs may have made undisclosed progress on mathematical problems relevant to encryption. No public demonstration of a cryptographic break is cited; the reported concern remains speculative.\n\nSources: Guardian https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-   "summary": "The Guardian reports that some researchers believe AI labs may have made undisclosed progress on mathematical problems relevant to encryption. No public demonstration of a cryptographic break is cited; the reported concern remains speculative.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "safety",
-    "science"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-6",
-   "url": "https://aigregator.news/digests/2026-11-28.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
-   "title": "Meta whistleblower urges wider restrictions on NDAs",
-   "content_text": "Sarah Wynn-Williams called for stronger protections for tech workers who disclose concerns about AI development, the Guardian reports. The proposal concerns whistleblower protections, not an enacted AI rule.\n\nSources: Guardian https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements",
-   "summary": "Sarah Wynn-Williams called for stronger protections for tech workers who disclose concerns about AI development, the Guardian reports. The proposal concerns whistleblower protections, not an enacted AI rule.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-7",
-   "url": "https://aigregator.news/digests/2026-11-28.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-   "title": "Fans use AI and leaked files to imitate GTA VI",
-   "content_text": "The BBC reports that fans are using AI tools and leaked material to create unofficial GTA VI imitations before a PC version is available. These projects are not an official release.\n\nSources: BBC https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-   "summary": "The BBC reports that fans are using AI tools and leaked material to create unofficial GTA VI imitations before a PC version is available. These projects are not an official release.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "art",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-8",
-   "url": "https://aigregator.news/digests/2026-11-28.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
-   "title": "Chery expands into service robots",
-   "content_text": "The FT profiles Chinese carmaker Chery's move into police and nursing robots. The account describes a diversification effort rather than a demonstrated AI breakthrough.\n\nSources: FT https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
-   "summary": "The FT profiles Chinese carmaker Chery's move into police and nursing robots. The account describes a diversification effort rather than a demonstrated AI breakthrough.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "robotics",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-9",
-   "url": "https://aigregator.news/digests/2026-11-28.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-   "title": "UK restaurants report disruption from AI booking bots",
-   "content_text": "Restaurant owners told the Guardian that AI assistants are complicating reservations and prompting some to return to phone-based bookings. Meta launched its Muse assistant in the UK this week; the reported disruptions are accounts from business owners.\n\nSources: Guardian https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-   "summary": "Restaurant owners told the Guardian that AI assistants are complicating reservations and prompting some to return to phone-based bookings. Meta launched its Muse assistant in the UK this week; the reported disruptions are accounts from business owners.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "agents",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-10",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-   "title": "ECB survey puts European workers' AI use near US levels",
-   "content_text": "An ECB survey found about two in five euro-area employees reported using AI at least weekly in August, according to Bloomberg. The reported rate is comparable to the US figure.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-   "summary": "An ECB survey found about two in five euro-area employees reported using AI at least weekly in August, according to Bloomberg. The reported rate is comparable to the US figure.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "enterprise",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 11,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-11",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-   "title": "FT examines enterprise adoption of AI agents",
-   "content_text": "An FT analysis argues that agents could increase competition among business software providers, while users remain cautious about sharing data. This is a market assessment, not a measured adoption result.\n\nSources: FT https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-   "summary": "An FT analysis argues that agents could increase competition among business software providers, while users remain cautious about sharing data. This is a market assessment, not a measured adoption result.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "agents",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-12",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-   "title": "Belgium orders halt to Google data-center construction",
-   "content_text": "Belgian authorities ordered Google to stop work on a data center after inspectors found modifications to its construction lacked approval, the Guardian reports. The order concerns planning permits, not the operation of an AI model.\n\nSources: Guardian https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-   "summary": "Belgian authorities ordered Google to stop work on a data center after inspectors found modifications to its construction lacked approval, the Guardian reports. The order concerns planning permits, not the operation of an AI model.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "hardware",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-13",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-   "title": "Musk says Google is interested in more SpaceX compute",
-   "content_text": "Elon Musk said Google expressed interest in renting additional computing capacity from SpaceX, Bloomberg reports. He gave no details of a contract or deployment.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-   "summary": "Elon Musk said Google expressed interest in renting additional computing capacity from SpaceX, Bloomberg reports. He gave no details of a contract or deployment.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "hardware",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-14",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-   "title": "Poland signs $300 million Palantir defense AI deal",
-   "content_text": "Poland signed a $300 million agreement to use Palantir software for battlefield-data analysis, Bloomberg reports. The contract extends reliance on a US supplier for a European defense capability.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-   "summary": "Poland signed a $300 million agreement to use Palantir software for battlefield-data analysis, Bloomberg reports. The contract extends reliance on a US supplier for a European defense capability.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "enterprise",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-15",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-   "title": "AI-linked technology stocks rise amid volatile trading",
-   "content_text": "US tech stocks rose in a market still struggling to price future AI-related earnings, the FT reports. The daily move alone does not establish a change in underlying demand.\n\nSources: FT https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-   "summary": "US tech stocks rose in a market still struggling to price future AI-related earnings, the FT reports. The daily move alone does not establish a change in underlying demand.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "funding",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-16",
-   "url": "https://aigregator.news/digests/2026-11-28.html#industry-amp-funding",
-   "external_url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-   "title": "Embo says it raised $110 million for robotics models",
-   "content_text": "Robotics startup Embo says it raised $110 million in seed financing, led by Andreessen Horowitz, to develop world models for robots, the Decoder reports. The financing is reported; model performance remains a company claim.\n\nSources: the-decoder.com https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-   "summary": "Robotics startup Embo says it raised $110 million in seed financing, led by Andreessen Horowitz, to develop world models for robots, the Decoder reports. The financing is reported; model performance remains a company claim.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "funding",
-    "robotics"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 4,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "the-decoder.com",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-17",
-   "url": "https://aigregator.news/digests/2026-11-28.html#tools-amp-demos",
-   "external_url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "title": "Android's Gemini widget creator gets a practical test",
-   "content_text": "The Verge tests using Gemini to create a custom Android widget for bus arrival times. Its account is a hands-on example of generating small user-facing utilities, not a general reliability benchmark.\n\nSources: The Verge https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-   "summary": "The Verge tests using Gemini to create a custom Android widget for bus arrival times. Its account is a hands-on example of generating small user-facing utilities, not a general reliability benchmark.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "code",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "The Verge",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-18",
-   "url": "https://aigregator.news/digests/2026-11-28.html#tools-amp-demos",
-   "external_url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-   "title": "datasette-charts 0.4a0 revises its plugin hook",
-   "content_text": "Simon Willison released a preview update to datasette-charts after testing the chart-type extension hook with a plugin built using Claude Opus 5.5. The release addresses friction encountered while building additional chart plugins.\n\nSources: simonwillison.net https://simonwillison.net/2026/Nov/27/datasette-charts/",
-   "summary": "Simon Willison released a preview update to datasette-charts after testing the chart-type extension hook with a plugin built using Claude Opus 5.5. The release addresses friction encountered while building additional chart plugins.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "code",
-    "agents"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "simonwillison.net",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-19",
-   "url": "https://aigregator.news/digests/2026-11-28.html#open-source-amp-emerging",
-   "external_url": "https://github.com/yzsind/mydb",
-   "title": "mydb: MySQL-compatible database with AI retrieval",
-   "content_text": "The mydb repository describes a MySQL-compatible database for mixed transactional and analytical workloads with built-in retrieval for AI agents. Its GitHub star count is a lifetime tally, not evidence of recent adoption.\n\nSources: GitHub yzsind/mydb https://github.com/yzsind/mydb",
-   "summary": "The mydb repository describes a MySQL-compatible database for mixed transactional and analytical workloads with built-in retrieval for AI agents. Its GitHub star count is a lifetime tally, not evidence of recent adoption.",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [
-    "opensource",
-    "agents"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 6,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "GitHub yzsind/mydb",
-      "url": "https://github.com/yzsind/mydb"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-20",
-   "url": "https://aigregator.news/digests/2026-11-28.html#discourse",
-   "external_url": "https://bsky.app/profile/sunshowers.io/post/3n3cwns7ils2y",
-   "title": "A writer critiques the rhythm of LLM-generated prose A Bluesky poster argues that LLM writing often lacks pacing and restraint. It is an aesthetic judgment, not a measured model comparison.",
-   "content_text": "via @sunshowers.io\n\nSources: bsky.app https://bsky.app/profile/sunshowers.io/post/3n3cwns7ils2y",
-   "summary": "via @sunshowers.io",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "bsky.app",
-      "url": "https://bsky.app/profile/sunshowers.io/post/3n3cwns7ils2y"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-21",
-   "url": "https://aigregator.news/digests/2026-11-28.html#discourse",
-   "external_url": "https://bsky.app/profile/zachweinersmith.bsky.social/post/3n3cjmzvwi227",
-   "title": "Artist weighs AI's utility against its effects on creative work Zach Weinersmith says he sees potential economic and accessibility benefits from machine learning but is uneasy about its impact on artists.",
-   "content_text": "via @zachweinersmith\n\nSources: bsky.app https://bsky.app/profile/zachweinersmith.bsky.social/post/3n3cjmzvwi227",
-   "summary": "via @zachweinersmith",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "bsky.app",
-      "url": "https://bsky.app/profile/zachweinersmith.bsky.social/post/3n3cjmzvwi227"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-22",
-   "url": "https://aigregator.news/digests/2026-11-28.html#discourse",
-   "external_url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-   "title": "Banks examine exposure to AI-related debt A Semafor article shared on Hacker News discusses banks' efforts to reduce AI-linked debt exposure. The linked report is dated November 26.",
-   "content_text": "via HN\n\nSources: semafor.com https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-   "summary": "via HN",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "semafor.com",
-      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-23",
-   "url": "https://aigregator.news/digests/2026-11-28.html#discourse",
-   "external_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "title": "A preliminary benchmark probes Claude Code sabotage A blog post shared on Hacker News describes preliminary testing of sabotage behavior in Claude Code. The findings should be treated as an early independent test, not a settled capability estimate.",
-   "content_text": "via HN\n\nSources: xinyadu.github.io https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "summary": "via HN",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "xinyadu.github.io",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-24",
-   "url": "https://aigregator.news/digests/2026-11-28.html#discourse",
-   "external_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "title": "Security blog reports malicious GGUF model files A security blog shared on Hacker News claims malicious GGUF models on Hugging Face reached 2,400 victims. The victim count is the publisher's claim and has not been independently corroborated here.",
-   "content_text": "via HN\n\nSources: malspark.com https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "summary": "via HN",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "malspark.com",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-     }
-    ],
-    "edition": "2026-11-28"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-11-28.html#item-25",
-   "url": "https://aigregator.news/digests/2026-11-28.html#discourse",
-   "external_url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "title": "Google describes faster transformer residual connections A Google Research post shared on Hacker News describes DeepCrossAttention and claims comparable model quality at up to three times the speed. The speed figure is a research claim, not an independently verified deployment result.",
-   "content_text": "via HN\n\nSources: research.google https://research.google/blog/supercharging-transformer-residual-connections/",
-   "summary": "via HN",
-   "date_published": "2026-11-28T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "research.google",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
-     }
-    ],
-    "edition": "2026-11-28"
    }
   }
  ]
