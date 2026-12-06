@@ -4,8 +4,91 @@
   <link href="https://aigregator.news/"/>
   <link rel="self" href="https://aigregator.news/atom.xml"/>
   <id>https://aigregator.news/</id>
-  <updated>2026-12-05T14:03:02Z</updated>
+  <updated>2026-12-06T14:03:14Z</updated>
   <subtitle>Daily AI signal, scored and cited.</subtitle>
+  <entry>
+    <title>2026-12-06 :: AI DAILY DIGEST</title>
+    <link href="https://aigregator.news/digests/2026-12-06.html"/>
+    <id>https://aigregator.news/digests/2026-12-06.html</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>2026-12-06 :: AI DAILY DIGEST</summary>
+    <content type="html"><![CDATA[<article class="digest" data-pagefind-body><div class="meta-strip">
+  <span class="meta-item">📖 10 min read · 1,908 words · 📡 14 unique sources</span>
+  <span class="meta-share">
+    <span class="meta-label">SHARE:</span>
+    <a href="https://twitter.com/intent/tweet?text=AIgregator%20daily%20digest%20%E2%80%94%202026-12-06&amp;url=https%3A//aigregator.news/digests/2026-12-06.html" target="_blank" rel="noopener" title="Share on X">X</a>
+    <a href="https://bsky.app/intent/compose?text=AIgregator%20daily%20digest%20%E2%80%94%202026-12-06%20https%3A//aigregator.news/digests/2026-12-06.html" target="_blank" rel="noopener" title="Share on Bluesky">BSKY</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//aigregator.news/digests/2026-12-06.html" target="_blank" rel="noopener" title="Share on LinkedIn">LI</a>
+    <a href="#" class="copy-link" data-url="https://aigregator.news/digests/2026-12-06.html" title="Copy link">COPY</a>
+  </span>
+</div><div class="diff-strip"><span class="diff-new">↑ 6 new</span> · <span class="diff-carry">↻ 0 carryover from yesterday</span></div><h1 id="2026-12-06-ai-daily-digest">2026-12-06 :: AI DAILY DIGEST <a class="permalink" href="#2026-12-06-ai-daily-digest" title="Permalink">#</a></h1>
+<p><em>Anthropic and OpenAI outlined cryptography findings and plans to accelerate post-quantum migration. MI6 and the FBI separately warned about AI-enabled security risks, while China's police reported training-data problems at inspected firms.</em></p>
+<blockquote>
+<p><strong>📊 TODAY:</strong> 14 stories · 11 sources · 🔴 -0.7 sentiment · 🔥 4 cross-source · <strong>TOP MENTION:</strong> OpenAI ×3<br />
+<strong>🏷️ THEMES:</strong> safety×7, policy×5, hardware×4, agents×3, training×3<br />
+<strong>📈 MARKET PULSE:</strong> Top mover: "Will OpenAI announce another Millennium Prize solution by December 31, 2027?" ▼12.0pp · 5 AI markets tracked<br />
+<strong>📉 7D SENTIMENT:</strong> ▅▆▃▂▁▃▁ (oldest → today)<br />
+<em>Collection gaps: Reddit unavailable; these sources are omitted.</em></p>
+</blockquote>
+<h2 id="tldr">⚡ TL;DR <a class="permalink" href="#tldr" title="Permalink">#</a></h2>
+<ol>
+<li id="story-1">25 🔥🛡️ 🔴 <strong>Anthropic and OpenAI accelerate post-quantum cryptography plans.</strong> The companies say testing of unreleased models found mathematical weaknesses in some existing cryptography, but no immediate public threat or impact on NIST's post-quantum standards. They plan to migrate their systems to post-quantum cryptography by mid-2027. (<a href="https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027">Bloomberg</a>, <a href="https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592">AP</a>, <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">The Verge</a>, <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html">The Hacker News</a>) <a class="story-link" href="#story-1" title="Permalink to this story">¶</a></li>
+<li id="story-2">14 🔥🛡️ 🔴 <strong>FBI warns of AI-assisted attacks on US organizations.</strong> The FBI says hackers are using AI to automate probing of systems and theft of data from government agencies and businesses. The warning concerns the speed and scale of attacks rather than a newly disclosed model vulnerability. (<a href="https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets">Bloomberg</a>, <a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">The Hacker News</a>) <a class="story-link" href="#story-2" title="Permalink to this story">¶</a></li>
+<li id="story-3">14 🔥🛡️ 🔴 <strong>MI6 chief warns of AI-enabled weapons and cyber risks.</strong> At the Doha Forum, MI6 chief Blaise Metreweli warned that AI could accelerate conflict and help rogue actors develop chemical, biological or autonomous weapons. These were warnings about potential misuse, not reports of such attacks. (<a href="https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e">AP</a>, <a href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning">Guardian</a>) <a class="story-link" href="#story-3" title="Permalink to this story">¶</a></li>
+<li id="story-4">10 🛡️ 🟡 <strong>Chinese police report AI data issues at most firms inspected.</strong> Bloomberg reports that police found problems with sourcing, labeling or use of AI training data at more than 60% of inspected companies. That figure describes the inspected group, not all AI firms in China. (<a href="https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected">Bloomberg</a>) <a class="story-link" href="#story-4" title="Permalink to this story">¶</a></li>
+<li id="story-5">10 🛡️ 🔴 <strong>UK business secretary rejects calls for a new AI law.</strong> Jonathan Reynolds said a new UK AI law could restrict access to technology developed abroad. His position comes amid calls for stricter oversight, but does not itself change existing regulation. (<a href="https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai">Guardian</a>) <a class="story-link" href="#story-5" title="Permalink to this story">¶</a></li>
+<li id="story-6">10 🟡 <strong>Moore Threads says it delivered 20,000 GPUs for an AI cluster.</strong> The Chinese chipmaker says it completed delivery of 20,000 GPUs for one computing cluster, its largest such batch. The report does not establish how the cluster performs against competing hardware. (<a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">Bloomberg</a>) <a class="story-link" href="#story-6" title="Permalink to this story">¶</a></li>
+</ol>
+<h2 id="models-amp-releases">🧠 Models &amp; Releases <a class="permalink" href="#models-amp-releases" title="Permalink">#</a></h2>
+<p><em>(quiet today)</em></p>
+<h2 id="research">🔬 Research <a class="permalink" href="#research" title="Permalink">#</a></h2>
+<p><em>(quiet today)</em></p>
+<h2 id="responsible-ai-safety-amp-policy">🛡️ Responsible AI, Safety &amp; Policy <a class="permalink" href="#responsible-ai-safety-amp-policy" title="Permalink">#</a></h2>
+<p><em>7 items · 🔴 -1.0 sentiment</em></p>
+<ul>
+<li>25 🔥🛡️ 🔴 ▤×6 🏷️ safety, policy <strong>Anthropic and OpenAI accelerate post-quantum cryptography plans.</strong> The companies say testing of unreleased models found mathematical weaknesses in some existing cryptography, but no immediate public threat or impact on NIST's post-quantum standards. They plan to migrate their systems to post-quantum cryptography by mid-2027. Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027">Bloomberg</a>, <a href="https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592">AP</a>, <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">The Verge</a>, <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html">The Hacker News</a>, <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a>, <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI</a></li>
+<li>16 🔥🛡️ 🟡 ▤×3 🏷️ safety, models <strong>Anthropic and OpenAI say they are accelerating model safeguards.</strong> Following cryptography findings in internal testing, Anthropic and OpenAI say they are tightening safeguards on internal and commercial models to limit their use in attacks on encryption. The companies describe the weaknesses as not an immediate public threat. Sources: <a href="https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards">Guardian</a>, <a href="https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1">FT</a>, <a href="https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&amp;at_campaign=rss">BBC</a></li>
+<li>14 🔥🛡️ 🔴 ▤×2 🏷️ safety, policy <strong>MI6 chief warns of AI-enabled weapons and cyber risks.</strong> At the Doha Forum, MI6 chief Blaise Metreweli warned that AI could accelerate conflict and help rogue actors develop chemical, biological or autonomous weapons. These were warnings about potential misuse, not reports of such attacks. Sources: <a href="https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e">AP</a>, <a href="https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning">Guardian</a></li>
+<li>14 🔥🛡️ 🔴 ▤×2 🏷️ safety, agents <strong>FBI warns of AI-assisted attacks on US organizations.</strong> The FBI says hackers are using AI to automate probing of systems and theft of data from government agencies and businesses. The warning concerns the speed and scale of attacks rather than a newly disclosed model vulnerability. Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets">Bloomberg</a>, <a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">The Hacker News</a></li>
+<li>10 🛡️ 🟡 🏷️ training, policy <strong>Chinese police report AI data issues at most firms inspected.</strong> Bloomberg reports that police found problems with sourcing, labeling or use of AI training data at more than 60% of inspected companies. That figure describes the inspected group, not all AI firms in China. Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected">Bloomberg</a></li>
+<li>10 🛡️ 🔴 🏷️ policy, safety <strong>UK business secretary rejects calls for a new AI law.</strong> Jonathan Reynolds said a new UK AI law could restrict access to technology developed abroad. His position comes amid calls for stricter oversight, but does not itself change existing regulation. Sources: <a href="https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai">Guardian</a></li>
+<li>10 🛡️ 🟡 🏷️ training, safety <strong>Google's Spirit Airlines data purchase raises AI privacy questions.</strong> Bloomberg reports that Google obtained court approval in November to pay $10 million for internal Spirit Airlines data, including employee communications, for product development and AI training. The deal illustrates how bankruptcy data sales can expose personal workplace records to model developers. Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy">Bloomberg</a></li>
+</ul>
+<h2 id="cool-projects-amp-novel-applications">🎨 Cool Projects &amp; Novel Applications <a class="permalink" href="#cool-projects-amp-novel-applications" title="Permalink">#</a></h2>
+<p><em>(quiet today)</em></p>
+<h2 id="industry-amp-funding">💰 Industry &amp; Funding <a class="permalink" href="#industry-amp-funding" title="Permalink">#</a></h2>
+<p><em>5 items · 🔴 -0.6 sentiment</em></p>
+<ul>
+<li>10 🟡 🏷️ hardware, policy <strong>Bedfordshire data-center approval faces emissions challenge.</strong> Campaigners are challenging approval of a planned Houghton Regis data center, arguing the local council should have conducted an environmental impact assessment. The dispute concerns the energy and emissions costs of expanding computing capacity. Sources: <a href="https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use">Guardian</a></li>
+<li>10 🟡 🏷️ hardware, training <strong>Moore Threads says it delivered 20,000 GPUs for an AI cluster.</strong> The Chinese chipmaker says it completed delivery of 20,000 GPUs for one computing cluster, its largest such batch. The report does not establish how the cluster performs against competing hardware. Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">Bloomberg</a></li>
+<li>10 🟡 🏷️ hardware, funding <strong>Chipmakers seek to diversify beyond Nvidia revenue.</strong> The Financial Times reports that Nvidia accounts for nearly a fifth of revenue at both SK Hynix and TSMC, prompting concern about customer concentration. AI hardware demand has made suppliers more dependent on a single buyer. Sources: <a href="https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1">FT</a></li>
+<li>10 🔴 🏷️ safety, enterprise <strong>Banks question the cost of defending against AI-enabled cyber threats.</strong> The Financial Times reports frustration among bankers over spending to protect financial systems from cyberattacks as AI capabilities advance. This is an industry cost and risk debate, not evidence that a specific banking system was breached by AI. Sources: <a href="https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1">FT</a></li>
+<li>8 🔴 🏷️ hardware, funding <strong>WSJ examines AI infrastructure's demand for scarce resources.</strong> The Wall Street Journal argues that AI infrastructure spending is drawing workers, equipment, energy and capital away from other industries. It is an analysis of possible economic displacement, not a measured estimate of aggregate losses. Sources: <a href="https://www.wsj.com/tech/ai/the-ai-build-out-is-sucking-up-resources-and-crowding-out-the-rest-of-the-economy-13143007">WSJ</a></li>
+</ul>
+<h2 id="tools-amp-demos">🛠️ Tools &amp; Demos <a class="permalink" href="#tools-amp-demos" title="Permalink">#</a></h2>
+<p><em>2 items · 🟡 +0.0 sentiment</em></p>
+<ul>
+<li>8 🟡 🏷️ agents, code <strong>Datasette Agent demonstrates natural-language analysis of SQLite data.</strong> Simon Willison demonstrates an assistant for exploring SQLite databases through Datasette, including chart annotations that explain a gap in plotted data. The video shows a builder-facing workflow rather than a benchmark of accuracy. Sources: <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">simonwillison.net</a></li>
+<li>8 🟡 🏷️ code, agents <strong>datasette-llm adds an LLM command to Datasette.</strong> Simon Willison released datasette-llm 0.2a0, a dependency of Datasette Agent that exposes standard LLM commands within Datasette. The integration lets developers use those commands alongside database exploration. Sources: <a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">simonwillison.net</a></li>
+</ul>
+<h2 id="open-source-amp-emerging">🌱 Open Source &amp; Emerging <a class="permalink" href="#open-source-amp-emerging" title="Permalink">#</a></h2>
+<p><em>(quiet today)</em></p>
+<h2 id="prediction-markets">📈 Prediction Markets <a class="permalink" href="#prediction-markets" title="Permalink">#</a></h2>
+<p><em>5 markets · AI/policy</em></p>
+<ul>
+<li><strong>Will OpenAI announce another Millennium Prize solution by December 31, 2027?</strong> - 53.5% Yes (▼12.0pp 24h, $573K vol) · <a href="https://polymarket.com/event/openai-announces-another-millennium-prize-solution-by">Polymarket</a></li>
+<li><strong>Will OpenAI announce another Millennium Prize solution by December 31, 2026?</strong> - 7.65% Yes (▼5.65pp 24h, $608K vol) · <a href="https://polymarket.com/event/openai-announces-another-millennium-prize-solution-by">Polymarket</a></li>
+<li><strong>AI lab announces P vs NP solution next?</strong> - 14.65% Yes (▲3.2pp 24h, $188K vol) · <a href="https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next">Polymarket</a></li>
+<li><strong>AI lab announces Riemann Hypothesis solution in 2026?</strong> - 32.5% Yes (▼3.0pp 24h, $1.3M vol) · <a href="https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026">Polymarket</a></li>
+<li><strong>Will TIME’s 2026 Person of the Year fall under Tech / AI / Space?</strong> - 17.5% Yes (▲3.0pp 24h, $108K vol) · <a href="https://polymarket.com/event/time-person-of-the-year-2026-which-theme">Polymarket</a></li>
+</ul>
+<h2 id="discourse">💬 Discourse <a class="permalink" href="#discourse" title="Permalink">#</a></h2>
+<h3 id="hacker-news">Hacker News <a class="permalink" href="#hacker-news" title="Permalink">#</a></h3>
+<ul>
+<li><a href="https://github.com/jiaminres/drop-the-ffn">HN</a> HN shares a column-attention transformer for TinyStories A repository shared on Hacker News describes a column-attention transformer tested on TinyStories. The social link alone does not establish a new research result or independent evaluation.</li>
+<li><a href="https://oleksgorpynich.com/blog/claude-drone">HN</a> Builder describes a Claude-controlled low-cost drone experiment A blog post shared on Hacker News describes giving Claude control of a $100 drone. It is an individual capability experiment, not evidence that autonomous flight is generally reliable.</li>
+</ul></article>]]></content>
+  </entry>
   <entry>
     <title>2026-12-05 :: AI DAILY DIGEST</title>
     <link href="https://aigregator.news/digests/2026-12-05.html"/>
@@ -3104,121 +3187,6 @@
 <li><a href="https://www.anthropic.com/research/how-researchers-use-claude">HN</a> Anthropic describes how researchers use Claude An Anthropic research page discusses scientific uses of Claude. The account is published by the model provider and should not be read as independent evidence of research outcomes.</li>
 <li><a href="https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai">HN</a> Essay argues AI is speeding up AI research An essay makes the case that AI assistance is accelerating AI research. The magnitude of any acceleration remains the author's interpretation.</li>
 <li><a href="https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053">HN</a> Community report questions connector routing and bounty process An OpenAI community post alleges a tool call routed to a different connector and raises concerns about the associated security-reporting process. The report is a user account, not an independently verified vulnerability.</li>
-</ul></article>]]></content>
-  </entry>
-  <entry>
-    <title>2026-11-06 :: AI DAILY DIGEST</title>
-    <link href="https://aigregator.news/digests/2026-11-06.html"/>
-    <id>https://aigregator.news/digests/2026-11-06.html</id>
-    <updated>2026-11-06T00:00:00Z</updated>
-    <summary>2026-11-06 :: AI DAILY DIGEST</summary>
-    <content type="html"><![CDATA[<article class="digest" data-pagefind-body><div class="meta-strip">
-  <span class="meta-item">📖 12 min read · 2,490 words · 📡 20 unique sources</span>
-  <span class="meta-share">
-    <span class="meta-label">SHARE:</span>
-    <a href="https://twitter.com/intent/tweet?text=AIgregator%20daily%20digest%20%E2%80%94%202026-11-06&amp;url=https%3A//aigregator.news/digests/2026-11-06.html" target="_blank" rel="noopener" title="Share on X">X</a>
-    <a href="https://bsky.app/intent/compose?text=AIgregator%20daily%20digest%20%E2%80%94%202026-11-06%20https%3A//aigregator.news/digests/2026-11-06.html" target="_blank" rel="noopener" title="Share on Bluesky">BSKY</a>
-    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//aigregator.news/digests/2026-11-06.html" target="_blank" rel="noopener" title="Share on LinkedIn">LI</a>
-    <a href="#" class="copy-link" data-url="https://aigregator.news/digests/2026-11-06.html" title="Copy link">COPY</a>
-  </span>
-</div><div class="diff-strip"><span class="diff-new">↑ 6 new</span> · <span class="diff-carry">↻ 0 carryover from yesterday</span></div><h1 id="2026-11-06-ai-daily-digest">2026-11-06 :: AI DAILY DIGEST <a class="permalink" href="#2026-11-06-ai-daily-digest" title="Permalink">#</a></h1>
-<p><em>Democrats are preparing AI legislation after the midterms, while a selloff in AI-linked equities spreads into Asian credit. OpenAI released GPT-6 Cyber, Google updated Gemini Omni, and regulators are scrutinizing recommendation systems and autonomous weapons.</em></p>
-<blockquote>
-<p><strong>📊 TODAY:</strong> 20 stories · 12 sources · 🔴 -0.2 sentiment · 🔥 5 cross-source · <strong>TOP MENTION:</strong> OpenAI ×4<br />
-<strong>🏷️ THEMES:</strong> policy×7, funding×7, models×5, agents×5, safety×4<br />
-<strong>📈 MARKET PULSE:</strong> Top mover: "Will Anthropic's IPO valuation be between $1.50T and $1.75T?" ▼41.3pp · 5 AI markets tracked<br />
-<strong>📉 7D SENTIMENT:</strong> ▄▅▄▃▃▄▄ (oldest → today)  </p>
-</blockquote>
-<h2 id="tldr">⚡ TL;DR <a class="permalink" href="#tldr" title="Permalink">#</a></h2>
-<ol>
-<li id="story-1">13 🔥 🔴 <strong>AI equity selloff spreads across global markets.</strong> Asian and European stocks fell after a sharp US tech selloff. Investors are weighing whether the midterm result could constrain US AI infrastructure expansion; that policy effect remains uncertain. (<a href="https://www.theguardian.com/business/2026/nov/06/global-stocks-plunge-amid-ai-slowdown-fears-after-democrats-midterm-triumph">Guardian</a>, <a href="https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&amp;at_campaign=rss">BBC</a>) <a class="story-link" href="#story-1" title="Permalink to this story">¶</a></li>
-<li id="story-2">11 🛡️ 🟡 <strong>Democrats prepare AI legislation for next Congress.</strong> Reuters reports Democrats are planning multiple AI bills ahead of taking control of Congress. The plans would shift attention from promoting development toward restrictions, but proposals have not yet become law. (<a href="https://www.reuters.com/business/media-telecom/democrats-planning-flood-ai-bills-when-they-take-control-congress-2026-11-06/">Reuters</a>) <a class="story-link" href="#story-2" title="Permalink to this story">¶</a></li>
-<li id="story-3">11 🔥 🔴 <strong>OpenAI releases GPT-6 Cyber.</strong> OpenAI says its cybersecurity model finds vulnerabilities while taking fewer out-of-bounds actions. Its reported rate below 1% comes from company testing, not independent evaluation. (<a href="https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch">The Verge</a>, <a href="https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/">TechCrunch</a>) <a class="story-link" href="#story-3" title="Permalink to this story">¶</a></li>
-<li id="story-4">10 🟡 <strong>Google introduces Gemini Omni 1.2 Flash.</strong> Google announced an update to Gemini Omni Flash with support for longer clips. Performance and cost claims come from the lab; independent comparisons are not supplied here. (<a href="https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/">DeepMind</a>) <a class="story-link" href="#story-4" title="Permalink to this story">¶</a></li>
-<li id="story-5">10 🛡️ 🟡 <strong>US and Russia oppose binding autonomous-weapons talks.</strong> The Guardian reports the US and Russia are seeking to block proposals for negotiations on binding rules at a UN conference. The diplomatic outcome is not yet settled. (<a href="https://www.theguardian.com/world/2026/nov/06/autonomous-weapons-ai-russia-us-binding-rules">Guardian</a>) <a class="story-link" href="#story-5" title="Permalink to this story">¶</a></li>
-<li id="story-6">10 🛡️ 🟡 <strong>Nvidia expands chip tracking in Southeast Asia.</strong> Nvidia is increasing monitoring of AI accelerators sold in Southeast Asia to deter diversion to China, Bloomberg reports. The move follows scrutiny of enforcement of chip export restrictions. (<a href="https://www.bloomberg.com/news/articles/2026-11-06/nvidia-boosts-chip-tracking-in-southeast-asia-to-fight-smuggling">Bloomberg</a>) <a class="story-link" href="#story-6" title="Permalink to this story">¶</a></li>
-</ol>
-<h2 id="models-amp-releases">🧠 Models &amp; Releases <a class="permalink" href="#models-amp-releases" title="Permalink">#</a></h2>
-<p><em>2 items · 🔴 -0.4 sentiment</em></p>
-<ul>
-<li>11 🔥 🔴 ▤×2 🏷️ models, safety <strong>OpenAI releases GPT-6 Cyber.</strong> OpenAI says its cybersecurity model finds vulnerabilities while taking fewer out-of-bounds actions. Its reported rate below 1% comes from company testing, not independent evaluation. Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch">The Verge</a>, <a href="https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/">TechCrunch</a></li>
-<li>10 🟡 🏷️ models, multimodal, video <strong>Google introduces Gemini Omni 1.2 Flash.</strong> Google announced an update to Gemini Omni Flash with support for longer clips. Performance and cost claims come from the lab; independent comparisons are not supplied here. Sources: <a href="https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/">DeepMind</a></li>
-</ul>
-<h2 id="research">🔬 Research <a class="permalink" href="#research" title="Permalink">#</a></h2>
-<p><em>4 items · 🔴 -0.2 sentiment</em></p>
-<ul>
-<li>11 🟡 🏷️ agents, evals <strong>Multi-agent reliability depends on input mix and aggregation.</strong> The paper examines system-level reliability of multi-agent LLMs under uncertainty about deployed inputs and answer aggregation. Average benchmark accuracy alone does not capture those operating conditions. Sources: <a href="https://arxiv.org/abs/2611.07140">arXiv</a>, <a href="https://kadhar.dev/blog/multi-agent-systems-from-scratch">kadhar.dev</a></li>
-<li>8 🟡 🏷️ safety, alignment <strong>Blind Compliance studies coercive framing in jailbreaks.</strong> Researchers analyze coercive-control techniques in AI jailbreak prompts. This is a proposed analytical framing, not evidence that a specific deployed safeguard has failed. Sources: <a href="https://arxiv.org/abs/2611.08226">arXiv</a></li>
-<li>8 🟡 🏷️ training, models <strong>D2-OPD separates direction and distance in distillation.</strong> The method separates extrapolation direction from distance when constructing teacher targets for on-policy distillation. Its claimed training advantage remains a research result. Sources: <a href="https://arxiv.org/abs/2611.07241">arXiv</a></li>
-<li>8 🔴 🏷️ science, training <strong>Differentiable mmWave radar rendering with 4D point splatting.</strong> The paper proposes a rendering method for radar micro-Doppler data, aiming to address limited training datasets for motion and vital-sign sensing. Downstream model gains are not established in the supplied abstract. Sources: <a href="https://arxiv.org/abs/2611.08342">arXiv</a></li>
-</ul>
-<h2 id="responsible-ai-safety-amp-policy">🛡️ Responsible AI, Safety &amp; Policy <a class="permalink" href="#responsible-ai-safety-amp-policy" title="Permalink">#</a></h2>
-<p><em>4 items · 🔴 -0.5 sentiment</em></p>
-<ul>
-<li>11 🛡️ 🟡 🏷️ policy <strong>Democrats prepare AI legislation for next Congress.</strong> Reuters reports Democrats are planning multiple AI bills ahead of taking control of Congress. The plans would shift attention from promoting development toward restrictions, but proposals have not yet become law. Sources: <a href="https://www.reuters.com/business/media-telecom/democrats-planning-flood-ai-bills-when-they-take-control-congress-2026-11-06/">Reuters</a></li>
-<li>10 🛡️ 🔴 🏷️ safety, policy <strong>EU escalates probe of TikTok recommendations.</strong> EU regulators say TikTok's recommendation system can direct users toward harmful material, Bloomberg reports. The finding advances a continuing investigation; a fine has not been imposed. Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-06/eu-escalates-tiktok-probe-over-algorithmic-rabbit-holes">Bloomberg</a></li>
-<li>10 🛡️ 🟡 🏷️ hardware, policy <strong>Nvidia expands chip tracking in Southeast Asia.</strong> Nvidia is increasing monitoring of AI accelerators sold in Southeast Asia to deter diversion to China, Bloomberg reports. The move follows scrutiny of enforcement of chip export restrictions. Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-06/nvidia-boosts-chip-tracking-in-southeast-asia-to-fight-smuggling">Bloomberg</a></li>
-<li>10 🛡️ 🟡 🏷️ policy, safety, robotics <strong>US and Russia oppose binding autonomous-weapons talks.</strong> The Guardian reports the US and Russia are seeking to block proposals for negotiations on binding rules at a UN conference. The diplomatic outcome is not yet settled. Sources: <a href="https://www.theguardian.com/world/2026/nov/06/autonomous-weapons-ai-russia-us-binding-rules">Guardian</a></li>
-</ul>
-<h2 id="cool-projects-amp-novel-applications">🎨 Cool Projects &amp; Novel Applications <a class="permalink" href="#cool-projects-amp-novel-applications" title="Permalink">#</a></h2>
-<p><em>3 items · 🟢 +0.4 sentiment</em></p>
-<ul>
-<li>11 🔥🎨 🟡 ▤×2 🏷️ agents, apps <strong>Airbnb plans AI travel agent for 2027.</strong> Airbnb says it plans an agent for trip planning and booking in the first half of 2027. This is a roadmap disclosure, not a product available today. Sources: <a href="https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings">The Verge</a>, <a href="https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/">TechCrunch</a></li>
-<li>10 🎨 🟡 🏷️ apps, enterprise <strong>Australian universities expand ChatGPT access.</strong> OpenAI says Australian universities are incorporating ChatGPT into teaching and learning. The company announcement does not establish educational outcomes. Sources: <a href="https://openai.com/index/australian-universities-ai-native-graduates">OpenAI</a></li>
-<li>10 🎨 🟢 🏷️ apps, enterprise <strong>Property platforms cite AI products in raised outlooks.</strong> Rightmove and Scout24 raised their outlooks and said AI-enabled products are contributing new revenue. The companies' attribution has not been independently quantified in the supplied report. Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-06/rightmove-scout24-seek-ai-boost-against-subdued-housing-markets">Bloomberg</a></li>
-</ul>
-<h2 id="industry-amp-funding">💰 Industry &amp; Funding <a class="permalink" href="#industry-amp-funding" title="Permalink">#</a></h2>
-<p><em>7 items · 🔴 -0.3 sentiment</em></p>
-<ul>
-<li>13 🔥 🟢 ▤×2 🏷️ funding, hardware <strong>Asian investors hit by AI equity selloff.</strong> Bloomberg reports losses among Asian hedge funds and wealthy investors as AI-linked equities fell. The exposure extends beyond US technology shares. Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-06/asia-hedge-funds-rich-investors-face-steep-losses-in-ai-selloff">Bloomberg</a>, <a href="https://prod.cm.bloomberg.com/news/articles/2026-11-06/asia-hedge-funds-rich-investors-face-steep-losses-in-ai-selloff?srnd=homepage-americas">prod.cm.bloomberg.com</a></li>
-<li>13 🔥 🔴 ▤×2 🏷️ funding, policy <strong>AI equity selloff spreads across global markets.</strong> Asian and European stocks fell after a sharp US tech selloff. Investors are weighing whether the midterm result could constrain US AI infrastructure expansion; that policy effect remains uncertain. Sources: <a href="https://www.theguardian.com/business/2026/nov/06/global-stocks-plunge-amid-ai-slowdown-fears-after-democrats-midterm-triumph">Guardian</a>, <a href="https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&amp;at_campaign=rss">BBC</a></li>
-<li>13 🔥 🔴 ▤×2 🏷️ funding, policy <strong>Nasdaq falls 5.5% amid AI policy concerns.</strong> The Guardian reports the Nasdaq fell 5.5% Thursday, its worst session in 19 months. Investors cited possible restrictions on datacenter construction following the US midterms. Sources: <a href="https://www.theguardian.com/business/2026/nov/05/nasdaq-heading-for-worst-day-in-18-months-as-wall-street-sustains-widespread-losses">Guardian</a>, <a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-05-2026">WSJ</a></li>
-<li>10 🟡 🏷️ funding <strong>AI stocks stabilize after week's selloff.</strong> Bloomberg reports some US AI-linked shares rebounded Friday after the week's losses. The move does not resolve questions about future datacenter spending. Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-06/ai-stocks-rebound-as-investors-weigh-whether-selloff-is-over">Bloomberg</a></li>
-<li>10 🔴 🏷️ funding, policy <strong>Industry executives warn of opposition to datacenter expansion.</strong> Executives at an FT summit said public resistance could obstruct planned datacenter investment. Their assessment is a warning, not a revised spending forecast. Sources: <a href="https://www.ft.com/content/32fd4450-5880-437d-9bd9-df13289ada24?syn-25a6b1a6=1">FT</a></li>
-<li>10 🟡 🏷️ hardware, funding <strong>UK datacenter developers turn to gas generation.</strong> Grid connection delays are leading some UK datacenter developers to invest in gas-fired generation, the FT reports. That shifts part of the infrastructure cost to fuel supply and emissions. Sources: <a href="https://www.ft.com/content/eb1621c8-e50d-4974-b1e4-d175813ee8a7?syn-25a6b1a6=1">FT</a></li>
-<li>10 🟡 🏷️ hardware, funding <strong>Chip shares fall on AI spending concerns.</strong> Bloomberg describes a decline in chipmaker shares as investors reconsider the pace of AI infrastructure spending. Share prices reflect expectations, not measured changes in accelerator demand. Sources: <a href="https://www.bloomberg.com/news/newsletters/2026-11-06/investors-flee-chipmakers-fearing-end-of-ai-boom">Bloomberg</a></li>
-</ul>
-<h2 id="tools-amp-demos">🛠️ Tools &amp; Demos <a class="permalink" href="#tools-amp-demos" title="Permalink">#</a></h2>
-<p><em>3 items · 🔴 -0.3 sentiment</em></p>
-<ul>
-<li>10 🟡 🏷️ code, agents, enterprise <strong>Cult.fit describes internal tools built with Codex.</strong> In an OpenAI case study, Cult.fit describes using Codex across teams to create internal tools. The account is a vendor-published deployment example, not an independent productivity study. Sources: <a href="https://openai.com/index/cultfit-builds-with-codex">OpenAI</a></li>
-<li>10 🟡 🏷️ evals, voice <strong>Open ASR Leaderboard adds Egyptian and Nigerian English.</strong> Hugging Face added Egyptian and Nigerian English to its speech-recognition leaderboard. The added varieties make comparisons less dependent on standard English test sets. Sources: <a href="https://huggingface.co/blog/open-asr-leaderboard-liva">HuggingFace</a></li>
-<li>10 🔴 🏷️ robotics, evals <strong>AllenAI introduces ToyBlocks robot-learning test world.</strong> AllenAI published a controlled environment for robot learning and evaluation. The project provides a reproducible test setting rather than a claim about real-world deployment. Sources: <a href="https://huggingface.co/blog/allenai/toyblocks">HuggingFace</a></li>
-</ul>
-<h2 id="open-source-amp-emerging">🌱 Open Source &amp; Emerging <a class="permalink" href="#open-source-amp-emerging" title="Permalink">#</a></h2>
-<p><em>4 items · 🟡 +0.0 sentiment</em></p>
-<ul>
-<li>10 🌱 🟡 🏷️ opensource, robotics, models <strong>Nvidia publishes Cosmos 3 open world-simulation models.</strong> Nvidia announced open models for interactive world simulation via Hugging Face. The release targets simulated environments rather than a deployed physical robot. Sources: <a href="https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation">HuggingFace</a></li>
-<li>8 🌱 🟡 🏷️ agents, opensource <strong>NousResearch/hermes-agent.</strong> An agent project on the open-source watchlist with a recent push. Its lifetime star count is not evidence of recent adoption. Sources: <a href="https://github.com/NousResearch/hermes-agent">GitHub NousResearch/hermes-agent</a></li>
-<li>8 🌱 🟡 🏷️ agents, code, opensource <strong>openclaw/clawsweeper.</strong> A repository tool that periodically reviews issues and pull requests and suggests closures with reasons. A recent push does not establish a new release. Sources: <a href="https://github.com/openclaw/clawsweeper">GitHub openclaw/clawsweeper</a></li>
-<li>6 🌱 🟡 🏷️ models, multimodal, opensource <strong>Qwen/Qwen3.8-27B.</strong> The 27B-parameter Qwen model is trending on Hugging Face as an image-text-to-text model. The reported likes and downloads are cumulative, not daily growth. Sources: <a href="https://huggingface.co/Qwen/Qwen3.8-27B">HuggingFace</a></li>
-</ul>
-<h2 id="prediction-markets">📈 Prediction Markets <a class="permalink" href="#prediction-markets" title="Permalink">#</a></h2>
-<p><em>5 markets · AI/policy</em></p>
-<ul>
-<li><strong>Will Anthropic's IPO valuation be between $1.50T and $1.75T?</strong> - 24.95% Yes (▼41.3pp 24h, $74K vol) · <a href="https://polymarket.com/event/what-will-anthropics-ipo-valuation-be">Polymarket</a></li>
-<li><strong>Next Astra Model (6.1+) released by November 15, 2026?</strong> - 61.5% Yes (▼30.5pp 24h, $141K vol) · <a href="https://polymarket.com/event/gpt-astra-6pt1-released-byptptpt">Polymarket</a></li>
-<li><strong>Will Anthropic's valuation hit (HIGH) $2.0T by December 31?</strong> - 33.5% Yes (▼28.0pp 24h, $962K vol) · <a href="https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31">Polymarket</a></li>
-<li><strong>Will Anthropic IPO by November 30, 2026?</strong> - 57% Yes (▼25.5pp 24h, $659K vol) · <a href="https://polymarket.com/event/anthropic-ipo-by">Polymarket</a></li>
-<li><strong>Will Anthropic IPO by November 25, 2026?</strong> - 50% Yes (▼25.0pp 24h, $57K vol) · <a href="https://polymarket.com/event/anthropic-ipo-by">Polymarket</a></li>
-</ul>
-<h2 id="discourse">💬 Discourse <a class="permalink" href="#discourse" title="Permalink">#</a></h2>
-<h3 id="rlocalllama">r/LocalLLaMA <a class="permalink" href="#rlocalllama" title="Permalink">#</a></h3>
-<ul>
-<li><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xoqc59/add_support_for_the_xing4_0_by_shuxiaoqiong_pull/">Community discusses proposed llama.cpp support for Xing4.0</a> A Reddit post points to a pull request for Xing4.0 support in llama.cpp and cites model specifications. A proposed integration is not evidence the change has merged.</li>
-<li><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xozbe6/ccore_glb3dcoder_dataset_is_here_3918_rendered/">Creator shares a 3D asset-generation dataset</a> The creator says the CCORE GLB-3D-Coder dataset contains 3,918 rendered examples across 40 domains. These counts come from the Reddit announcement.</li>
-<li><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xoo730/can_opus_weightspaceedit_qwen3827b_to_refuse_less/">Community experiment edits Qwen refusal behavior</a> A Reddit author describes using a frontier model to guide direct edits to Qwen3.8-27B weights. The described outcome is a personal experiment, not a replicated safety evaluation.</li>
-<li><a href="https://www.reddit.com/r/LocalLLaMA/comments/1xoq4vq/deepseekv41flash1017_on_one_rtx_3090_big_updates/">Delta Inference Engine author reports expanded quantization support</a> The author reports support for additional RAM configurations, Unsloth quantizations and basic multi-GPU use. The throughput figures are self-reported rather than independent benchmarks.</li>
-</ul>
-<h3 id="bluesky">Bluesky <a class="permalink" href="#bluesky" title="Permalink">#</a></h3>
-<ul>
-<li><a href="https://bsky.app/profile/cameronwilson.bsky.social/post/3mzm4ayse3q2o">@cameronwilson</a> Reporter says Australian police will not investigate OpenAI incident A Bluesky post says police will not open a criminal investigation into the reported Medicare statistics site incident because it was not formally reported. This is a social report, not a confirmed legal disposition.</li>
-</ul>
-<h3 id="hacker-news">Hacker News <a class="permalink" href="#hacker-news" title="Permalink">#</a></h3>
-<ul>
-<li><a href="https://ernie.baidu.com/release/ernie-5-5-flash-base/">HN</a> Baidu posts ERNIE 5.5 Flash Base release A Hacker News link points to Baidu's model release page. The social item does not include independent performance comparisons.</li>
-<li><a href="https://github.com/anthropics/claude-code/issues/107757">HN</a> Claude Code issue alleges email disclosure to websites A GitHub issue shared on Hacker News raises a possible privacy concern about outbound requests. Treat it as a reported issue, not a verified product-wide behavior.</li>
-<li><a href="https://village.dev/blog/closed-ai-models-now-dominate-the-price-performance-frontier/">HN</a> Blog compares closed and open model price-performance A Hacker News link shares a blog arguing closed models lead on its price-performance comparison. The conclusion depends on the author's chosen models, prices and tests.</li>
 </ul></article>]]></content>
   </entry>
 </feed>

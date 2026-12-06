@@ -1,5 +1,5 @@
 // AIgregator service worker — minimal cache-first for assets, network-first for HTML
-const CACHE = "aigregator-b76d683666";
+const CACHE = "aigregator-304ac0c5e3";
 const ASSETS = [
   "./",
   "./index.html",
