@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """A stateful stand-in for the `gh` CLI, for tests only.
 
-State lives in the JSON file named by FAKE_GH_STATE: {"issues": [...], "prs": {"7": {...}},
-"labels": [], "calls": []}.  Every invocation is appended to "calls"; mutating commands change
-the state so a test can assert on the end result.  Only the subcommands the watchdog and the
-investigator use are implemented; anything else exits 99 so a typo cannot pass silently.
+State lives in the JSON file named by FAKE_GH_STATE: {"issues": [...], "labels": [],
+"calls": []}.  Every invocation is appended to "calls"; mutating commands change the state so
+a test can assert on the end result.  Only the subcommands the watchdog uses (issue list,
+issue create, label create) are implemented; anything else exits 99 so a typo cannot pass
+silently.
 """
 import json
 import os
@@ -61,46 +62,9 @@ def main():
                                 "author": {"login": "app/github-actions", "is_bot": True},
                                 "labels": [{"name": n} for n in f.get("label", [])], "comments": []})
         out = f"https://github.com/o/r/issues/{number}\n"
-    elif (area, verb) == ("issue", "edit"):
-        issue = next(i for i in state["issues"] if str(i["number"]) == rest[0])
-        for n in f.get("add-label", []):
-            if n not in [lab["name"] for lab in issue["labels"]]:
-                issue["labels"].append({"name": n})
-        for n in f.get("remove-label", []):
-            issue["labels"] = [lab for lab in issue["labels"] if lab["name"] != n]
-    elif (area, verb) == ("issue", "comment"):
-        issue = next(i for i in state["issues"] if str(i["number"]) == rest[0])
-        text = open(f["body-file"][0], encoding="utf-8").read() if "body-file" in f else f["body"][0]
-        issue.setdefault("comments", []).append(text)
-    elif (area, verb) == ("issue", "close"):
-        issue = next(i for i in state["issues"] if str(i["number"]) == rest[0])
-        issue["state"] = "closed"
-        if "comment" in f:
-            issue.setdefault("comments", []).append(f["comment"][0])
     elif (area, verb) == ("label", "create"):
         if rest[0] not in state.setdefault("labels", []):
             state["labels"].append(rest[0])
-    elif (area, verb) == ("pr", "view"):
-        pr = state["prs"].get(rest[0])
-        if pr is None:
-            save(state)
-            print("no pull requests found", file=sys.stderr)
-            sys.exit(1)
-        out = json.dumps(pick(pr, f["json"][0]))
-    elif (area, verb) == ("pr", "checks"):
-        pr = state["prs"][rest[0]]
-        out = json.dumps(pr.get("checks", []))
-        save(state)
-        print(out)
-        sys.exit(8 if any(c["bucket"] == "pending" for c in pr.get("checks", [])) else 0)
-    elif (area, verb) == ("pr", "merge"):
-        pr = state["prs"][rest[0]]
-        sha = f.get("match-head-commit", [None])[0]
-        if sha and sha != pr["headRefOid"]:
-            save(state)
-            print("head commit changed", file=sys.stderr)
-            sys.exit(1)
-        pr["state"] = "MERGED"
     else:
         save(state)
         print(f"fake gh: unsupported {area} {verb}", file=sys.stderr)

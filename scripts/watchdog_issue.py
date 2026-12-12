@@ -5,8 +5,8 @@ Runs in .github/workflows/run-watchdog.yml with the job's own GITHUB_TOKEN (issu
 no personal token is involved and it works even when the host that runs the crons is down.
 
 The issue body is composed only from constants and short sanitized check details; the machine
-marker on its last line is what the host-side investigator parses (strictly) to learn which
-run failed.  The investigator re-verifies the run itself and does not trust this text.
+marker on its last line is a strict, parseable record of which run failed.  Anything that acts
+on an issue should re-verify the run itself (scripts/verify_run.py) and not trust this text.
 """
 from __future__ import annotations
 
@@ -73,8 +73,9 @@ def body_for(result: dict, run_url: str) -> str:
     if run_url:
         lines += [f"Workflow run: {run_url}", ""]
     lines += [
-        "Opened automatically by `.github/workflows/run-watchdog.yml`. The investigator re-verifies "
-        "the run itself before acting and does not rely on this text.",
+        "Opened automatically by `.github/workflows/run-watchdog.yml`. This text is a report, not "
+        "proof: before acting, re-check with "
+        f"`python3 scripts/verify_run.py --kind {kind} --target {target}` on a fresh checkout of main.",
         MARKER.format(kind=kind, target=target, klass=klass),
     ]
     return "\n".join(lines) + "\n"

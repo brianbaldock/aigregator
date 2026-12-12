@@ -10,7 +10,7 @@ roundup as published while its page was a 404):
           page and the live weekly index are byte-identical to the checked-out docs.
 
 Run it from a checkout of the ref you want judged: the watchdog workflow runs it on main, and
-the investigator runs it on a freshly fetched origin/main.
+the weekly brief and wrapper run it with --local on the working tree before reporting OK.
 
 Exit 0: healthy, or not yet due.  Exit 1: failed.  Exit 2: usage error.
 """

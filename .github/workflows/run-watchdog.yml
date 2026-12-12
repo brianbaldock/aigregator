@@ -1,8 +1,7 @@
 name: Run watchdog
 
 # Independent of the host that runs the crons. If a scheduled run did not publish, open a
-# GitHub issue; the host-side investigator (scripts/bugfix_dispatch.py) picks it up.
-# Judged by artifact (scripts/verify_run.py), never by a wrapper's status string.
+# GitHub issue. Judged by artifact (scripts/verify_run.py), never by a wrapper's status string.
 
 on:
   schedule:

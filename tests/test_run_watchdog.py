@@ -4,6 +4,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import stat
 import sys
@@ -232,7 +233,6 @@ class FakeGhCase(unittest.TestCase):
 
     def seed(self, **state):
         state.setdefault("issues", [])
-        state.setdefault("prs", {})
         self.state_path.write_text(json.dumps(state))
 
     def state(self):
@@ -257,6 +257,20 @@ class WatchdogIssueTests(FakeGhCase):
         self.assertEqual({lab["name"] for lab in issue["labels"]}, {"bug", "run-failure", "auto-detected", "daily"})
         self.assertIn("<!-- aig-watchdog v1 kind=daily target=2026-12-11 class=not-committed -->", issue["body"])
         self.assertIn("https://example/run/1", issue["body"])
+
+    def test_the_recheck_command_in_the_body_is_one_the_verifier_accepts(self):
+        # The body tells whoever acts on the issue how to re-check the run. A command that
+        # does not parse (exit 2) would send them to run something that cannot work.
+        self.seed()
+        result = failed_result(kind="weekly", target="2026-W50", klass="not-built")
+        watchdog_issue.file_issue(result, "o/r", "", self.gh)
+        body = self.state()["issues"][0]["body"]
+        found = re.search(r"`python3 scripts/verify_run\.py ([^`]+)`", body)
+        if found is None:
+            self.fail(body)
+        argv = found.group(1).split()
+        self.assertEqual(argv, ["--kind", "weekly", "--target", "2026-W50"])
+        self.assertIn(verify_run.main([*argv, "--local", "--repo", str(self.tmp)]), (0, 1))
 
     def test_an_open_issue_for_the_same_run_is_not_duplicated(self):
         self.seed(issues=[{"number": 5, "title": "[auto] daily 2026-12-11 not published", "state": "open",
