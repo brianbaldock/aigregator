@@ -1,0 +1,82 @@
+name: Run watchdog
+
+# Independent of the host that runs the crons. If a scheduled run did not publish, open a
+# GitHub issue; the host-side investigator (scripts/bugfix_dispatch.py) picks it up.
+# Judged by artifact (scripts/verify_run.py), never by a wrapper's status string.
+
+on:
+  schedule:
+    - cron: '17 15 * * *'   # daily edition, 77 minutes after the 14:00 UTC run
+    - cron: '17 23 * * 4'   # weekly roundup, after the Thursday 22:00 UTC build and 22:40 social tail
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: Which run to check
+        type: choice
+        options: [daily, weekly]
+        default: daily
+      target:
+        description: 'YYYY-MM-DD (daily) or YYYY-Www (weekly). Blank means the current one.'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: run-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Pick the run to check
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          IN_KIND: ${{ inputs.kind }}
+          IN_TARGET: ${{ inputs.target }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            kind=daily
+            [ "$SCHEDULE" = "17 23 * * 4" ] && kind=weekly
+            target=""
+          else
+            kind="$IN_KIND"
+            target="$IN_TARGET"
+          fi
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+          echo "target=$target" >> "$GITHUB_OUTPUT"
+
+      - name: Verify the run published
+        id: verify
+        env:
+          KIND: ${{ steps.pick.outputs.kind }}
+          TARGET: ${{ steps.pick.outputs.target }}
+        run: |
+          args=(--kind "$KIND" --retries 4 --delay 20 --json)
+          [ -n "$TARGET" ] && args+=(--target "$TARGET")
+          rc=0
+          python3 scripts/verify_run.py "${args[@]}" > result.json || rc=$?
+          cat result.json
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+
+      - name: Open an issue if it failed
+        if: steps.verify.outputs.rc == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/watchdog_issue.py --result result.json --repo "$GITHUB_REPOSITORY" \
+            --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+
+      - name: Fail this job if the run failed
+        if: steps.verify.outputs.rc != '0'
+        run: exit 1
