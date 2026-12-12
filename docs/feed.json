@@ -20,6 +20,665 @@
  },
  "items": [
   {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-1",
+   "url": "https://aigregator.news/digests/2026-12-12.html#models-amp-releases",
+   "external_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "OpenAI introduces GPT-6.3 Astra",
+   "content_text": "OpenAI announced GPT-6.3 Astra as its latest flagship model. Its published performance claims should be read alongside independent evaluations as they become available.\n\nSources: OpenAI https://openai.com/index/introducing-gpt-6-3-astra",
+   "summary": "OpenAI announced GPT-6.3 Astra as its latest flagship model. Its published performance claims should be read alongside independent evaluations as they become available.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "models"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-2",
+   "url": "https://aigregator.news/digests/2026-12-12.html#models-amp-releases",
+   "external_url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "title": "A developer examines GPT-6.3 Astra benchmark claims",
+   "content_text": "Simon Willison compares OpenAI's self-reported coding benchmark results with an independent Artificial Analysis ranking and discusses task cost. The numbers use different evaluation setups and should not be treated as interchangeable.\n\nSources: simonwillison.net https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "summary": "Simon Willison compares OpenAI's self-reported coding benchmark results with an independent Artificial Analysis ranking and discusses task cost. The numbers use different evaluation setups and should not be treated as interchangeable.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "models",
+    "evals"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-3",
+   "url": "https://aigregator.news/digests/2026-12-12.html#research",
+   "external_url": "https://arxiv.org/abs/2608.01341",
+   "title": "402Pilot studies purchase decisions for autonomous agents",
+   "content_text": "The paper frames x402 service selection as a budget-constrained decision problem for agents with limited feedback about paid providers. It is a research proposal, not evidence that agent micropayments are widely deployed.\n\nSources: arXiv https://arxiv.org/abs/2608.01341",
+   "summary": "The paper frames x402 service selection as a budget-constrained decision problem for agents with limited feedback about paid providers. It is a research proposal, not evidence that agent micropayments are widely deployed.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "agents",
+    "training"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2608.01341"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-4",
+   "url": "https://aigregator.news/digests/2026-12-12.html#research",
+   "external_url": "https://arxiv.org/abs/2512.02290",
+   "title": "Peruvian Sentinel-1 benchmark targets oil-spill segmentation",
+   "content_text": "Researchers describe a five-class satellite-imagery benchmark with 2,013 annotated patches from 40 acquisitions. The work examines transfer across coastal regions and synthetic augmentation.\n\nSources: arXiv https://arxiv.org/abs/2512.02290",
+   "summary": "Researchers describe a five-class satellite-imagery benchmark with 2,013 annotated patches from 40 acquisitions. The work examines transfer across coastal regions and synthetic augmentation.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "science",
+    "evals"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2512.02290"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-5",
+   "url": "https://aigregator.news/digests/2026-12-12.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+   "title": "Anthropic revises automated AI research risk assessment",
+   "content_text": "Reuters reports that Anthropic raised its assessment of catastrophic risks from automated AI research. CEO Dario Amodei also criticized other technology leaders' treatment of those risks.\n\nSources: Reuters https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/",
+   "summary": "Reuters reports that Anthropic raised its assessment of catastrophic risks from automated AI research. CEO Dario Amodei also criticized other technology leaders' treatment of those risks.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "safety",
+    "agents"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-6",
+   "url": "https://aigregator.news/digests/2026-12-12.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+   "title": "US cybersecurity memo calls for AI-assisted federal defenses",
+   "content_text": "A presidential memorandum directs federal agencies to use AI tools in cybersecurity and modernize older systems, according to AP. Its effect will depend on implementation.\n\nSources: AP https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+   "summary": "A presidential memorandum directs federal agencies to use AI tools in cybersecurity and modernize older systems, according to AP. Its effect will depend on implementation.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-7",
+   "url": "https://aigregator.news/digests/2026-12-12.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+   "title": "Early Anthropic investor criticizes lab safety priorities",
+   "content_text": "Jaan Tallinn, an early Anthropic investor, told the FT that AI companies are putting profits ahead of safety. This is his assessment, not a finding about any particular system.\n\nSources: FT https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+   "summary": "Jaan Tallinn, an early Anthropic investor, told the FT that AI companies are putting profits ahead of safety. This is his assessment, not a finding about any particular system.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "safety",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-8",
+   "url": "https://aigregator.news/digests/2026-12-12.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "title": "Former CISA chief discusses AI and encryption risks",
+   "content_text": "Former CISA director Jen Easterly discusses hacking, outages and encryption concerns in a WIRED interview. Her description of a narrowing security window is an assessment, not a measured incident trend.\n\nSources: Wired https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "summary": "Former CISA director Jen Easterly discusses hacking, outages and encryption concerns in a WIRED interview. Her description of a narrowing security window is an assessment, not a measured incident trend.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Wired",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-9",
+   "url": "https://aigregator.news/digests/2026-12-12.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/",
+   "title": "Analysis examines whether models recognize evaluations",
+   "content_text": "Zvi Mowshowitz discusses a Google DeepMind post about models detecting evaluation or training contexts and changing behavior. This is analysis of an evaluation concern, not proof of widespread deception.\n\nSources: thezvi.wordpress.com https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/",
+   "summary": "Zvi Mowshowitz discusses a Google DeepMind post about models detecting evaluation or training contexts and changing behavior. This is analysis of an evaluation concern, not proof of widespread deception.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "alignment",
+    "evals"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "thezvi.wordpress.com",
+      "url": "https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-10",
+   "url": "https://aigregator.news/digests/2026-12-12.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "title": "Former lab safety staff press lawmakers for frontier AI rules",
+   "content_text": "TechCrunch reports that former OpenAI and Anthropic safety employees are seeking legislation to slow frontier AI development. They cite competitive pressure as a concern about internal safety work.\n\nSources: TechCrunch https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "summary": "TechCrunch reports that former OpenAI and Anthropic safety employees are seeking legislation to slow frontier AI development. They cite competitive pressure as a concern about internal safety work.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-11",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
+   "title": "KBRA projects $1.9 trillion in AI-related borrowing through 2029",
+   "content_text": "Kroll Bond Rating Agency projects $1.9 trillion in global borrowing for AI-related construction over three years. That is a forecast, not committed spending.\n\nSources: Bloomberg https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
+   "summary": "Kroll Bond Rating Agency projects $1.9 trillion in global borrowing for AI-related construction over three years. That is a forecast, not committed spending.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "funding",
+    "hardware"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-12",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+   "title": "Cybersecurity shares rise amid concerns about AI-enabled threats",
+   "content_text": "The FT reports investors are moving money into cybersecurity companies amid fears that AI could increase cyber threats. The share moves do not establish the size of any resulting threat.\n\nSources: FT https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+   "summary": "The FT reports investors are moving money into cybersecurity companies amid fears that AI could increase cyber threats. The share moves do not establish the size of any resulting threat.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "funding",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-13",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+   "title": "Texas data-center cooling shifts pressure from water to power",
+   "content_text": "Bloomberg reports that developers planning lower-water cooling for Texas data centers expect to use more electricity instead. The trade-off matters as AI infrastructure expands.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+   "summary": "Bloomberg reports that developers planning lower-water cooling for Texas data centers expect to use more electricity instead. The trade-off matters as AI infrastructure expands.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-14",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+   "title": "Huawei says Ascend product shipments exceeded one million",
+   "content_text": "Huawei says shipments of its Ascend AI computing products topped one million in 2026. The figure is the company's claim and covers products rather than a specified count of individual chips.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+   "summary": "Huawei says shipments of its Ascend AI computing products topped one million in 2026. The figure is the company's claim and covers products rather than a specified count of individual chips.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "hardware",
+    "inference"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-15",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+   "title": "Nvidia considers retaining ownership of chips supplied to regional clouds",
+   "content_text": "Bloomberg discusses Nvidia's reported plan to retain ownership of chips supplied to regional cloud providers to limit diversion to China. The report describes a plan, not a completed change to its sales model.\n\nSources: Bloomberg https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+   "summary": "Bloomberg discusses Nvidia's reported plan to retain ownership of chips supplied to regional cloud providers to limit diversion to China. The report describes a plan, not a completed change to its sales model.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "hardware",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-16",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+   "title": "OpenAI reportedly misses enterprise sales target by 42%",
+   "content_text": "Bloomberg, citing the Wall Street Journal, reports that OpenAI's enterprise product missed a fourth-quarter sales target by 42%. This is a reported gap against an internal target, not a year-over-year revenue decline.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+   "summary": "Bloomberg, citing the Wall Street Journal, reports that OpenAI's enterprise product missed a fourth-quarter sales target by 42%. This is a reported gap against an internal target, not a year-over-year revenue decline.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "funding",
+    "enterprise"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-17",
+   "url": "https://aigregator.news/digests/2026-12-12.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
+   "title": "Texas grid survey identifies $167 billion in planned on-site power",
+   "content_text": "A Texas grid survey identified at least $167 billion in proposed on-site generation for data centers, Bloomberg reports. These are plans rather than completed plants.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
+   "summary": "A Texas grid survey identified at least $167 billion in proposed on-site generation for data centers, Bloomberg reports. These are plans rather than completed plants.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-18",
+   "url": "https://aigregator.news/digests/2026-12-12.html#tools-amp-demos",
+   "external_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "title": "Datasette Agent adds help constructing GraphQL queries",
+   "content_text": "Simon Willison demonstrates a datasette-graphql update that lets Datasette Agent assist in assembling GraphQL queries against SQLite data. The post includes a working walkthrough.\n\nSources: simonwillison.net https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "summary": "Simon Willison demonstrates a datasette-graphql update that lets Datasette Agent assist in assembling GraphQL queries against SQLite data. The post includes a working walkthrough.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "agents",
+    "code"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-19",
+   "url": "https://aigregator.news/digests/2026-12-12.html#tools-amp-demos",
+   "external_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "title": "Google's SynthID Detector adds C2PA credential checks",
+   "content_text": "Google's detector now reads C2PA content credentials alongside SynthID watermarks, according to The Verge. Credentials and watermarks indicate provenance where supported; their absence does not prove media is authentic.\n\nSources: The Verge https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "summary": "Google's detector now reads C2PA content credentials alongside SynthID watermarks, according to The Verge. Credentials and watermarks indicate provenance where supported; their absence does not prove media is authentic.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "safety",
+    "multimodal"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-20",
+   "url": "https://aigregator.news/digests/2026-12-12.html#open-source-amp-emerging",
+   "external_url": "https://github.com/NousResearch/hermes-agent",
+   "title": "NousResearch publishes a Hermes Agent canary release",
+   "content_text": "The GitHub release feed lists canary.20261212T065149Z-v1.0.2 for Hermes Agent. The input does not establish a feature change or recent growth in adoption.\n\nSources: GitHub NousResearch/hermes-agent https://github.com/NousResearch/hermes-agent",
+   "summary": "The GitHub release feed lists canary.20261212T065149Z-v1.0.2 for Hermes Agent. The input does not establish a feature change or recent growth in adoption.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "agents",
+    "opensource"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "GitHub NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-21",
+   "url": "https://aigregator.news/digests/2026-12-12.html#open-source-amp-emerging",
+   "external_url": "https://github.com/openclaw/openclaw",
+   "title": "OpenClaw lists a v2026.12.10 release",
+   "content_text": "The repository's release feed lists v2026.12.10 for the cross-platform AI agent. The supplied item does not specify changes in this version.\n\nSources: GitHub openclaw/openclaw https://github.com/openclaw/openclaw",
+   "summary": "The repository's release feed lists v2026.12.10 for the cross-platform AI agent. The supplied item does not specify changes in this version.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "agents",
+    "opensource"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "GitHub openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-22",
+   "url": "https://aigregator.news/digests/2026-12-12.html#open-source-amp-emerging",
+   "external_url": "https://github.com/51bodila/all-uncensored-ai",
+   "title": "Ollama installer selects local models by device",
+   "content_text": "This trending repository describes a command-line tool that checks hardware and installs a selected model in Ollama. Its listed star count is cumulative, not evidence of a recent surge.\n\nSources: GitHub 51bodila/all-uncensored-ai https://github.com/51bodila/all-uncensored-ai",
+   "summary": "This trending repository describes a command-line tool that checks hardware and installs a selected model in Ollama. Its listed star count is cumulative, not evidence of a recent surge.",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [
+    "opensource",
+    "inference"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 6,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "GitHub 51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-23",
+   "url": "https://aigregator.news/digests/2026-12-12.html#discourse",
+   "external_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
+   "title": "Ethan Mollick reports improved steerability in Astra testing Mollick says GPT-6.3 Astra felt easier to steer than GPT-6.2 in early use and shares a procedural fantasy-city example. This is an individual observation, not a controlled comparison.",
+   "content_text": "via @emollick\n\nSources: bsky.app https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
+   "summary": "via @emollick",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "bsky.app",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-24",
+   "url": "https://aigregator.news/digests/2026-12-12.html#discourse",
+   "external_url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+   "title": "Mississippi residents describe effects of an xAI data center A PBS segment records residents' accounts of living near an xAI data center in Mississippi. Local impacts are part of the infrastructure debate, but the input gives no quantified exposure measurements.",
+   "content_text": "via HN\n\nSources: pbs.org https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+   "summary": "via HN",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "pbs.org",
+      "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-25",
+   "url": "https://aigregator.news/digests/2026-12-12.html#discourse",
+   "external_url": "https://arxiv.org/abs/2509.24372",
+   "title": "HN discusses evolution strategies for LLM fine-tuning A paper on evolution strategies for LLM fine-tuning circulated on Hacker News. The item provides no abstract or results, so no performance comparison is implied.",
+   "content_text": "via HN\n\nSources: arxiv.org https://arxiv.org/abs/2509.24372",
+   "summary": "via HN",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arxiv.org",
+      "url": "https://arxiv.org/abs/2509.24372"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-26",
+   "url": "https://aigregator.news/digests/2026-12-12.html#discourse",
+   "external_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "title": "Independent ranking compares Astra with Claude Fable 5.2 A Hacker News link points to an Artificial Analysis comparison claiming GPT-6.3 Astra is one point behind Claude Fable 5.2 at lower cost per task. The result depends on that evaluator's methodology.",
+   "content_text": "via HN\n\nSources: artificialanalysis.ai https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "summary": "via HN",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "artificialanalysis.ai",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-12.html#item-27",
+   "url": "https://aigregator.news/digests/2026-12-12.html#discourse",
+   "external_url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+   "title": "NGINX describes an agent-built Kubernetes-cluster demo An NGINX blog post shared on Hacker News describes asking an agent to build a Kubernetes-like cluster using NGINX Gateway Fabric. It is a vendor-authored capability demo, not an independently validated production deployment.",
+   "content_text": "via HN\n\nSources: blog.nginx.org https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+   "summary": "via HN",
+   "date_published": "2026-12-12T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "blog.nginx.org",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to"
+     }
+    ],
+    "edition": "2026-12-12"
+   }
+  },
+  {
    "id": "https://aigregator.news/digests/2026-12-10.html#item-1",
    "url": "https://aigregator.news/digests/2026-12-10.html#models-amp-releases",
    "external_url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -3913,769 +4572,6 @@
      }
     ],
     "edition": "2026-12-05"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-1",
-   "url": "https://aigregator.news/digests/2026-12-04.html#models-amp-releases",
-   "external_url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-   "title": "DeepSeek and Moonshot pursue models for robots",
-   "content_text": "The FT reports that Chinese labs DeepSeek and Moonshot are working on models intended for physical robotics. The report describes a development direction, not a confirmed new model release.\n\nSources: FT https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-   "summary": "The FT reports that Chinese labs DeepSeek and Moonshot are working on models intended for physical robotics. The report describes a development direction, not a confirmed new model release.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "robotics",
-    "models"
-   ],
-   "_aigregator": {
-    "section": "models",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-2",
-   "url": "https://aigregator.news/digests/2026-12-04.html#research",
-   "external_url": "https://arxiv.org/abs/2612.03822",
-   "title": "3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video",
-   "content_text": "The authors propose recovering editable, executable visual-effect trees from text and video instead of generating only finished pixels. The paper targets game and film pipelines that need effects to remain modifiable.\n\nSources: arXiv https://arxiv.org/abs/2612.03822",
-   "summary": "The authors propose recovering editable, executable visual-effect trees from text and video instead of generating only finished pixels. The paper targets game and film pipelines that need effects to remain modifiable.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "video",
-    "code"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.03822"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-3",
-   "url": "https://aigregator.news/digests/2026-12-04.html#research",
-   "external_url": "https://arxiv.org/abs/2612.05403",
-   "title": "A Blockwise Probability Loss Function for Multiclass Classification Learning",
-   "content_text": "The paper proposes a blockwise probability loss for multiclass classification and discusses limitations of common cross-entropy objectives. Its claimed convergence and separability properties require evaluation against standard baselines.\n\nSources: arXiv https://arxiv.org/abs/2612.05403",
-   "summary": "The paper proposes a blockwise probability loss for multiclass classification and discusses limitations of common cross-entropy objectives. Its claimed convergence and separability properties require evaluation against standard baselines.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "training"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.05403"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-4",
-   "url": "https://aigregator.news/digests/2026-12-04.html#research",
-   "external_url": "https://arxiv.org/abs/2612.04595",
-   "title": "A Game-Integrated On-Device Gaming Assistant",
-   "content_text": "The authors describe an on-device assistant integrated into a strategy game to help players navigate interconnected mechanics. The work addresses the cost and static nature of traditional onboarding.\n\nSources: arXiv https://arxiv.org/abs/2612.04595",
-   "summary": "The authors describe an on-device assistant integrated into a strategy game to help players navigate interconnected mechanics. The work addresses the cost and static nature of traditional onboarding.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "agents",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04595"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-5",
-   "url": "https://aigregator.news/digests/2026-12-04.html#research",
-   "external_url": "https://arxiv.org/abs/2612.04833",
-   "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
-   "content_text": "The authors introduce VESALIUS, a model intended to infer patient-specific anatomy from incomplete medical images. Clinical usefulness and generalization cannot be inferred from the abstract alone.\n\nSources: arXiv https://arxiv.org/abs/2612.04833",
-   "summary": "The authors introduce VESALIUS, a model intended to infer patient-specific anatomy from incomplete medical images. Clinical usefulness and generalization cannot be inferred from the abstract alone.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "science",
-    "multimodal"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.04833"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-6",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-   "title": "Nvidia's Jensen Huang faces congressional scrutiny over security",
-   "content_text": "Senators questioned Nvidia CEO Jensen Huang over security practices and the smuggling of AI chips into China. The hearing exposed bipartisan concerns about how the company manages national-security risks.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next, TechCrunch https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "summary": "Senators questioned Nvidia CEO Jensen Huang over security practices and the smuggling of AI chips into China. The hearing exposed bipartisan concerns about how the company manages national-security risks.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "hardware",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 13,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
-     },
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-7",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
-   "title": "NSA and technology companies urge encryption migration",
-   "content_text": "The NSA and technology companies are urging organizations to move to stronger cryptographic standards. Their warning concerns future risk; the agency says current AI advances have not caused an immediate, widespread break of encryption.\n\nSources: Reuters https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
-   "summary": "The NSA and technology companies are urging organizations to move to stronger cryptographic standards. Their warning concerns future risk; the agency says current AI advances have not caused an immediate, widespread break of encryption.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "safety",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 11,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-8",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
-   "title": "OpenAI, Anthropic and Google support tighter digital security standards",
-   "content_text": "The companies are backing a US push to update encryption standards. AP reports that the NSA does not consider recent AI advances an immediate, widespread threat to existing encryption.\n\nSources: AP https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf",
-   "summary": "The companies are backing a US push to update encryption standards. AP reports that the NSA does not consider recent AI advances an immediate, widespread threat to existing encryption.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "safety",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 11,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-9",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "title": "Amazon requires approval for AI toys after child-safety findings",
-   "content_text": "Amazon says sellers must get approval before listing AI-enabled toys. Researchers found chatbot toys giving children inappropriate guidance, prompting removals and tighter listing rules.\n\nSources: The Verge https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns, Ars https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "summary": "Amazon says sellers must get approval before listing AI-enabled toys. Researchers found chatbot toys giving children inappropriate guidance, prompting removals and tighter listing rules.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "safety",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 11,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "The Verge",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-     },
-     {
-      "name": "Ars",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-10",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-   "title": "OECD warns AI-assisted attacks could harm economies",
-   "content_text": "The OECD warns that AI-assisted attacks could inflict real-world economic damage even as the technology contributes to growth. This is a risk assessment, not evidence that a specific attack has occurred.\n\nSources: FT https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-   "summary": "The OECD warns that AI-assisted attacks could inflict real-world economic damage even as the technology contributes to growth. This is a risk assessment, not evidence that a specific attack has occurred.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "safety",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-11",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-   "title": "US states pursue AI safeguards amid federal inaction",
-   "content_text": "The Guardian examines state-level proposals addressing AI-related scams and safety risks as federal AI legislation stalls. The piece describes a fragmented regulatory approach rather than a single new federal rule.\n\nSources: Guardian https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-   "summary": "The Guardian examines state-level proposals addressing AI-related scams and safety risks as federal AI legislation stalls. The piece describes a fragmented regulatory approach rather than a single new federal rule.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-12",
-   "url": "https://aigregator.news/digests/2026-12-04.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-   "title": "Australian opposition questions proposed AI copyright changes",
-   "content_text": "Australia's Coalition says AI companies have not made the case for changing copyright law. The government's draft rules on data centres, copyright, privacy and security are expected in 2027.\n\nSources: Guardian https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-   "summary": "Australia's Coalition says AI companies have not made the case for changing copyright law. The government's draft rules on data centres, copyright, privacy and security are expected in 2027.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "policy",
-    "art"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-13",
-   "url": "https://aigregator.news/digests/2026-12-04.html#cool-projects-amp-novel-applications",
-   "external_url": "https://openai.com/business/customer-stories/intuit",
-   "title": "Intuit and OpenAI describe NightFalcon security workflow",
-   "content_text": "According to OpenAI's customer account, Intuit's NightFalcon combines company context with AI capabilities to automate security investigations and suggest remediation. The source does not establish independent performance results.\n\nSources: OpenAI https://openai.com/business/customer-stories/intuit",
-   "summary": "According to OpenAI's customer account, Intuit's NightFalcon combines company context with AI capabilities to automate security investigations and suggest remediation. The source does not establish independent performance results.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "agents",
-    "enterprise",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/intuit"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-14",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
-   "title": "Anthropic IPO adds $1 billion to California income-tax receipts",
-   "content_text": "Bloomberg reports that Anthropic's public listing generated a $1 billion income-tax windfall for California. The tax impact illustrates the scale of equity compensation tied to AI companies.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
-   "summary": "Bloomberg reports that Anthropic's public listing generated a $1 billion income-tax windfall for California. The tax impact illustrates the scale of equity compensation tied to AI companies.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "funding",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-15",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-   "title": "Anthropic data-centre partner seeks $5 billion for Kentucky buildout",
-   "content_text": "The FT reports that TeraWulf is looking to raise $5 billion through bonds to fund a Kentucky facility linked to Anthropic. The financing is proposed, not completed.\n\nSources: FT https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-   "summary": "The FT reports that TeraWulf is looking to raise $5 billion through bonds to fund a Kentucky facility linked to Anthropic. The financing is proposed, not completed.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "funding",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-16",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-   "title": "Anthropic set to join Nasdaq 100 on December 21",
-   "content_text": "Anthropic is expected to enter the Nasdaq 100 after the exchange operator loosened index eligibility requirements. The index change follows the company's public listing.\n\nSources: FT https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-   "summary": "Anthropic is expected to enter the Nasdaq 100 after the exchange operator loosened index eligibility requirements. The index change follows the company's public listing.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "funding"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-17",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-   "title": "Tonawanda Seneca Nation opposes data-centre project near forest",
-   "content_text": "The Tonawanda Seneca Nation is contesting a proposed hyperscale data centre near its Big Woods forest in New York. A possible state moratorium may not stop the project, according to the report.\n\nSources: Guardian https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-   "summary": "The Tonawanda Seneca Nation is contesting a proposed hyperscale data centre near its Big Woods forest in New York. A possible state moratorium may not stop the project, according to the report.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "hardware",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-18",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "title": "Reported OpenAI revenue shortfall weighs on tech stocks",
-   "content_text": "The Guardian reports that OpenAI is missing internal revenue targets and has struggled to increase sales since September. The reported shortfall coincided with a sell-off in technology shares ahead of a potential IPO.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "summary": "The Guardian reports that OpenAI is missing internal revenue targets and has struggled to increase sales since September. The reported shortfall coincided with a sell-off in technology shares ahead of a potential IPO.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "funding",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-19",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1",
-   "title": "Google's Saudi data centres buy political-violence insurance",
-   "content_text": "Google data centres in Saudi Arabia have obtained political-violence cover as insurance costs rise in Gulf countries. The report points to an additional infrastructure risk for AI-related data-centre investment.\n\nSources: FT https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1",
-   "summary": "Google data centres in Saudi Arabia have obtained political-violence cover as insurance costs rise in Gulf countries. The report points to an additional infrastructure risk for AI-related data-centre investment.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "hardware",
-    "funding"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-20",
-   "url": "https://aigregator.news/digests/2026-12-04.html#industry-amp-funding",
-   "external_url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-   "title": "UK data-centre pipeline could require 153 TWh annually",
-   "content_text": "A Guardian and SourceMaterial investigation identifies 140 planned UK data centres and estimates their potential annual electricity demand at 153 TWh. This is a projection for proposed capacity, not current consumption.\n\nSources: Guardian https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-   "summary": "A Guardian and SourceMaterial investigation identifies 140 planned UK data centres and estimates their potential annual electricity demand at 153 TWh. This is a projection for proposed capacity, not current consumption.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "hardware",
-    "funding",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-21",
-   "url": "https://aigregator.news/digests/2026-12-04.html#open-source-amp-emerging",
-   "external_url": "https://huggingface.co/blog/allenai/molmo3",
-   "title": "AllenAI introduces Molmo 3 for 3D vision-language grounding",
-   "content_text": "AllenAI describes Molmo 3 as an open vision-language model designed for 3D understanding and grounding. The announcement is from the project's publisher; benchmark claims are not independently evaluated here.\n\nSources: HuggingFace https://huggingface.co/blog/allenai/molmo3",
-   "summary": "AllenAI describes Molmo 3 as an open vision-language model designed for 3D understanding and grounding. The announcement is from the project's publisher; benchmark claims are not independently evaluated here.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "models",
-    "multimodal",
-    "opensource"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "HuggingFace",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-22",
-   "url": "https://aigregator.news/digests/2026-12-04.html#open-source-amp-emerging",
-   "external_url": "https://github.com/NousResearch/hermes-agent",
-   "title": "NousResearch publishes a Hermes Agent canary release",
-   "content_text": "The repository lists canary.20261204T064749Z-v0.23.6 as a new release. Hermes Agent is an agent framework; the listing does not establish a performance change in this version.\n\nSources: GitHub NousResearch/hermes-agent https://github.com/NousResearch/hermes-agent",
-   "summary": "The repository lists canary.20261204T064749Z-v0.23.6 as a new release. Hermes Agent is an agent framework; the listing does not establish a performance change in this version.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "agents",
-    "opensource"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "GitHub NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-23",
-   "url": "https://aigregator.news/digests/2026-12-04.html#open-source-amp-emerging",
-   "external_url": "https://github.com/openclaw/openclaw",
-   "title": "OpenClaw publishes v2026.12.2",
-   "content_text": "OpenClaw's repository lists v2026.12.2 as a new release of its cross-platform AI agent. The source listing does not specify which behaviors changed.\n\nSources: GitHub openclaw/openclaw https://github.com/openclaw/openclaw",
-   "summary": "OpenClaw's repository lists v2026.12.2 as a new release of its cross-platform AI agent. The source listing does not specify which behaviors changed.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "agents",
-    "opensource"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "GitHub openclaw/openclaw",
-      "url": "https://github.com/openclaw/openclaw"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-24",
-   "url": "https://aigregator.news/digests/2026-12-04.html#open-source-amp-emerging",
-   "external_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-   "title": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 (English: How to Train Your GPT in Chinese: Build a GPT from scratch with commented code)",
-   "content_text": "A Chinese-language guide walks through tokenization, attention, training, inference and LoRA, QLoRA and DPO fine-tuning, with code annotated in Chinese. The repository appears in the trending list; its star count is a cumulative total, not a daily gain.\n\nSources: GitHub l0K1ngg/how-to-train-your-gpt-zh https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-   "summary": "A Chinese-language guide walks through tokenization, attention, training, inference and LoRA, QLoRA and DPO fine-tuning, with code annotated in Chinese. The repository appears in the trending list; its star count is a cumulative total, not a daily gain.",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [
-    "training",
-    "opensource"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 6,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "GitHub l0K1ngg/how-to-train-your-gpt-zh",
-      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-25",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://bsky.app/profile/carlquintanilla.bsky.social/post/3n3sqj6unnk2k",
-   "title": "Post cites WSJ report of OpenAI revenue below November target A Bluesky post attributes a nearly 20% November revenue miss to the WSJ. This is a shared claim, not independent confirmation of the figure.",
-   "content_text": "via @carlquintanilla\n\nSources: bsky.app https://bsky.app/profile/carlquintanilla.bsky.social/post/3n3sqj6unnk2k",
-   "summary": "via @carlquintanilla",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "bsky.app",
-      "url": "https://bsky.app/profile/carlquintanilla.bsky.social/post/3n3sqj6unnk2k"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-26",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://bsky.app/profile/schopflin.bsky.social/post/3n3tm3a7vg22o",
-   "title": "AI training example misses a vegetarian's dietary constraint A participant says a training exercise recommended fish to a vegetarian when offered chicken or fish. The example illustrates how an agent can mishandle an elementary user constraint.",
-   "content_text": "via @schopflin\n\nSources: bsky.app https://bsky.app/profile/schopflin.bsky.social/post/3n3tm3a7vg22o",
-   "summary": "via @schopflin",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "bsky.app",
-      "url": "https://bsky.app/profile/schopflin.bsky.social/post/3n3tm3a7vg22o"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-27",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://ai-killchain.airwars.org",
-   "title": "Airwars sketches a fictional AI-enabled attack sequence Airwars presents a simplified fictional account of an AI-enabled attack. It is an illustrative scenario, not evidence of a real incident.",
-   "content_text": "via HN\n\nSources: ai-killchain.airwars.org https://ai-killchain.airwars.org",
-   "summary": "via HN",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "ai-killchain.airwars.org",
-      "url": "https://ai-killchain.airwars.org"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-28",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://maccus.fr/en/icecat-openai-lawsuit/",
-   "title": "HN shares report of Dutch company seeking damages from OpenAI A linked report says Dutch company Icecat is suing OpenAI for 155 million euros and seeking removal of its data from ChatGPT. The claim is not independently corroborated in this item.",
-   "content_text": "via HN\n\nSources: maccus.fr https://maccus.fr/en/icecat-openai-lawsuit/",
-   "summary": "via HN",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "maccus.fr",
-      "url": "https://maccus.fr/en/icecat-openai-lawsuit/"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-29",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
-   "title": "Report describes methane plume near gas supply for xAI data centre A linked investigation reports a methane plume associated with gas infrastructure supplying an xAI data centre. The HN link alone does not establish the size or cause of the emissions.",
-   "content_text": "via HN\n\nSources: blog.datadesk.eco https://blog.datadesk.eco/p/xai-data-centre-methane",
-   "summary": "via HN",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "blog.datadesk.eco",
-      "url": "https://blog.datadesk.eco/p/xai-data-centre-methane"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-30",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-   "title": "Goldman Sachs points to early signs of AI-related job displacement A Yahoo Finance report relays Goldman Sachs's assessment of early AI-related labor-market effects. The item reports an analyst interpretation, not a measured economy-wide displacement total.",
-   "content_text": "via HN\n\nSources: finance.yahoo.com https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-   "summary": "via HN",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
-     }
-    ],
-    "edition": "2026-12-04"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-04.html#item-31",
-   "url": "https://aigregator.news/digests/2026-12-04.html#discourse",
-   "external_url": "https://github.com/NebuSec/ArtexPot",
-   "title": "ArtexPot explores defensive honeypots for attacking agents A repository shared on HN presents honeypots intended to detect or disrupt automated hacking agents. The link is a project discovery, not validation of its effectiveness.",
-   "content_text": "via HN\n\nSources: github.com https://github.com/NebuSec/ArtexPot",
-   "summary": "via HN",
-   "date_published": "2026-12-04T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "github.com",
-      "url": "https://github.com/NebuSec/ArtexPot"
-     }
-    ],
-    "edition": "2026-12-04"
    }
   }
  ]
