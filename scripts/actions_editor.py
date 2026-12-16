@@ -18,6 +18,40 @@ BATCH = 20
 # exclusion for overflow discoveries; the upstream project list is unbounded.
 PROJECT_BUDGET = 6 * BATCH - DEFAULT_LIMIT - OPENSOURCE_QUOTA
 
+# Public CI may log only the fixed values below, never exception text or trace data.
+_PUBLIC_GATES = {
+    'invalid candidate ledger': 'ledger',
+    'missing job token': 'job-token',
+    'invalid input size': 'prompt-size',
+    'invalid trace size': 'trace-size',
+    'duplicate JSON key': 'duplicate-key',
+    'tool use is not permitted': 'trace-tool',
+    'unexpected tools': 'trace-tool-list',
+    'unexpected MCP server': 'trace-mcp',
+    'unexpected model': 'trace-model',
+    'model did not complete': 'trace-outcome',
+    'missing tool usage evidence': 'trace-usage',
+    'unexpected checkpoint model': 'trace-checkpoint-model',
+    'zero tools not confirmed': 'trace-checkpoint-tools',
+    'missing model finish': 'trace-finish',
+    'invalid assistant message count or type': 'trace-message',
+    'expected JSON object': 'response-object',
+    'incomplete editorial decisions': 'decisions',
+    'invalid decision': 'decision-type',
+    'invalid fields': 'decision-fields',
+    'expected bounded plain text': 'prose',
+    'no approved items': 'selection-empty',
+    'invalid head': 'headline-fields',
+    'invalid news id': 'headline-id',
+    'curation gate rejected the draft': 'curation',
+}
+
+
+def public_gate(exc):
+    if type(exc) is ValueError and len(exc.args) == 1 and type(exc.args[0]) is str:
+        return _PUBLIC_GATES.get(exc.args[0])
+    return None
+
 
 def unique(pairs):
     result = dict(pairs)
@@ -55,12 +89,17 @@ def parse_trace(raw, model):
             for state in states:
                 models = state['models']
                 info = models.get(model, {})
-                if (set(models) != {model} or info.get('model') != model or
-                        info.get('tool_count') != 0 or info.get('tools') != []):
-                    raise ValueError('model and zero tools not confirmed')
+                if set(models) != {model} or info.get('model') != model:
+                    raise ValueError('unexpected checkpoint model')
+                if info.get('tool_count') != 0 or info.get('tools') != []:
+                    raise ValueError('zero tools not confirmed')
                 usage = True
-    if not (finished and usage and len(messages) == 1 and isinstance(messages[0], str)):
-        raise ValueError('incomplete model trace')
+    if not finished:
+        raise ValueError('missing model finish')
+    if not usage:
+        raise ValueError('missing tool usage evidence')
+    if len(messages) != 1 or not isinstance(messages[0], str):
+        raise ValueError('invalid assistant message count or type')
     response = json.loads(messages[0], object_pairs_hook=unique)
     if not isinstance(response, dict):
         raise ValueError('expected JSON object')
@@ -69,8 +108,10 @@ def parse_trace(raw, model):
 
 def ask(kind, prompt):
     token = os.environ.get('GITHUB_TOKEN')
-    if not token or not token.strip() or not prompt or len(prompt.encode()) > 500_000:
-        raise ValueError('missing job token or invalid input size')
+    if not token or not token.strip():
+        raise ValueError('missing job token')
+    if not prompt or len(prompt.encode()) > 500_000:
+        raise ValueError('invalid input size')
     model = MODELS[kind]
     cli = Path(os.environ.get('RUNNER_TEMP', '/nonexistent')) / 'copilot'
     with tempfile.TemporaryDirectory() as home:

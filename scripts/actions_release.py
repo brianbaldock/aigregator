@@ -172,5 +172,9 @@ if __name__ == '__main__':
         main()
     except Exception as exc:
         # Logs are public. Do not echo model text, URLs, source data, or environment values.
-        print(f'Edition stage rejected ({type(exc).__name__}). See last named gate.', file=sys.stderr)
+        gate = actions_editor.public_gate(exc)
+        if gate is not None:
+            print(f'Edition stage rejected (ValueError; gate={gate}).', file=sys.stderr)
+        else:
+            print(f'Edition stage rejected ({type(exc).__name__}). See last named gate.', file=sys.stderr)
         sys.exit(1)
