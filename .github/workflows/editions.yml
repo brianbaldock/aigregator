@@ -1,0 +1,197 @@
+name: AIgregator editions
+'on':
+  workflow_dispatch:
+    inputs:
+      kind:
+        type: choice
+        description: Edition to build (weekly requires Thursday UTC)
+        options: [daily, weekly]
+        required: true
+        default: daily
+      publish:
+        description: Publish after validation (also requires the repository publish switch)
+        type: boolean
+        default: false
+  schedule:
+    - cron: '0 7 * * *'
+      timezone: America/Los_Angeles
+    - cron: '0 22 * * 4'
+permissions: {}
+concurrency:
+  group: aigregator-editions
+  cancel-in-progress: false
+jobs:
+  candidate:
+    name: Gather, curate and validate without repository write access
+    if: >-
+      github.repository == 'brianbaldock/aigregator' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || vars.AIG_ACTIONS_ENABLED == 'true')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    environment: aigregator-sources
+    permissions:
+      contents: read # Trusted scripts and source archive.
+      copilot-requests: write # Inference only, no PAT.
+    env:
+      KIND: ${{ inputs.kind || (github.event.schedule == '0 22 * * 4' && 'weekly' || 'daily') }}
+    outputs:
+      day: ${{ steps.slot.outputs.day }}
+      kind: ${{ steps.slot.outputs.kind }}
+      sha: ${{ steps.validate.outputs.sha }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - &checkout
+        name: Checkout trusted workflow revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - &python
+        name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.13'
+      - name: Pin current edition and refuse overwrites
+        id: slot
+        env:
+          REQUESTED: ${{ inputs.publish }}
+          ENABLED: ${{ vars.AIG_ACTIONS_PUBLISH }}
+        run: |
+          set -euo pipefail
+          if [[ "$REQUESTED" == true && "$ENABLED" != true ]]; then
+            echo 'Publication switch is off.' >&2; exit 1
+          fi
+          EDITION_DAY=$(date -u +%F); export EDITION_DAY
+          python scripts/actions_release.py preflight
+          echo "day=$EDITION_DAY" >> "$GITHUB_OUTPUT"
+          echo "kind=$KIND" >> "$GITHUB_OUTPUT"
+          echo "EDITION_DAY=$EDITION_DAY" >> "$GITHUB_ENV"
+      - &deps
+        name: Install hash-locked build dependencies
+        run: 'python -m pip install --only-binary=:all: --require-hashes -r requirements-actions.txt'
+      - name: Gather sources with a dedicated search credential
+        if: env.KIND == 'daily'
+        env:
+          AIG_RUN_DIR: ${{ runner.temp }}/gather
+          KAGI_API_TOKEN_V1: ${{ secrets.KAGI_API_TOKEN_V1 }}
+        run: |
+          set -euo pipefail
+          : "${KAGI_API_TOKEN_V1:?configure KAGI_API_TOKEN_V1 for wire searches}"
+          python scripts/gather.py
+      - name: Merge, flag translation and check source provenance
+        if: env.KIND == 'daily'
+        run: python scripts/actions_release.py inputs
+      - name: Install verified CLI into private runner storage
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --max-time 90 --output copilot.tar.gz \
+            https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-linux-x64.tar.gz
+          printf '%s\n' '45b89ba5c4ccb245998b6fd389598772dbf2bb74438de1100602bac64dd1b797  copilot.tar.gz' | sha256sum --check --strict -
+          tar --no-same-owner -xzf copilot.tar.gz copilot
+          test -x ./copilot
+      - name: Request JSON and verify model and zero-tool trace
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/actions_release.py draft
+      - name: Validate source, strict render, built surfaces and SEO before handoff
+        id: validate
+        run: python scripts/actions_release.py validate
+      # Artifacts are public. No raw feeds, traces, secret files or dry-run drafts.
+      - name: Transfer only the validated publication source
+        if: vars.AIG_ACTIONS_PUBLISH == 'true' && (github.event_name == 'schedule' || inputs.publish)
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: edition-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/candidate.md
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    name: Rebuild from bound Markdown on a clean runner and push fast-forward only
+    if: >-
+      github.ref == 'refs/heads/main' && vars.AIG_ACTIONS_PUBLISH == 'true' &&
+      (github.event_name == 'schedule' || inputs.publish) && needs.candidate.outputs.artifact != ''
+    needs: candidate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write # Only this job can commit the edition.
+    outputs:
+      revision: ${{ steps.commit.outputs.revision }}
+      day: ${{ needs.candidate.outputs.day }}
+      kind: ${{ needs.candidate.outputs.kind }}
+    steps:
+      - *checkout
+      - *python
+      - *deps
+      - name: Fetch this run's immutable candidate outside the checkout
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.candidate.outputs.artifact }}
+          path: ${{ runner.temp }}/incoming
+          merge-multiple: true
+          digest-mismatch: error
+      - name: Verify candidate hash and rebuild using trusted code
+        id: build
+        env:
+          KIND: ${{ needs.candidate.outputs.kind }}
+          EDITION_DAY: ${{ needs.candidate.outputs.day }}
+          EXPECTED_SHA: ${{ needs.candidate.outputs.sha }}
+        run: python scripts/actions_release.py build
+      - name: Commit scoped source and docs and confirm remote revision
+        id: commit
+        env:
+          SOURCE: ${{ steps.build.outputs.source }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE" =~ ^(digests/[0-9]{4}-[0-9]{2}-[0-9]{2}|weekly/[0-9]{4}-W[0-9]{2})\.md$ ]]
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git diff --cached --quiet
+          git add -- "$SOURCE" docs/
+          git diff --cached --name-only --diff-filter=A -- "$SOURCE" | grep -Fxq "$SOURCE"
+          git diff --exit-code --quiet
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish $SOURCE"
+          git -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+          revision=$(git rev-parse HEAD)
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$revision"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+
+  # GITHUB_TOKEN pushes do not trigger the ordinary push workflow.
+  pages:
+    name: Deploy the published commit with Pagefind
+    needs: publish
+    permissions:
+      contents: read # Pagefind reads the published docs.
+      pages: write # Used by deploy-pages only.
+      id-token: write # Pages verifies deployment with OIDC.
+    uses: $/.github/workflows/pages.yml
+    with:
+      revision: ${{ needs.publish.outputs.revision }}
+
+  verify:
+    name: Compare production bytes with the release commit
+    needs: [publish, pages]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read # Read back deployed files for comparison.
+    steps:
+      - name: Checkout exact publication
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.publish.outputs.revision }}
+          persist-credentials: false
+      - name: Require live matches, not pending
+        env:
+          KIND: ${{ needs.publish.outputs.kind }}
+          EDITION_DAY: ${{ needs.publish.outputs.day }}
+        run: python3 scripts/actions_release.py live
+      - name: Notify IndexNow after verification
+        if: needs.publish.outputs.kind == 'daily'
+        continue-on-error: true
+        run: python3 tools/indexnow_ping.py

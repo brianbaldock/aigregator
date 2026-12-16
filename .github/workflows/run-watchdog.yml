@@ -1,11 +1,11 @@
 name: Run watchdog
 
-# Independent of the host that runs the crons. If a scheduled run did not publish, open a
+# Independent of the edition workflow. If a scheduled run did not publish, open a
 # GitHub issue. Judged by artifact (scripts/verify_run.py), never by a wrapper's status string.
 
 on:
   schedule:
-    - cron: '17 15 * * *'   # daily edition, 77 minutes after the 14:00 UTC run
+    - cron: '17 16 * * *'   # after 07:00 Seattle + 45m, in both PST and PDT
     - cron: '17 23 * * 4'   # weekly roundup, after the Thursday 22:00 UTC build and 22:40 social tail
   workflow_dispatch:
     inputs:
@@ -19,9 +19,7 @@ on:
         required: false
         default: ''
 
-permissions:
-  contents: read
-  issues: write
+permissions: {}
 
 concurrency:
   group: run-watchdog
@@ -29,6 +27,10 @@ concurrency:
 
 jobs:
   check:
+    name: Verify published surfaces and report misses
+    permissions:
+      contents: read # Check the source and generated docs on main.
+      issues: write # Record a confirmed miss, deduplicated by edition.
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

@@ -24,6 +24,10 @@ from project_discovery import load_projects, PROJECT_SUB
 import novelty
 import scoring_policy as scoring
 
+# The base budget excludes project discoveries and the open-source seats.
+DEFAULT_LIMIT = 80
+OPENSOURCE_QUOTA = 6
+
 # -------- credibility map (domain → 1..5) --------
 CRED = {
     "reuters.com": 5, "apnews.com": 5, "bloomberg.com": 5, "wsj.com": 5,
@@ -788,7 +792,7 @@ def main():
                     help="Input dir (default: current run dir)")
     ap.add_argument("--out", dest="outfp", default=None,
                     help="Output digest_items.json (default: <run dir>/digest_items.json)")
-    ap.add_argument("--limit", type=int, default=80)
+    ap.add_argument("--limit", type=int, default=DEFAULT_LIMIT)
     args = ap.parse_args()
     if args.indir is None:
         args.indir = _run_dir()
@@ -846,7 +850,7 @@ def main():
     SOCIAL_QUOTA = 15   # Reddit + Bsky + HN combined
     SUB_QUOTAS = {"reddit": 6, "bsky": 4, "hn": 5}
     RESEARCH_QUOTA = 5  # arXiv
-    OPENSOURCE_QUOTA = 6  # GitHub trending/watchlist + HF trending (write_digest caps display at 4)
+
 
     def is_social(it):
         s = it["source"]

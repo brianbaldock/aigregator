@@ -1,6 +1,6 @@
 name: Deploy Pages
 
-# docs/ is built and gated locally (publish.sh). This workflow only adds the
+# docs/ is built and gated by the edition publisher. This workflow only adds the
 # Pagefind search index, which is NOT committed (it was 81 MB / 3k files and
 # rewritten on every publish), then deploys docs/ as the Pages artifact.
 # If Pagefind fails, the site still deploys; search is best effort.
@@ -12,6 +12,12 @@ on:
       - 'docs/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
+  workflow_call:
+    inputs:
+      revision:
+        description: Exact edition commit pushed by the trusted publisher
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -22,10 +28,23 @@ concurrency:
 
 jobs:
   build:
+    name: Build Pages artifact
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ inputs.revision || github.sha }}
+          persist-credentials: false
+      - name: Refuse stale or unrelated edition commits
+        env:
+          REVISION: ${{ inputs.revision || github.sha }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/main
+          [[ "$REVISION" =~ ^[a-f0-9]{40}$ ]]
+          test "$(git rev-parse HEAD)" = "$REVISION"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$REVISION"
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '22'
@@ -37,15 +56,24 @@ jobs:
           path: docs
 
   deploy:
+    name: Deploy Pages artifact
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
-      pages: write
-      id-token: write
+      pages: write # Publish the validated Pages artifact.
+      id-token: write # Pages deployment attestation.
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Recheck current main immediately before deployment, including reruns
+        env:
+          REVISION: ${{ inputs.revision || github.sha }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/main
+          [[ "$REVISION" =~ ^[a-f0-9]{40}$ ]]
+          test "$(git ls-remote "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" refs/heads/main | cut -f1)" = "$REVISION"
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

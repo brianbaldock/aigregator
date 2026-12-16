@@ -63,6 +63,8 @@ def _write_pointer(run_dir: str) -> None:
 def _launch(cmd, env):
     full_env = dict(os.environ)
     full_env.update(env)
+    if cmd[1:2] != [os.path.join(FETCHERS, 'kagi.py')]:
+        full_env.pop('KAGI_API_TOKEN_V1', None)
     proc = subprocess.Popen(
         cmd, env=full_env, cwd=REPO, stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL, start_new_session=True,

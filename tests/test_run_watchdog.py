@@ -97,9 +97,31 @@ class RepoCase(unittest.TestCase):
 
 
 class VerifyRunTests(RepoCase):
+    def test_daily_schedule_respects_seattle_time_and_daylight_saving(self):
+        # The production job is intended for 07:00 Seattle, with a 45-minute grace.
+        self.assertEqual(verify_run.due_at("daily", "2026-12-15"), utc("2026-12-15T15:45:00"))
+        self.assertEqual(verify_run.due_at("daily", "2026-07-15"), utc("2026-07-15T14:45:00"))
+        self.assertEqual(verify_run.due_at("daily", "2026-03-08"), utc("2026-03-08T14:45:00"))
+        self.assertEqual(verify_run.due_at("daily", "2026-11-01"), utc("2026-11-01T15:45:00"))
+
+    def test_winter_watchdog_waits_through_grace_then_fails(self):
+        early = self.check("daily", "2026-12-15", "2026-12-15T15:17:00")
+        self.assertEqual(early["status"], "pending", early)
+        late = self.check("daily", "2026-12-15", "2026-12-15T16:17:00")
+        self.assertEqual((late["status"], late["class"]), ("failed", "not-committed"), late)
+
+    def test_daily_workflow_checks_after_both_seasonal_due_times(self):
+        workflow = (REPO / ".github/workflows/run-watchdog.yml").read_text()
+        crons = re.findall(r"- cron:\s*'([^']+)'", workflow)
+        self.assertEqual(crons.count("17 16 * * *"), 1, crons)
+        self.assertNotIn("17 15 * * *", crons)
+        self.assertEqual(crons.count("17 23 * * 4"), 1, crons)
+        for day in ("2026-12-15", "2026-07-15"):
+            self.assertLess(verify_run.due_at("daily", day), utc(f"{day}T16:17:00"))
+
     def test_daily_healthy(self):
         self.daily("2026-12-12")
-        result = self.check("daily", "2026-12-12", "2026-12-12T15:17:00")
+        result = self.check("daily", "2026-12-12", "2026-12-12T16:17:00")
         self.assertEqual((result["status"], result["class"]), ("ok", "ok"))
         self.assertEqual([c["ok"] for c in result["checks"]], [True, True, True])
 
@@ -114,17 +136,17 @@ class VerifyRunTests(RepoCase):
 
     def test_source_without_page_is_not_built(self):
         self.daily("2026-12-12", built=False)
-        result = self.check("daily", "2026-12-12", "2026-12-12T15:17:00")
+        result = self.check("daily", "2026-12-12", "2026-12-12T16:17:00")
         self.assertEqual(result["class"], "not-built")
 
     def test_built_page_that_is_not_served_is_not_live(self):
         self.daily("2026-12-12", live=False)
-        result = self.check("daily", "2026-12-12", "2026-12-12T15:17:00")
+        result = self.check("daily", "2026-12-12", "2026-12-12T16:17:00")
         self.assertEqual((result["status"], result["class"]), ("failed", "not-live"))
 
     def test_live_bytes_that_differ_from_the_build_are_not_live(self):
         self.daily("2026-12-12", differ="/feed.xml")
-        result = self.check("daily", "2026-12-12", "2026-12-12T15:17:00")
+        result = self.check("daily", "2026-12-12", "2026-12-12T16:17:00")
         self.assertEqual(result["class"], "not-live")
         self.assertIn("/feed.xml", result["checks"][-1]["detail"])
 
@@ -185,7 +207,7 @@ class VerifyRunTests(RepoCase):
     def test_an_empty_source_file_is_not_a_published_edition(self):
         self.daily("2026-12-12")
         (self.repo / "digests" / "2026-12-12.md").write_bytes(b"")
-        result = self.check("daily", "2026-12-12", "2026-12-12T15:17:00")
+        result = self.check("daily", "2026-12-12", "2026-12-12T16:17:00")
         self.assertEqual((result["status"], result["class"]), ("failed", "not-committed"))
         self.assertIn("empty", result["checks"][0]["detail"])
 
@@ -202,7 +224,7 @@ class VerifyRunTests(RepoCase):
                 verify_run.parse_target(kind, bad, now)
 
     def test_due_times(self):
-        self.assertEqual(verify_run.due_at("daily", "2026-12-12"), utc("2026-12-12T14:45:00"))
+        self.assertEqual(verify_run.due_at("daily", "2026-12-12"), utc("2026-12-12T15:45:00"))
         self.assertEqual(verify_run.due_at("weekly", "2026-W50"), utc("2026-12-10T23:00:00"))
 
     def test_details_are_flattened_for_a_public_issue_body(self):

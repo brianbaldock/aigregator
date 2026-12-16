@@ -25,17 +25,17 @@ import time
 from datetime import date, datetime, time as dtime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_config  # noqa: E402  (stdlib-only; the same module the publication verifier reads)
 import verify_publication  # noqa: E402
 
-# Scheduled start times of the Hermes cron jobs, in UTC.
-DAILY_RUN_UTC = dtime(14, 0)    # job 3853defd3888
+# The daily job runs at 07:00 Seattle year-round; weekly remains pinned to UTC.
+DAILY_RUN_LOCAL = dtime(7, 0)
+DAILY_ZONE = ZoneInfo("America/Los_Angeles")
 WEEKLY_RUN_UTC = dtime(22, 0)   # job 2d01767d8382, Thursdays
-# A failing check inside the grace window reports "pending", not "failed". Healthy daily runs
-# take 6 to 9 minutes, so these are deliberately generous; they only matter for manual runs,
-# because the watchdog schedule fires well after them.
+# A failing check inside the grace window reports "pending", not "failed".
 DAILY_GRACE = timedelta(minutes=45)
 WEEKLY_GRACE = timedelta(minutes=60)
 
@@ -70,7 +70,8 @@ def parse_target(kind: str, target: str | None, now: datetime) -> str:
 
 def due_at(kind: str, target: str) -> datetime:
     if kind == "daily":
-        return datetime.combine(date.fromisoformat(target), DAILY_RUN_UTC, tzinfo=timezone.utc) + DAILY_GRACE
+        start = datetime.combine(date.fromisoformat(target), DAILY_RUN_LOCAL, tzinfo=DAILY_ZONE)
+        return start.astimezone(timezone.utc) + DAILY_GRACE
     m = _SLUG.match(target)
     if not m:
         raise ValueError("weekly target must look like 2026-W50")

@@ -1,0 +1,64 @@
+# Manual only, no checkout or publication.
+# This tests job-token authentication, not the AIgregator pipeline or editorial quality.
+name: AIgregator Copilot job-token smoke test
+'on':
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: aigregator-copilot-auth-smoke
+  cancel-in-progress: false
+jobs:
+  smoke:
+    name: Check job-token inference
+    if: github.repository == 'brianbaldock/aigregator' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      copilot-requests: write # Only permission: two fixed model requests.
+    steps:
+      - name: Verify pinned upstream Copilot CLI archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --max-time 90 --output copilot.tar.gz \
+            https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-linux-x64.tar.gz
+          printf '%s\n' '45b89ba5c4ccb245998b6fd389598772dbf2bb74438de1100602bac64dd1b797  copilot.tar.gz' | sha256sum --check --strict -
+          tar --no-same-owner -xzf copilot.tar.gz copilot
+          test -x ./copilot
+      - name: Request a fixed reply with daily and weekly selectors
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          COPILOT_AUTO_UPDATE: 'false'
+          COPILOT_ALLOW_PROCESS_SPAWN: '0'
+          COPILOT_PLUGIN_DIR_ONLY: 'true'
+          COPILOT_TELEMETRY_DISABLED: 'true'
+        run: |
+          set -euo pipefail
+          : "${GITHUB_TOKEN:?missing job token}"
+          umask 077
+          unset GH_TOKEN COPILOT_GITHUB_TOKEN
+          work=$(mktemp -d "$RUNNER_TEMP/aig-probe.XXXXXXXX")
+          cd "$work"
+          for model in gpt-6-sol gpt-6.1-terra; do
+            export HOME="$work/$model"
+            export COPILOT_HOME="$HOME/.copilot"
+            mkdir -p "$COPILOT_HOME"
+            printf 'Testing %s\n' "$model"
+            if ! reply=$(timeout 90s "$RUNNER_TEMP/copilot" \
+              --model "$model" --effort medium --max-ai-credits 30 \
+              --available-tools=__no_tools__ --disable-builtin-mcps --no-custom-instructions \
+              --no-bash-env --no-ask-user --no-color --silent \
+              -p 'Reply with exactly OK, with no punctuation.' </dev/null 2>"$HOME/diagnostics"); then
+              printf 'Request failed for %s. No diagnostics are exported.\n' "$model" >&2
+              exit 1
+            fi
+            if [[ "$reply" != OK ]]; then
+              printf 'Unexpected reply for %s.\n' "$model" >&2
+              exit 1
+            fi
+            printf 'Received expected reply for %s\n' "$model"
+          done

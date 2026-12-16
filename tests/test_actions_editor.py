@@ -1,0 +1,109 @@
+"""Offline contracts for the no-tools AIgregator editorial worker."""
+import copy
+import json
+import os
+from pathlib import Path
+import sys
+import unittest
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import actions_editor as editor
+
+
+def item(n):
+    u = f'https://example.org/{n}'
+    return dict(url=u, title='Some headline', summary='A summary', source='Source',
+                tier='news', domain='example.org', credibility=3, sentiment=0,
+                score=6, flags=[], source_count=1, source_domains=['example.org'],
+                source_urls=[dict(url=u, domain='example.org', source='Source')])
+
+
+def decisions(prompt):
+    rows = json.loads(prompt.split('\nDATA:\n')[-1])
+    if 'HEAD ONLY' in prompt:
+        return {'subtitle': 'One item led.', 'picks': [{'id': rows[0]['id'], 'blurb': 'A blurb.'}]}
+    return {'decisions': {r['id']: {'title': 'A test.', 'summary': 'The summary.',
+                                    'section': 'models', 'themes': ['models']} for r in rows}}
+
+
+class EditorTests(unittest.TestCase):
+    def test_full_merge_includes_additive_tiers_and_accounts_for_every_project(self):
+        data = [item(i) for i in range(80)]
+        data.extend(dict(item(i), tier='opensource') for i in range(80,86))
+        data.extend(dict(item(i), tier='projects', readme_excerpt='AI research') for i in range(86,140))
+        def ask(prompt):
+            result = decisions(prompt)
+            if 'decisions' in result:
+                for row in json.loads(prompt.split('\nDATA:\n')[-1]):
+                    if row['tier']=='projects':
+                        result['decisions'][row['id']]['ai_relevance'] = 'AI research'
+            return result
+        answer = editor.daily(data, ask)
+        self.assertTrue({r['url'] for r in data[:87]} <= set(answer['items']))
+        self.assertEqual(set(answer['items']) | set(answer['exclusions']), {r['url'] for r in data})
+        self.assertTrue(all('budget' in why for why in answer['exclusions'].values()))
+        with self.assertRaises(ValueError):
+            editor.daily([item(i) for i in range(81)], self.fail)
+
+    def test_batch_and_identity(self):
+        data = [item(i) for i in range(26)]
+        prompts = []
+        def ask(p):
+            prompts.append(p)
+            return decisions(p)
+        result = editor.daily(data, ask)
+        self.assertEqual(set(result['items']), {row['url'] for row in data})
+        self.assertEqual(result['tldr_order'], [data[0]['url']])
+        self.assertGreaterEqual(len(prompts), 3)
+        self.assertTrue(all(len(json.loads(p.split('\nDATA:\n')[-1])) <= 25 for p in prompts[:-1]))
+
+    def test_no_unbound_model_data(self):
+        for attack in ('missing','extra','markup','multi','bad pick','unbound','empty'):
+            def ask(prompt):
+                ans = decisions(prompt)
+                if 'decisions' in ans:
+                    d = ans['decisions']
+                    row = next(iter(d.values()))
+                    if attack == 'missing': d.clear()
+                    if attack == 'extra': d['invented'] = row
+                    if attack == 'markup': row['summary'] = '[click](https://example.org)'
+                    if attack == 'multi': row['summary'] = 'hello\n# injected'
+                    if attack == 'unbound': row['url'] = 'https://example.org/other'
+                    if attack == 'empty': row['title'] = ''
+                elif attack == 'bad pick': ans['picks'][0]['id'] = 'invented'
+                return ans
+            with self.subTest(attack=attack), self.assertRaises(ValueError):
+                editor.daily([item(0)], ask)
+
+    def test_only_job_token_and_no_tools(self):
+        with patch.dict(os.environ, {'GH_TOKEN':'unused','KAGI_API_TOKEN_V1':'unused'}, clear=True):
+            with self.assertRaises(ValueError): editor.ask('daily', 'arbitrary')
+            os.environ['GITHUB_TOKEN'] = 'test-only'
+            with patch('actions_editor.subprocess.run', side_effect=RuntimeError('inspect')) as call:
+                with self.assertRaisesRegex(RuntimeError, 'inspect'): editor.ask('daily', 'untrusted text')
+                args, opts = call.call_args
+                self.assertNotIn('untrusted text', str(args))
+                self.assertIn('--available-tools=__no_tools__', args[0])
+                self.assertNotIn('--allow-all-tools', args[0])
+                self.assertEqual(opts['env']['COPILOT_ALLOW_PROCESS_SPAWN'],'0')
+                self.assertFalse({'KAGI_API_TOKEN_V1','GH_TOKEN','SSH_AUTH_SOCK','COPILOT_GITHUB_TOKEN','GITHUB_ENV'} & opts['env'].keys())
+
+    def test_trace_requires_positive_evidence(self):
+        model = 'gpt-6-sol'
+        info = {'model':model, 'tool_count':0, 'tools':[]}
+        events = [{'type':'assistant.message','data':{'content':'{"ok":true}', 'toolRequests':[]}},
+                  {'type':'session.usage_checkpoint','data':{'promptCacheBreakState':[{'models':{model:info}}]}},
+                  {'type':'model.call_finished','data':{'outcome':'success'}}]
+        def parse(rows):
+            return editor.parse_trace('\n'.join(json.dumps(row) for row in rows).encode(), model)
+        self.assertEqual(parse(events), {'ok':True})
+        for bad in [events[:1]+events[2:], events + [{'type':'tool.execution_start'}], events[:-1], events+events[:1]]:
+            with self.assertRaises(ValueError): parse(bad)
+        for key,val in [('tool_count',1),('tools',['shell']),('model','other')]:
+            bad = copy.deepcopy(events)
+            bad[1]['data']['promptCacheBreakState'][0]['models'][model][key]=val
+            with self.assertRaises(ValueError): parse(bad+events[1:2])
+        events[0]['data']['content']='{"a":1,"a":2}'
+        with self.assertRaises(ValueError): parse(events)

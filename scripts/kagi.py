@@ -36,6 +36,8 @@ BASE_V0 = "https://kagi.com/api/v0"
 
 
 def load_token(key: str) -> str | None:
+    if key == 'KAGI_API_TOKEN_V1' and os.environ.get(key):
+        return os.environ[key]
     if not SECRETS.exists():
         return None
     for line in SECRETS.read_text().splitlines():
