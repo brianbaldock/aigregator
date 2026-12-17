@@ -10,6 +10,16 @@ This is a staged cutover. Merging the workflow does **not** enable scheduled gen
 4. For one controlled release, ensure no overlapping writer. Set repository variable `AIG_ACTIONS_PUBLISH=true` but leave `AIG_ACTIONS_ENABLED` unset. Dispatch the desired edition with `publish` checked. This is a fresh gather and curation, not promotion of an old preview. Verify candidate, commit, Pages and **Compare production bytes** all succeeded at the same revision. Do not retry publication if the commit exists but Pages failed. Dispatch **Deploy Pages** on current `main` and verify the exact artifact instead.
 5. Only after release proof: switch the existing daily/weekly host writers to read-only monitors before enabling `AIG_ACTIONS_ENABLED=true`. Install the reviewed `scripts/aigregator_monitor.py` as `aigregator_daily_monitor.py` and `aigregator_weekly_monitor.py` under the scheduler's scripts directory (owner-only). Use script-only jobs with explicit timezones, after Pages propagation. The weekly monitor must precede the existing local social job. It writes the local handoff only after a verified weekly and index, and fails closed otherwise. The local social/Obsidian worker still needs independent authorization. Never put those credentials on Actions. Verify the first unattended runs by committed Markdown, built HTML and byte matches, not by scheduler status.
 
+## Isolate a daily input failure
+
+Run **AIgregator daily stdin probe** manually on `main`. Unlike the fixed `OK` smoke test, this sends three fictional articles and fresh numeric IDs over stdin through the real daily `batch_prompt`, `ask`, trace parser and batch validator. It invokes the pinned CLI once using the usual metered job token. No retry, source environment, Kagi, real feeds, headline, upload or publication. The workflow does not change the daily editor.
+
+- `PASS articles=3` requires the verified model and zero-tool trace, exact ID coverage, accepted batch structure, and the right sample name in each title or summary. This tests a small input, not full-batch capacity or editorial quality.
+- `error` and `refusal` report only `absent`, `null`, `false`, `true`, `empty` or `populated`. Presence still fails the production check, even for `null` or `false`. `input_hint=missing` is a wording match in the model's error/refusal, not proof that the CLI discarded stdin. `none` is inconclusive.
+- `ids=exact` alone is insufficient: the ID list also appears before the articles. `article-binding` means the probe could not verify every ID against its article, including if the editor excluded one. A failure or skipped job is not evidence of a policy denial. No reply, trace, IDs or exception text are printed by the probe.
+
+Offline: `python -m unittest discover -s tests -p test_actions_stdin_probe.py -v` substitutes a local executable for Copilot. Only a manual run on GitHub tests hosted inference.
+
 ## Runtime boundaries
 
 - Daily: 07:00 `America/Los_Angeles`. Weekly: Thursday 22:00 UTC. Schedules may start late. The separate watchdog checks at 16:17 UTC daily and 23:17 UTC Thursdays. It reports confirmed artifact misses to Issues. A simultaneous edit to `main` aborts publication; inspect before retrying.
