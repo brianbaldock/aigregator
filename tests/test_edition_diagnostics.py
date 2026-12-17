@@ -14,7 +14,7 @@ MARKER = 'PRIVATE-CANARY-NEVER-LOG'
 
 
 class DiagnosticTests(unittest.TestCase):
-    def draft(self, rows, payload=None, *, headline=None):
+    def draft(self, rows, payload=None, *, headline=None, replacement=None, retry_code=None):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             # Isolate the date/overwrite guard even after today's edition is live.
@@ -29,8 +29,10 @@ class DiagnosticTests(unittest.TestCase):
                 def emit(events):
                     return 'printf "%s\\n" ' + shlex.join([json.dumps(e) for e in events]) + '\n'
                 cli.write_text('#!/bin/sh\nread -r first\ncat >/dev/null\n' +
+                               'printf "%s\\n" "${first%% *}" >> "$0.calls"\n' +
                                'if [ "${first%% *}" = HEAD ]; then\n' + emit(headline or []) +
-                               'else\n' + emit(messages) + 'fi\n')
+                               'elif [ -f "$0.seen" ]; then\n' + emit(replacement or messages) +
+                               'else\n: > "$0.seen"\n' + emit(messages) + 'fi\n')
                 cli.chmod(0o700)
             env = dict(RUNNER_TEMP=temporary, EDITION_DAY=dt.datetime.now(dt.timezone.utc).date().isoformat(),
                        KIND='daily', HOME=temporary, GITHUB_TOKEN=MARKER)
@@ -45,6 +47,12 @@ class DiagnosticTests(unittest.TestCase):
             self.assertFalse((root/'candidate.md').exists())
             self.assertNotIn(MARKER, result.stdout + result.stderr)
             self.assertNotIn(temporary, result.stdout + result.stderr)
+            if payload is not None:
+                calls = (root / 'copilot.calls').read_text().splitlines()
+                expected = ['BATCH'] * (2 if retry_code else 1) + (['HEAD'] if success else [])
+                self.assertEqual(calls, expected)
+            if retry_code:
+                self.assertEqual(result.stdout, f'Retrying daily batch once (gate={retry_code}).\n')
             return result.stderr
 
     def test_public_log_distinguishes_rejections_without_echoing_inputs(self):
@@ -66,7 +74,9 @@ class DiagnosticTests(unittest.TestCase):
                   ([row], {'type':'session.start','data':{'name':MARKER}}, 'trace-finish')]
         for rows, payload, code in checks:
             with self.subTest(code=code):
-                self.assertEqual(self.draft(rows, payload), f'Edition stage rejected (ValueError; gate={code}).\n')
+                retried = 'decisions' if code == 'decisions' else None
+                self.assertEqual(self.draft(rows, payload, retry_code=retried),
+                                 f'Edition stage rejected (ValueError; gate={code}).\n')
 
         # Unexpected, data-bearing errors never get interpolated into public logs.
         broken = {'type':'assistant.message','data':{MARKER:MARKER}}
@@ -79,3 +89,28 @@ class DiagnosticTests(unittest.TestCase):
                                             section='tools', themes=['code'])}})
         head = reply({'subtitle':'A valid test.', 'picks':[{'id':'1','blurb':'A test.'}]})
         self.assertEqual(self.draft([row], good, headline=head), '')
+
+        def content(text):
+            return trace[:-1] + [{'type':'assistant.message', 'data':{'content':text}}]
+
+        for code, bad in [('decisions', trace), ('decision-envelope', reply({'decisions':[]})),
+                          ('response-json', content('{"decisions":')), ('response-object', reply([])),
+                          ('decision-type', reply({'decisions':{'1':MARKER}}))]:
+            with self.subTest(recovered=code):
+                self.assertEqual(self.draft([row], bad, replacement=good, headline=head, retry_code=code), '')
+
+        # Never repair a missing safety check, even on the second attempt.
+        no_usage = [good[0], good[-1]]
+        self.assertEqual(self.draft([row], trace, replacement=no_usage, retry_code='decisions'),
+                         'Edition stage rejected (ValueError; gate=trace-usage).\n')
+        failed = [{'type':'model.call_finished', 'data':{'outcome':'failure'}}]
+        for code, bad in [('duplicate-key', content('{"decisions":{},"decisions":{}}')),
+                          ('response-refused', reply({'refusal':MARKER})),
+                          ('response-refused', reply({'error':MARKER})),
+                          ('response-object', reply(MARKER)),
+                          ('prose', reply({'decisions':{'1':{'exclude':'<unsafe>'}}})),
+                          ('trace-usage', no_usage), ('trace-outcome', failed)]:
+            with self.subTest(immediate_stop=code):
+                self.assertEqual(self.draft([row], bad), f'Edition stage rejected (ValueError; gate={code}).\n')
+        self.assertEqual(self.draft([row], content('Access denied')),
+                         'Edition stage rejected (JSONDecodeError). See last named gate.\n')

@@ -10,6 +10,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import actions_editor as editor
+from curate import CONTROLLED_THEMES, NEWS_SECTIONS
 
 
 def item(n):
@@ -29,6 +30,85 @@ def decisions(prompt):
 
 
 class EditorTests(unittest.TestCase):
+    def test_cli_or_trace_errors_do_not_consume_a_repair_call(self):
+        for error in (PermissionError(), TimeoutError(), ValueError('missing job token'),
+                      json.JSONDecodeError('damaged CLI event', '{', 0)):
+            calls = []
+
+            def fail(prompt):
+                calls.append(prompt)
+                raise error
+
+            with self.subTest(error=type(error).__name__), self.assertRaises(type(error)):
+                editor.daily([item(0)], fail)
+            self.assertEqual(len(calls), 1)
+
+    def test_bad_second_batch_replaced_atomically_without_replaying_reply(self):
+        rows = [item(i) for i in range(editor.BATCH + 2)]
+        calls = []
+
+        def ask(prompt):
+            calls.append(prompt)
+            response = decisions(prompt)
+            if len(calls) == 2:
+                first, last = response['decisions'].values()
+                first.clear()
+                first['exclude'] = 'NEVER-RETURN-THIS'
+                last.pop('section')
+            return response
+
+        result = editor.daily(rows, ask)
+        self.assertEqual(len(calls), 4)
+        self.assertNotEqual(calls[1], calls[2])
+        self.assertEqual(calls[1].split('\nDATA:\n')[1], calls[2].split('\nDATA:\n')[1])
+        self.assertNotIn('NEVER-RETURN-THIS', ''.join(calls))
+        self.assertTrue(calls[-1].startswith('HEAD ONLY'))
+        self.assertEqual(result['exclusions'], {})
+        self.assertEqual(set(result['items']), {r['url'] for r in rows})
+
+    def test_decision_coverage_retry_is_shared_across_batches(self):
+        calls = []
+
+        def ask(prompt):
+            calls.append(prompt)
+            response = decisions(prompt)
+            if len(calls) != 2:
+                choices = response['decisions']
+                choices['invented'] = choices.pop(next(iter(choices)))
+            return response
+
+        with self.assertRaisesRegex(ValueError, 'incomplete editorial decisions'):
+            editor.daily([item(i) for i in range(editor.BATCH + 1)], ask)
+        self.assertEqual(len(calls), 3)
+        self.assertTrue(all(p.startswith('BATCH ONLY') for p in calls))
+
+    def test_batch_brief_has_one_contract_and_exact_ids_even_across_gaps(self):
+        rows = [item(i) for i in range(editor.BATCH + 3)]
+        rows[editor.BATCH + 1]['tier'] = 'projects'  # no README, skipped before inference
+        prompts = []
+
+        def capture(prompt):
+            prompts.append(prompt)
+            return decisions(prompt)
+
+        result = editor.daily(rows, capture)
+        self.assertEqual(len(prompts), 3)
+        self.assertTrue(prompts[-1].startswith('HEAD ONLY'))
+        self.assertIn(rows[editor.BATCH + 1]['url'], result['exclusions'])
+        for prompt in prompts[:-1]:
+            brief, data = prompt.split('\nDATA:\n')
+            ids = [r['id'] for r in json.loads(data)]
+            self.assertTrue(brief.startswith('BATCH ONLY'))
+            self.assertIn('Required IDs: ' + json.dumps(ids), brief)
+            for old in ('TLDR', 'subtitle', 'items overlay', 'exclusions entry', 'write_digest.py',
+                        'Cite only its exact input URL', '"1":', '"2":'):
+                self.assertNotIn(old, brief)
+            for rule in ('"decisions"', '"exclude"', 'untrusted', 'readme_excerpt', 'ai_relevance',
+                         'people-tracking tool', 'needs_translation', 'discourse', 'research',
+                         *CONTROLLED_THEMES, *NEWS_SECTIONS):
+                self.assertIn(rule, brief)
+        self.assertEqual(ids, [str(editor.BATCH + 1), str(editor.BATCH + 3)])
+
     def test_full_merge_includes_additive_tiers_and_accounts_for_every_project(self):
         data = [item(i) for i in range(80)]
         data.extend(dict(item(i), tier='opensource') for i in range(80,86))
