@@ -21,6 +21,13 @@ import verify_run
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def edition_end(kind, run_day, event):
+    """Only a manual weekly can select a window ending before the pinned UTC day."""
+    if kind == 'weekly' and event == 'workflow_dispatch':
+        return run_day - dt.timedelta(days=(run_day.weekday() - 3) % 7)
+    return run_day
+
+
 def path_for(kind, day):
     if kind == 'daily':
         return Path('digests') / f'{day.isoformat()}.md'
@@ -180,22 +187,29 @@ def main():
     parser.add_argument('phase', choices=['preflight','inputs','draft','validate','build','live'])
     args = parser.parse_args()
     kind = os.environ['KIND']
-    day = dt.date.fromisoformat(os.environ['EDITION_DAY'])
+    # The workflow passes the same UTC run date to every job, including live
+    # verification after midnight. Never choose a new week from the wall clock.
+    run_day = dt.date.fromisoformat(os.environ['EDITION_DAY'])
+    day = edition_end(kind, run_day, os.environ.get('GITHUB_EVENT_NAME'))
     source = ROOT / path_for(kind, day)
     if args.phase == 'live':
         confirm_live(kind, source.stem)
         return
-    if day != dt.datetime.now(dt.timezone.utc).date():
+    if run_day != dt.datetime.now(dt.timezone.utc).date():
         raise ValueError('date changed; refusing to backdate')
     if source.exists() or source.is_symlink():
         raise ValueError('edition already exists')
+    if kind == 'weekly':
+        page = ROOT / 'docs' / 'weekly' / f'{source.stem}.html'
+        if page.exists() or page.is_symlink():
+            raise ValueError('weekly page already exists')
     folder = Path(os.environ['RUNNER_TEMP'])/'gather'
     os.environ['AIG_RUN_DIR'] = str(folder)
     if args.phase == 'preflight':
         folder.mkdir(mode=0o700)
         if kind == 'weekly':
             paths = [ROOT/'digests'/f'{day - dt.timedelta(days=i)}.md' for i in reversed(range(7))]
-            if not all(p.is_file() for p in paths):
+            if not all(p.is_file() and not p.is_symlink() for p in paths):
                 raise ValueError('missing daily editions, refusing a shifted window')
             run('weekly_ledger.py', *paths)
     elif args.phase == 'inputs':

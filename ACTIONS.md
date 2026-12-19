@@ -10,6 +10,14 @@ This is a staged cutover. Merging the workflow does **not** enable scheduled gen
 4. For one controlled release, ensure no overlapping writer. Set repository variable `AIG_ACTIONS_PUBLISH=true` but leave `AIG_ACTIONS_ENABLED` unset. Dispatch the desired edition with `publish` checked. This is a fresh gather and curation, not promotion of an old preview. Verify candidate, commit, Pages and **Compare production bytes** all succeeded at the same revision. Do not retry publication if the commit exists but Pages failed. Dispatch **Deploy Pages** on current `main` and verify the exact artifact instead.
 5. Only after release proof: switch the existing daily/weekly host writers to read-only monitors before enabling `AIG_ACTIONS_ENABLED=true`. Install the reviewed `scripts/aigregator_monitor.py` as `aigregator_daily_monitor.py` and `aigregator_weekly_monitor.py` under the scheduler's scripts directory (owner-only). Use script-only jobs with explicit timezones, after Pages propagation. The weekly monitor must precede the existing local social job. It writes the local handoff only after a verified weekly and index, and fails closed otherwise. The local social/Obsidian worker still needs independent authorization. Never put those credentials on Actions. Verify the first unattended runs by committed Markdown, built HTML and byte matches, not by scheduler status.
 
+## Recover a missed weekly
+
+In **AIgregator editions**, choose **Run workflow** on `main` and select `weekly`. A fresh manual run targets the latest Thursday on or before the UTC run date. For example, running on Saturday, December 19, 2026 selects `2026-W51` (December 11 through 17), even with a December 18 daily on file. On Thursday it targets that same Thursday. It never scans backward for an empty slot or substitutes a newer daily.
+
+Leave **Publish** unchecked for a preview. To publish, start a fresh run with **Publish** checked and the repository publication switch enabled. It drafts again. A missing daily or an existing weekly source or page stops the run before drafting. If the source already exists, inspect Pages and the live site instead of regenerating it.
+
+`EDITION_DAY` pins the run date across jobs. The driver derives the weekly window from that pin, including during live verification. A UTC date change still stops generation or rebuild. Scheduled weeklies still require Thursday UTC and dailies still require the current UTC date.
+
 ## Isolate a daily input failure
 
 Daily and weekly requests send the safety rules, brief and data as one UTF-8 stdin payload (500,000 bytes maximum, including the rules). [Copilot ignores piped input when `-p` or `--prompt` is set](https://docs.github.com/en/copilot/how-tos/copilot-cli/automate-copilot-cli/run-cli-programmatically). After a transport change, run the probe on the new `main` commit before another full preview. Re-running an old job tests the old commit.

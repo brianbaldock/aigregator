@@ -4,7 +4,7 @@ name: AIgregator editions
     inputs:
       kind:
         type: choice
-        description: Edition to build (weekly requires Thursday UTC)
+        description: Edition to build (weekly uses the latest Thursday UTC, including today)
         options: [daily, weekly]
         required: true
         default: daily
