@@ -14,6 +14,9 @@ from merge_score import DEFAULT_LIMIT, OPENSOURCE_QUOTA
 
 MODELS = {'daily': 'gpt-6-sol', 'weekly': 'gpt-6.1-terra'}
 BATCH = 20
+# When a reply exhausts the model's output budget, halve that batch and ask
+# again. Each split costs one extra call; this bounds the total per edition.
+MAX_LENGTH_SPLITS = 4
 # At most six batches, one shared retry and one headline call. Keep a per-URL
 # exclusion for overflow discoveries; the upstream project list is unbounded.
 PROJECT_BUDGET = 6 * BATCH - DEFAULT_LIMIT - OPENSOURCE_QUOTA
@@ -35,6 +38,7 @@ _PUBLIC_GATES = {
     'zero tools not confirmed': 'trace-checkpoint-tools',
     'missing model finish': 'trace-finish',
     'invalid assistant message count or type': 'trace-message',
+    'model output length exhausted': 'trace-length',
     'malformed assistant JSON': 'response-json',
     'expected JSON object': 'response-object',
     'explicit refusal or error': 'response-refused',
@@ -54,8 +58,18 @@ class _BatchFormatError(ValueError):
     """A replaceable reply, never a trace, transport, or content-policy failure."""
 
 
+class _OutputExhausted(ValueError):
+    """The model hit its output limit and the CLI asked it to continue.
+
+    Copilot CLI answers a finish_reason of "length" by sending "Please continue
+    from where you left off." and streaming a second assistant message. The
+    halves are never joined: the batch is re-requested in smaller pieces.
+    """
+
+
 def public_gate(exc):
-    if type(exc) in (ValueError, _BatchFormatError) and len(exc.args) == 1 and type(exc.args[0]) is str:
+    if (type(exc) in (ValueError, _BatchFormatError, _OutputExhausted) and len(exc.args) == 1
+            and type(exc.args[0]) is str):
         return _PUBLIC_GATES.get(exc.args[0])
     return None
 
@@ -105,6 +119,8 @@ def parse_trace(raw, model):
         raise ValueError('missing model finish')
     if not usage:
         raise ValueError('missing tool usage evidence')
+    if len(messages) > 1 and all(isinstance(m, str) for m in messages):
+        raise _OutputExhausted('model output length exhausted')
     if len(messages) != 1 or not isinstance(messages[0], str):
         raise ValueError('invalid assistant message count or type')
     # Only a malformed answer is replaceable. Never retry a damaged event stream,
@@ -280,18 +296,31 @@ def daily(items, request):
 
     result = {'items': {}, 'exclusions': excluded, 'tldr_order': [], 'tldr_blurbs': {}}
     news = []
-    retry_available = True
+    state = {'retry': True, 'splits': MAX_LENGTH_SPLITS}
+
+    def decide(data):
+        """Decisions for exactly these rows. Halve on output exhaustion, bounded."""
+        try:
+            try:
+                return _checked_batch(request(batch_prompt(data)), data)
+            except _BatchFormatError as exc:
+                if not state['retry']:
+                    raise
+                state['retry'] = False
+                print(f'Retrying daily batch once (gate={public_gate(exc)}).', flush=True)
+                return _checked_batch(request(batch_prompt(data, retry=True)), data)
+        except _OutputExhausted as exc:
+            if len(data) < 2 or state['splits'] <= 0:
+                raise
+            state['splits'] -= 1
+            print(f'Splitting daily batch of {len(data)} (gate={public_gate(exc)}).', flush=True)
+            half = len(data) // 2
+            return {**decide(data[:half]), **decide(data[half:])}
+
     for start in range(0, len(rows), BATCH):
         keys = list(rows)[start:start + BATCH]
         data = [dict(id=k, **{f: rows[k][f] for f in fields if f in rows[k]}) for k in keys]
-        try:
-            decisions = _checked_batch(request(batch_prompt(data)), data)
-        except _BatchFormatError as exc:
-            if not retry_available:
-                raise
-            retry_available = False
-            print(f'Retrying daily batch once (gate={public_gate(exc)}).', flush=True)
-            decisions = _checked_batch(request(batch_prompt(data, retry=True)), data)
+        decisions = decide(data)
         for k in keys:
             meta, row = decisions[k], rows[k]
             if set(meta) == {'exclude'}:

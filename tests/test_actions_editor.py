@@ -288,3 +288,81 @@ class EvidenceWeightTests(unittest.TestCase):
         _, prompts = self.run_editor(rows)
         head = json.loads(prompts[-1].split('\nDATA:\n')[1])
         self.assertEqual([r['id'] for r in head], ['3'])
+
+
+class OutputExhaustionTests(unittest.TestCase):
+    """A reply that hits the model's output limit is re-asked in halves, never joined."""
+
+    MODEL = 'gpt-6-sol'
+
+    def trace(self, *contents):
+        info = {'model': self.MODEL, 'tool_count': 0, 'tools': []}
+        rows = [{'type': 'assistant.message', 'data': {'content': c, 'toolRequests': []}} for c in contents]
+        rows += [{'type': 'session.usage_checkpoint',
+                  'data': {'promptCacheBreakState': [{'models': {self.MODEL: info}}]}},
+                 {'type': 'model.call_finished', 'data': {'outcome': 'success'}}]
+        return '\n'.join(json.dumps(r) for r in rows).encode()
+
+    def test_two_assistant_messages_are_a_length_exhaustion(self):
+        with self.assertRaises(editor._OutputExhausted) as caught:
+            editor.parse_trace(self.trace('{"decisions": {"1": {"tit', 'le": "x"}}}'), self.MODEL)
+        self.assertEqual(editor.public_gate(caught.exception), 'trace-length')
+        with self.assertRaisesRegex(ValueError, 'invalid assistant message count'):
+            editor.parse_trace(self.trace(), self.MODEL)  # zero messages stays a hard failure
+
+    def test_exhausted_batch_is_halved_and_fully_decided(self):
+        rows = [item(i) for i in range(editor.BATCH)]
+        sizes = []
+
+        def ask(prompt):
+            if prompt.startswith('BATCH ONLY'):
+                size = len(json.loads(prompt.split('\nDATA:\n')[-1]))
+                sizes.append(size)
+                if size == editor.BATCH:
+                    raise editor._OutputExhausted('model output length exhausted')
+            return decisions(prompt)
+
+        with patch('builtins.print') as out:
+            result = editor.daily(rows, ask)
+        self.assertEqual(sizes, [editor.BATCH, editor.BATCH // 2, editor.BATCH // 2])
+        self.assertEqual(set(result['items']), {r['url'] for r in rows})
+        self.assertIn('gate=trace-length', out.call_args_list[0].args[0])
+
+    def test_splits_are_bounded_and_single_rows_fail(self):
+        calls = []
+
+        def always(prompt):
+            calls.append(prompt)
+            if prompt.startswith('BATCH ONLY'):
+                raise editor._OutputExhausted('model output length exhausted')
+            return decisions(prompt)
+
+        with patch('builtins.print'), self.assertRaises(editor._OutputExhausted):
+            editor.daily([item(i) for i in range(editor.BATCH)], always)
+        sizes = [len(json.loads(p.split('\nDATA:\n')[-1])) for p in calls]
+        self.assertEqual(sizes, [20, 10, 5, 2, 1])  # depth first; a 1-row batch cannot split
+        self.assertLessEqual(len(calls), 1 + 2 * editor.MAX_LENGTH_SPLITS)
+        calls.clear()
+        with patch('builtins.print'), self.assertRaises(editor._OutputExhausted):
+            editor.daily([item(0)], always)
+        self.assertEqual(len(calls), 1)
+
+    def test_exhausted_headline_call_is_not_retried(self):
+        def ask(prompt):
+            if prompt.startswith('HEAD ONLY'):
+                raise editor._OutputExhausted('model output length exhausted')
+            return decisions(prompt)
+        with self.assertRaises(editor._OutputExhausted):
+            editor.daily([item(0)], ask)
+
+    def test_split_budget_is_shared_across_the_edition(self):
+        # Every batch above 5 rows exhausts: batch one needs 3 splits, batch two
+        # would need 3 more, but the edition only has MAX_LENGTH_SPLITS (4).
+        self.assertEqual(editor.MAX_LENGTH_SPLITS, 4)
+
+        def ask(prompt):
+            if prompt.startswith('BATCH ONLY') and len(json.loads(prompt.split('\nDATA:\n')[-1])) > 5:
+                raise editor._OutputExhausted('model output length exhausted')
+            return decisions(prompt)
+        with patch('builtins.print'), self.assertRaises(editor._OutputExhausted):
+            editor.daily([item(i) for i in range(2 * editor.BATCH)], ask)
