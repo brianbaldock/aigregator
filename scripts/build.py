@@ -934,11 +934,73 @@ BOT_WALLED_SUFFIXES = (
 )
 
 
+# Signatures of bot-management challenges, taken from real 401/403 responses
+# (Reuters/WSJ: DataDome headers + captcha-delivery body; Economist: Cloudflare
+# cf-mitigated: challenge + "Just a moment"). A response carrying one is a wall
+# in front of the checker, not evidence about the link. Generic page titles
+# count only next to a Cloudflare header, so a publisher's own "access
+# required" page is not mistaken for a challenge.
+_WALL_HEADERS = ("cf-mitigated", "x-datadome", "x-dd-b", "x-vercel-mitigated",
+                 "x-amzn-waf-action", "x-iinfo", "x-sucuri-id")
+_WALL_SERVERS = ("akamaighost", "datadome", "sucuri")
+_WALL_COOKIE = re.compile(r"(?:^|[,;\s])(?:_px\w*|datadome|incap_ses\w*|visid_incap\w*)=", re.I)
+_WALL_BODY = ("captcha-delivery", "/cdn-cgi/challenge-platform/", "cf-chl-", "px-captcha",
+              "incapsula incident id")
+_CLOUDFLARE_TITLES = ("<title>just a moment", "<title>attention required")
+_AKAMAI_DENIAL = re.compile(r"access denied.*reference #\d+\.[0-9a-f]+", re.S)
+# A 429 gets one GET retry after Retry-After (capped); a persistent 429 is a
+# rate limit on the checker, so it is transient like a 5xx, not a broken link.
+LINK_RETRY_AFTER_CAP = 5.0
+LINK_RETRY_AFTER_DEFAULT = 1.0
+_OK_STATUSES = (200, 201, 202, 203, 204, 206, 301, 302, 303, 307, 308)
+# One root probe per host per build, so our own requests do not pile onto a
+# host and so concurrent workers agree on the answer.
+_ROOT_STATUS: dict[str, int | None] = {}
+_ROOT_LOCK = __import__("threading").Lock()
+
+
+def _wall_signature(headers, body: bytes) -> bool:
+    cloudflare = False
+    if headers is not None:
+        names = {k.lower() for k in headers.keys()}
+        if names & set(_WALL_HEADERS):
+            return True
+        server = (headers.get("Server") or "").lower()
+        if any(s in server for s in _WALL_SERVERS):
+            return True
+        if any(_WALL_COOKIE.search(c) for c in (headers.get_all("Set-Cookie") or [])):
+            return True
+        cloudflare = server == "cloudflare" or "cf-ray" in names
+    text = (body or b"")[:4096].decode("utf-8", "replace").lower()
+    if any(m in text for m in _WALL_BODY):
+        return True
+    if cloudflare and any(m in text for m in _CLOUDFLARE_TITLES):
+        return True
+    return bool(_AKAMAI_DENIAL.search(text))
+
+
+def _retry_after(headers) -> float:
+    try:
+        value = float((headers.get("Retry-After") if headers is not None else None) or LINK_RETRY_AFTER_DEFAULT)
+    except (TypeError, ValueError):
+        value = LINK_RETRY_AFTER_DEFAULT
+    return max(0.0, min(value, LINK_RETRY_AFTER_CAP))
+
+
 def _check_one_url(url: str, label: str, timeout: int = 12) -> tuple[Build | None, str | None]:
-    """Return a fixed category separately from the private diagnostic detail."""
+    """Return a fixed category separately from the private diagnostic detail.
+
+    Only evidence about the link fails a build: 404/410, malformed or unexpected
+    responses, and a 401/403 that is specific to this URL. A challenge from a
+    bot-management vendor, a host that refuses the checker on its root page too,
+    and a persistent 429 describe the checker's network, which on a GitHub
+    runner differs from a reader's. Those passes are recorded as "walled".
+    """
+    import time
     import urllib.parse, urllib.request, urllib.error
     try:
-        host = urllib.parse.urlparse(url).netloc.lower()
+        parts = urllib.parse.urlparse(url)
+        host = parts.netloc.lower()
     except Exception:
         return Build.URL_LIVE, "unparseable URL"
     bot_walled = host in BOT_WALLED_DOMAINS or host.endswith(BOT_WALLED_SUFFIXES)
@@ -951,37 +1013,102 @@ def _check_one_url(url: str, label: str, timeout: int = 12) -> tuple[Build | Non
         "Accept-Language": "en-US,en;q=0.9",
     }
 
-    def try_method(method: str):
+    def fetch(method: str, target: str = url):
+        """(status, error, headers, body, final_url). Body: one bounded read, GET only."""
         try:
-            req = urllib.request.Request(url, headers=headers, method=method)
+            req = urllib.request.Request(target, headers=headers, method=method)
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.status, None
+                return r.status, None, getattr(r, "headers", None), b"", getattr(r, "url", None) or target
         except urllib.error.HTTPError as e:
-            return e.code, None
+            body = b""
+            if method == "GET":
+                try:
+                    fp = getattr(e, "fp", None)
+                    body = (fp.read1(4096) if hasattr(fp, "read1") else e.read(4096)) or b""
+                except Exception:
+                    body = b""
+            return e.code, None, e.headers, body, getattr(e, "url", None) or target
         except Exception as e:
-            return None, f"{type(e).__name__}: {e}"
+            return None, f"{type(e).__name__}: {e}", None, b"", target
 
-    status, err = try_method("HEAD")
-    if status is None or status in (405, 501):
-        status, err = try_method("GET")
+    def root_status(final_url: str):
+        try:
+            final = urllib.parse.urlparse(final_url)
+            root = f"{final.scheme}://{final.hostname}" + (f":{final.port}" if final.port else "") + "/"
+        except ValueError:
+            return None
+        with _ROOT_LOCK:
+            if root in _ROOT_STATUS:
+                return _ROOT_STATUS[root]
+        got = fetch("GET", root)[0]
+        with _ROOT_LOCK:
+            return _ROOT_STATUS.setdefault(root, got)
+
+    status, err, resp_headers, body, final_url = fetch("HEAD")
+    if status not in _OK_STATUSES:
+        # Many CDNs and origins mishandle HEAD from non-browsers; GET decides.
+        status, err, resp_headers, body, final_url = fetch("GET")
+    if status == 429 and not bot_walled:
+        time.sleep(_retry_after(resp_headers))
+        status, err, resp_headers, body, final_url = fetch("GET")
+        if status == 429:
+            _record_link_failure(url, "walled")
+            return None, "transient: HTTP 429 rate limited after one retry"
 
     if err and status is None:
         return None, f"transient: {err}"
-    if status in (200, 201, 202, 203, 204, 206, 301, 302, 303, 307, 308):
+    if status in _OK_STATUSES:
         return None, None
-    if status in (400, 401, 403, 405, 429):
-        if bot_walled:
-            # These hosts UA-sniff or reject HEAD (Meta AI serves 400 to
-            # non-Chrome UAs; others 401/403/405/429). Real 404/410 still fails.
+    if status in (400, 401, 403, 405, 429) and bot_walled:
+        # These hosts UA-sniff or reject HEAD (Meta AI serves 400 to
+        # non-Chrome UAs; others 401/403/405/429). Real 404/410 still fails.
+        return None, None
+    if status in (401, 403):
+        if _wall_signature(resp_headers, body):
+            _record_link_failure(final_url, "walled")
             return None, None
-        if status == 400:
-            return Build.URL_LIVE, f"HTTP {status} unexpected"
-        return Build.URL_ACCESS, f"HTTP {status} (possible bot wall \u2014 verify manually)"
+        root = root_status(final_url)
+        if root in (401, 403, 429):
+            # The whole host refuses the checker: a network wall, not link rot.
+            _record_link_failure(final_url, "walled")
+            return None, None
+        if root is None or 500 <= root < 600:
+            # No answer about the host either way; treat like any transient error.
+            _record_link_failure(final_url, "walled")
+            return None, f"transient: HTTP {status} and the host root answered {root}"
+        return Build.URL_ACCESS, f"HTTP {status} on this URL while the host root answers {root}"
+    if status == 405:
+        return Build.URL_ACCESS, "HTTP 405 on GET"
     if status in (404, 410):
         return Build.URL_DEAD, f"HTTP {status} DEAD"
     if status and 500 <= status < 600:
         return None, f"HTTP {status} server error (transient?)"
     return Build.URL_LIVE, f"HTTP {status} unexpected"
+
+
+def _record_link_failure(url: str, reason) -> None:
+    """Append "<category> <host>" for the Actions log. Host only, strict charset.
+
+    Categories: access, dead, live (rejections) and walled (passed because the
+    checker, not the link, was refused). The driver prints them after the build
+    so a runner-only bot wall is identifiable. Paths, queries and labels never
+    leave this process.
+    """
+    target = os.environ.get("AIGREGATOR_LINK_FAILURES")
+    if not target:
+        return
+    import urllib.parse
+    try:
+        host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return
+    category = {Build.URL_ACCESS: "access", Build.URL_DEAD: "dead", "walled": "walled"}.get(reason, "live")
+    if re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]{0,251}[a-z0-9])?", host):
+        try:
+            with open(target, "a", encoding="ascii") as out:
+                out.write(f"{category} {host}\n")
+        except OSError:
+            pass
 
 
 def validate_links_live(md_text: str, slug: str = "", *, reasons=None) -> list[str]:
@@ -1021,6 +1148,7 @@ def validate_links_live(md_text: str, slug: str = "", *, reasons=None) -> list[s
             msg = entry.get("issue")
             if msg and ("DEAD" in msg or "HALLUCINATED" in msg):
                 issues.append(f"{slug}: {msg}: [{label}]({url})")
+                _record_link_failure(url, Build.URL_LIVE)
                 if reasons is not None:
                     reasons.add(Build.URL_LIVE)  # No fresh HTTP status for cached failures.
             continue
@@ -1043,6 +1171,7 @@ def validate_links_live(md_text: str, slug: str = "", *, reasons=None) -> list[s
                 if problem.startswith("transient:") or "server error" in problem:
                     continue
                 issues.append(f"{slug}: {problem}: [{label}]({url})")
+                _record_link_failure(url, reason or Build.URL_LIVE)
                 if reasons is not None:
                     reasons.add(reason or Build.URL_LIVE)
         try:

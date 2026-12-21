@@ -61,20 +61,30 @@ class BuildDiagnostics(unittest.TestCase):
         self.assertNotEqual(path.read_bytes(), (ROOT / 'scripts' / script).read_bytes())
 
     def test_live_link_categories_use_status_not_url_text(self):
-        # Replace only the network boundary; never contact the site in CI.
-        for status, gate in [(404, 'dead'), (410, 'dead'), (403, 'access'), (429, 'access'),
+        # Replace only the network boundary; never contact the site in CI. The
+        # host root answers 200, so a 401/403 is specific to the cited URL.
+        for status, gate in [(404, 'dead'), (410, 'dead'), (403, 'access'), (401, 'access'),
                              (400, 'live'), (418, 'live')]:
             with self.subTest(status=status):
                 self.inject_before_main('build.py', f'''
-import urllib.request, urllib.error
+import urllib.request, urllib.error, urllib.parse
+class _RootOk:
+    status = 200
+    headers = None
+    def __enter__(self): return self
+    def __exit__(self, *exc): return False
 def offline(req, **kwargs):
+    if urllib.parse.urlparse(req.full_url).path in ('', '/'):
+        return _RootOk()
     raise urllib.error.HTTPError(req.full_url, {status}, '{PRIVATE}', None, None)
 urllib.request.urlopen = offline
 ''')
                 data = f'# Test\n\n[HTTP 404 DEAD: {PRIVATE}](https://example.org/{status})\n'.encode()
                 (self.root / 'incoming/candidate.md').write_bytes(data)
                 self.env['EXPECTED_SHA'] = hashlib.sha256(data).hexdigest()
-                self.assertEqual(self.rejected('build-url-' + gate), 'Running build.py\n')
+                # Host only, so a runner-only bot wall is identifiable; never the label or path.
+                self.assertEqual(self.rejected('build-url-' + gate),
+                                 f'Running build.py\nRejected link hosts: {gate} example.org\n')
 
     def test_bluesky_is_not_an_ordinary_dead_link(self):
         self.inject_before_main('build.py', f'''
