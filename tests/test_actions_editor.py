@@ -222,3 +222,69 @@ class EditorTests(unittest.TestCase):
             with self.assertRaises(ValueError): parse(bad+events[1:2])
         events[0]['data']['content']='{"a":1,"a":2}'
         with self.assertRaises(ValueError): parse(events)
+
+
+class EvidenceWeightTests(unittest.TestCase):
+    """The editor sees merge measurements, and a TL;DR lead needs a dated, established outlet."""
+
+    @staticmethod
+    def rows():
+        import scoring_policy
+
+        def row(n, credibility, dated):
+            r = dict(item(n), credibility=credibility, dated=dated, flags=[] if dated else ['undated'])
+            r['score'] = scoring_policy.score_item(r)
+            return r
+        # tracker, undated wire story, dated outlet, then a higher-scoring dated wire story
+        return [row(0, 2, False), row(1, 5, False), row(2, 4, True), row(3, 5, True)]
+
+    def run_editor(self, rows, pick=None):
+        prompts = []
+
+        def ask(prompt):
+            prompts.append(prompt)
+            answer = decisions(prompt)
+            if pick is not None and 'picks' in answer:
+                answer['picks'] = [{'id': pick, 'blurb': 'A blurb.'}]
+            return answer
+        return editor.daily(rows, ask), prompts
+
+    def test_batch_rows_carry_measurements_and_evergreen_rules(self):
+        _, prompts = self.run_editor(self.rows())
+        brief, data = prompts[0].split('\nDATA:\n')
+        sent = json.loads(data)
+        rows = self.rows()
+        self.assertEqual([r['credibility'] for r in sent], [2, 5, 4, 5])
+        self.assertEqual([r['score'] for r in sent], [r['score'] for r in rows])
+        self.assertEqual([r['dated'] for r in sent], [False, False, True, True])
+        for rule in ('trackers', 'listicles', 'model registries', 'dated=false',
+                     'Never describe the evidence itself', 'why it matters'):
+            self.assertIn(rule, brief)
+
+    def test_headline_pool_excludes_undated_and_low_credibility_and_sorts_by_score(self):
+        _, prompts = self.run_editor(self.rows())
+        head = json.loads(prompts[-1].split('\nDATA:\n')[1])
+        self.assertTrue(prompts[-1].startswith('HEAD ONLY'))
+        rows = self.rows()
+        self.assertGreater(rows[3]['score'], rows[2]['score'])
+        self.assertEqual([r['id'] for r in head], ['4', '3'])  # resorted: wire before outlet
+        self.assertEqual([r['score'] for r in head], [rows[3]['score'], rows[2]['score']])
+
+    def test_pick_outside_the_pool_is_rejected(self):
+        for ineligible in ('1', '2'):  # the tracker and the undated wire story
+            with self.subTest(pick=ineligible), self.assertRaisesRegex(ValueError, 'invalid news id'):
+                self.run_editor(self.rows(), pick=ineligible)
+
+    def test_quiet_day_falls_back_to_every_story(self):
+        rows = self.rows()[:2]
+        result, prompts = self.run_editor(rows)
+        head = json.loads(prompts[-1].split('\nDATA:\n')[1])
+        self.assertEqual({r['id'] for r in head}, {'1', '2'})
+        self.assertEqual(len(result['tldr_order']), 1)
+
+    def test_rows_missing_measurements_cannot_lead(self):
+        rows = self.rows()
+        del rows[3]['dated']  # the strongest row, now without a verified date
+        _, prompts = self.run_editor(rows)
+        head = json.loads(prompts[-1].split('\nDATA:\n')[1])
+        self.assertEqual([r['id'] for r in head], ['3'])
