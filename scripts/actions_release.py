@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 from urllib import request
@@ -16,6 +17,7 @@ import actions_editor
 import edition_gates
 import publication_checks
 from project_discovery import _repo_identity
+import source_funnel
 import verify_run
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -97,6 +99,26 @@ def checking(stage):
         raise GateError(stage) from None
 
 
+def link_failure_report(path, limit=8, *, categories=('access', 'dead', 'live'),
+                        prefix='Rejected link hosts: '):
+    """Hosts only, re-validated here, so a build names the sites behind its link verdicts."""
+    try:
+        lines = Path(path).read_text(encoding='ascii').splitlines()
+    except (OSError, UnicodeError):
+        return None
+    seen = []
+    for entry in lines:
+        parts = entry.split(' ')
+        if (len(parts) == 2 and parts[0] in categories and
+                re.fullmatch(r'[a-z0-9](?:[a-z0-9.-]{0,251}[a-z0-9])?', parts[1]) and entry not in seen):
+            seen.append(entry)
+    if not seen:
+        return None
+    shown = sorted(seen)[:limit]
+    more = f' (+{len(seen) - len(shown)} more)' if len(seen) > len(shown) else ''
+    return prefix + ', '.join(shown) + more
+
+
 def run(*args, strict=False):
     # No model/service credentials or workflow file commands in validation subprocesses.
     env = {k: os.environ[k] for k in ('PATH', 'HOME', 'AIG_RUN_DIR', 'LANG', 'TMPDIR') if k in os.environ}
@@ -106,14 +128,35 @@ def run(*args, strict=False):
     stage = _STAGES[args[0]]
     if stage == 'source' and '--docs' in args:
         stage = 'rendered'
+    failures = None
+    if stage == 'build' and os.environ.get('RUNNER_TEMP'):
+        failures = Path(os.environ['RUNNER_TEMP']) / 'link-failures.txt'
+        failures.unlink(missing_ok=True)
+        env['AIGREGATOR_LINK_FAILURES'] = str(failures)
     print('Running', args[0], flush=True)
     try:
         subprocess.run([sys.executable, str(ROOT/'scripts'/args[0]), *args[1:]], cwd=ROOT,
                        env=env, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except subprocess.CalledProcessError as exc:
+        report = failures and link_failure_report(failures)
+        if report:
+            print(report, flush=True)
         raise GateError(stage, exc.returncode) from None
     except OSError:
         raise GateError(stage) from None
+    walled = failures and link_failure_report(failures, categories=('walled',),
+                                              prefix='Link hosts that refused the checker (passed): ')
+    if walled:
+        print(walled, flush=True)
+
+
+def funnel(lines):
+    # Diagnostics only. A logging fault must never block or alter an edition.
+    try:
+        for entry in lines():
+            print(entry, flush=True)
+    except Exception:
+        print('Source funnel unavailable.', flush=True)
 
 
 def evidence(items):
@@ -216,12 +259,14 @@ def main():
         run('merge_score.py')
         run('translate.py')
         check_input(folder, day)
+        funnel(lambda: source_funnel.candidates_lines(folder))
     elif args.phase == 'draft':
         draft(kind, day, folder)
     elif args.phase == 'validate':
         if kind == 'daily':
             run('curate.py', '--validate')
             run('write_digest.py', '--date', day.isoformat(), '--digests-dir', str(source.parent))
+            funnel(lambda: source_funnel.selection_lines(folder, source))
         else:
             with checking('weekly-write'), source.open('xb') as out:
                 out.write((folder/'weekly.md').read_bytes())

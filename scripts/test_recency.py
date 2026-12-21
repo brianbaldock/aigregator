@@ -98,6 +98,21 @@ check("undated member excluded from cluster citations",
 check("undated member does not create cross_source badge",
       target and "cross_source" not in target[0]["flags"])
 
+# Undated single-outlet wire stories may still corroborate each other: Kagi
+# returns WSJ and AP article URLs without dates. The evergreen trackers that
+# once paired up as "cross-source" are stopped at load by the open-web Kagi
+# lane gate (tests/test_kagi_open_web_lanes.py), not here.
+ap_undated = item("AP News", "Nvidia agrees to buy Groq chip assets for $20 billion",
+                  "https://apnews.com/article/nvidia-groq-deal-0e806abc1234ff")
+wsj_undated = item("WSJ", "Nvidia agrees to buy Groq chip assets for $20 billion",
+                   "https://www.wsj.com/tech/ai/nvidia-groq-deal-5b2c1d0e")
+pair = ms.cluster_and_score([ap_undated, wsj_undated])
+check("undated wire pair keeps both citations",
+      len(pair) == 1 and set(pair[0]["source_domains"]) == {"apnews.com", "wsj.com"},
+      f"items={len(pair)} domains={[p['source_domains'] for p in pair]}")
+check("undated wire pair keeps its cross_source badge",
+      pair and "cross_source" in pair[0]["flags"])
+
 print("\nLayer 4 — cluster date-spread guard")
 a = item("Reuters", "White House releases national AI framework rules",
          "https://www.reuters.com/world/us/white-house-national-ai-framework-2026-08-19/")

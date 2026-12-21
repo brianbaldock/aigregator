@@ -370,9 +370,32 @@ def _is_sponsored(url: str, title: str, summary: str) -> bool:
     text = f"{(title or '')} {(summary or '')[:400]}".lower()
     return any(p in text for p in SPONSORED_TITLE_PHRASES)
 
+# Kagi lanes that search the open web instead of one outlet (names match the
+# output names in scripts/fetchers/kagi.py QUERIES). They have no source
+# allowlist, and every archived run shows them returning evergreen trackers,
+# guides, listicles and registries (aifunding.me, llmmodels.org, years-old
+# lab pages) that then corroborate each other. From these lanes keep only a
+# story-shaped URL with a known date: Kagi's page time or a date in the URL.
+OPEN_WEB_KAGI_LANES = frozenset({"labs", "funding", "oss"})
+
+
+def _open_web_story(result: dict, url: str, dom: str) -> bool:
+    # Unlike the wire check, a single long slug counts: most blogs and trade
+    # sites publish at /<long-hyphenated-slug>/ with no section path.
+    try:
+        path = urlparse(url).path
+    except ValueError:  # e.g. an unbalanced "[" in an untrusted URL
+        return False
+    segments = [s for s in path.split("/") if s]
+    story_shaped = bool(_DATE_SEG.search(path) or _DATED_SLUG.search(path)) or \
+        any(s.count("-") >= 4 for s in segments)
+    return story_shaped and bool(result.get("time") or url_date(url))
+
+
 def load_kagi(indir: str):
     out = []
     for fp in sorted(glob.glob(os.path.join(indir, "kagi", "*.json"))):
+        lane = os.path.splitext(os.path.basename(fp))[0]
         try:
             d = json.load(open(fp))
         except Exception:
@@ -389,6 +412,8 @@ def load_kagi(indir: str):
             dom = domain_of(url)
             # Drop hub/topic landing pages — they shouldn't appear as stories
             if dom in WIRE_DOMAINS and not _looks_like_story(url, dom):
+                continue
+            if lane in OPEN_WEB_KAGI_LANES and not _open_web_story(r, url, dom):
                 continue
             # Drop branded/sponsored content (KPMG Content Studios, Reuters Plus, etc.)
             if _is_sponsored(url, r.get("title", ""), r.get("snippet", "")):

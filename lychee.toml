@@ -40,6 +40,12 @@ exclude = [
   # catching genuine 404s on that host. Excluding a domain here gives up that
   # coverage entirely. Reserve this list for paywalls and hard anti-bot walls.
   '^https?://(www\.)?polymarket\.com/',
+  # exclude_path below only skips INPUT files. The search UI's <link> to
+  # _pagefind/pagefind-ui.css still resolves to a local file that exists only
+  # in the Pages artifact (pages.yml builds Pagefind; docs/_pagefind is
+  # gitignored). Every weekly run since the Oct 25 cutover failed on this one
+  # link, hiding any real failure behind a permanent red.
+  '^file://.*/_pagefind/',
 ]
 
 exclude_path = ["docs/_pagefind"]
