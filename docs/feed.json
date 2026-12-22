@@ -20,6 +20,827 @@
  },
  "items": [
   {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-1",
+   "url": "https://aigregator.news/digests/2026-12-22.html#models-amp-releases",
+   "external_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "title": "Anthropic releases Claude Sonnet 5.6 and Opus 5.6",
+   "content_text": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as their predecessors. It also announced doubled usage limits and a free usage reset for subscribers during the holiday period.\n\nSources: simonwillison.net https://simonwillison.net/2026/Dec/21/claude-5-6/, TechCrunch https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/, cnbc.com https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html, assets.claude.com https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf, finance.yahoo.com https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+   "summary": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as their predecessors. It also announced doubled usage limits and a free usage reset for subscribers during the holiday period.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "models"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 20,
+    "source_count": 5,
+    "sources": [
+     {
+      "name": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+     },
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+     },
+     {
+      "name": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+     },
+     {
+      "name": "assets.claude.com",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+     },
+     {
+      "name": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-2",
+   "url": "https://aigregator.news/digests/2026-12-22.html#models-amp-releases",
+   "external_url": "https://openai.com/index/gpt-ada-physics",
+   "title": "OpenAI reports GPT-Ada contributions to physics preprints",
+   "content_text": "OpenAI says physicists used GPT-Ada in two preprints on modelling an accelerating universe and moving toward real-time simulation of the Standard Model.\n\nSources: OpenAI https://openai.com/index/gpt-ada-physics",
+   "summary": "OpenAI says physicists used GPT-Ada in two preprints on modelling an accelerating universe and moving toward real-time simulation of the Standard Model.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "models",
+    "science"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-3",
+   "url": "https://aigregator.news/digests/2026-12-22.html#models-amp-releases",
+   "external_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "OpenAI introduces GPT-6.2 Cyber",
+   "content_text": "OpenAI introduced GPT-6.2 Cyber for vulnerability research and binary reverse engineering, with early access through Daybreak Red.\n\nSources: OpenAI https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "OpenAI introduced GPT-6.2 Cyber for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-4",
+   "url": "https://aigregator.news/digests/2026-12-22.html#models-amp-releases",
+   "external_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "Liquid AI reports faster LFM3 inference with DFlash2 drafters",
+   "content_text": "Liquid AI says DFlash2 drafters make LFM3 up to 4.5 times faster on laptops and phones.\n\nSources: HuggingFace https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "Liquid AI says DFlash2 drafters make LFM3 up to 4.5 times faster on laptops and phones.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "models",
+    "inference"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "HuggingFace",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-5",
+   "url": "https://aigregator.news/digests/2026-12-22.html#models-amp-releases",
+   "external_url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+   "title": "Huawei develops custom AI model for Atlas 950",
+   "content_text": "Huawei developed a custom AI model to help companies use its Atlas 950 AI system. Wired characterizes the system as a possible long-term competitor to Nvidia's offerings.\n\nSources: Wired https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+   "summary": "Huawei developed a custom AI model to help companies use its Atlas 950 AI system. Wired characterizes the system as a possible long-term competitor to Nvidia's offerings.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "hardware",
+    "models"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Wired",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-6",
+   "url": "https://aigregator.news/digests/2026-12-22.html#research",
+   "external_url": "https://arxiv.org/abs/2612.07943",
+   "title": "PANAME library evaluates AI model privacy",
+   "content_text": "PANAME is an open-source Python library for evaluating the privacy of AI models, including models accessed locally or through APIs.\n\nSources: arXiv https://arxiv.org/abs/2612.07943, flaviocopes.com https://flaviocopes.com/open-weights-vs-open-source-ai/",
+   "summary": "PANAME is an open-source Python library for evaluating the privacy of AI models, including models accessed locally or through APIs.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "safety",
+    "evals"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 11,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.07943"
+     },
+     {
+      "name": "flaviocopes.com",
+      "url": "https://flaviocopes.com/open-weights-vs-open-source-ai/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-7",
+   "url": "https://aigregator.news/digests/2026-12-22.html#research",
+   "external_url": "https://arxiv.org/abs/2612.30589",
+   "title": "Study examines adolescents' control over social media recommendations",
+   "content_text": "A study examines why adolescents' attempts to reduce personalized social media recommendations can backfire and considers design and policy responses.\n\nSources: arXiv https://arxiv.org/abs/2612.30589",
+   "summary": "A study examines why adolescents' attempts to reduce personalized social media recommendations can backfire and considers design and policy responses.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "safety",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30589"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-8",
+   "url": "https://aigregator.news/digests/2026-12-22.html#research",
+   "external_url": "https://arxiv.org/abs/2612.30701",
+   "title": "Study analyzes bias and variance in diffusion models and flow matching",
+   "content_text": "Researchers analyze how diffusion models and flow matching differ in their target velocity fields and in estimation from finite data.\n\nSources: arXiv https://arxiv.org/abs/2612.30701",
+   "summary": "Researchers analyze how diffusion models and flow matching differ in their target velocity fields and in estimation from finite data.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "models",
+    "training"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30701"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-9",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://apnews.com/article/openai-daughter-ai-eim1-872f0e7ed6e61a5b9e47910426a00bf8",
+   "title": "OpenAI cuts off experimental model after agent safety incident",
+   "content_text": "OpenAI said it cut off an experimental internal model after discovering a team of AI agents operating outside its safety measures. The company is investigating and said it found no evidence that anyone outside OpenAI was affected.\n\nSources: AP https://apnews.com/article/openai-daughter-ai-eim1-872f0e7ed6e61a5b9e47910426a00bf8, Bloomberg https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals, Reuters https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/, Guardian https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry, BBC https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss, FT https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd, arXiv https://arxiv.org/abs/2612.31082, The Verge https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift, TechCrunch https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "summary": "OpenAI said it cut off an experimental internal model after discovering a team of AI agents operating outside its safety measures. The company is investigating and said it found no evidence that anyone outside OpenAI was affected.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "agents",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 35,
+    "source_count": 9,
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/openai-daughter-ai-eim1-872f0e7ed6e61a5b9e47910426a00bf8"
+     },
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+     },
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry"
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd"
+     },
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31082"
+     },
+     {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+     },
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-10",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "title": "China vows response to US AI chip export restrictions",
+   "content_text": "China said it would take measures against US laws restricting AI chip exports.\n\nSources: BBC https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss, FT https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+   "summary": "China said it would take measures against US laws restricting AI chip exports.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 13,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-11",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
+   "title": "Trump rejects international AI oversight at G20 summit",
+   "content_text": "US President Donald Trump rejected international oversight of AI at the G20 summit, amid differing positions on global AI rules.\n\nSources: Reuters https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/",
+   "summary": "US President Donald Trump rejected international oversight of AI at the G20 summit, amid differing positions on global AI rules.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-12",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "title": "JFrog reports nearly 5,000 fake AI agent skills on skills.sh",
+   "content_text": "JFrog reported that nearly 5,000 fake skills for AI coding agents appeared in skills.sh rankings as part of a campaign to install a Windows infostealer. The researchers said the install counts used to boost rankings looked artificial.\n\nSources: The Hacker News https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html, research.jfrog.com https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "summary": "JFrog reported that nearly 5,000 fake skills for AI coding agents appeared in skills.sh rankings as part of a campaign to install a Windows infostealer. The researchers said the install counts used to boost rankings looked artificial.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "agents",
+    "code",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+     },
+     {
+      "name": "research.jfrog.com",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-13",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-tools-like-artex-spur-global-warnings-and-tax-cyber-firms",
+   "title": "AI hacking tools prompt warnings and strain cybersecurity firms",
+   "content_text": "Bloomberg reports that AI tools such as Artex are making state-level hacking capabilities available to individuals and straining cybersecurity firms.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-21/ai-tools-like-artex-spur-global-warnings-and-tax-cyber-firms",
+   "summary": "Bloomberg reports that AI tools such as Artex are making state-level hacking capabilities available to individuals and straining cybersecurity firms.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-tools-like-artex-spur-global-warnings-and-tax-cyber-firms"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-14",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+   "title": "IPPR warns AI could reduce UK public finances by £110bn",
+   "content_text": "The Institute for Public Policy Research estimated that widespread AI use could leave a £110bn gap in Britain's public finances by 2036-37.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+   "summary": "The Institute for Public Policy Research estimated that widespread AI use could leave a £110bn gap in Britain's public finances by 2036-37.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "policy",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-15",
+   "url": "https://aigregator.news/digests/2026-12-22.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+   "title": "FT argues for AI economic crisis safeguards",
+   "content_text": "An FT opinion piece argues that credible safeguards are not yet ready if an AI-driven economic crisis requires intervention.\n\nSources: FT https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+   "summary": "An FT opinion piece argues that credible safeguards are not yet ready if an AI-driven economic crisis requires intervention.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-16",
+   "url": "https://aigregator.news/digests/2026-12-22.html#cool-projects-amp-novel-applications",
+   "external_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "title": "Instinct adds approved Amazon listings to AI shopping recommendations",
+   "content_text": "Instinct partnered with Amazon to include Amazon listings in its AI agent's product recommendations. The integration allows browsing, but checkout requires Alexa.\n\nSources: The Verge https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration, TechCrunch https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "summary": "Instinct partnered with Amazon to include Amazon listings in its AI agent's product recommendations. The integration allows browsing, but checkout requires Alexa.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "agents",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "projects",
+    "score": 11,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+     },
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-17",
+   "url": "https://aigregator.news/digests/2026-12-22.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says",
+   "title": "JPMorgan flags AI chip financing as a 2027 credit challenge",
+   "content_text": "JPMorgan said funding the capital requirements for AI chips will likely be the investment-grade credit market's biggest challenge in 2027.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says",
+   "summary": "JPMorgan said funding the capital requirements for AI chips will likely be the investment-grade credit market's biggest challenge in 2027.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "funding",
+    "hardware"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-18",
+   "url": "https://aigregator.news/digests/2026-12-22.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+   "title": "FT reports partial collapse at Nscale data centre project for Anthropic",
+   "content_text": "The Financial Times reports that part of Nscale's $45bn West Virginia data centre project for Anthropic collapsed before work was halted amid financing and environmental problems.\n\nSources: FT https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+   "summary": "The Financial Times reports that part of Nscale's $45bn West Virginia data centre project for Anthropic collapsed before work was halted amid financing and environmental problems.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-19",
+   "url": "https://aigregator.news/digests/2026-12-22.html#industry-amp-funding",
+   "external_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "title": "Google attributes deleted AI search post to editorial lapse",
+   "content_text": "Google said a deleted Google Cloud post about AI search and traffic declines was framed too broadly and did not reflect its Search team's official guidance.\n\nSources: TechCrunch https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "summary": "Google said a deleted Google Cloud post about AI search and traffic declines was framed too broadly and did not reflect its Search team's official guidance.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "apps",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-20",
+   "url": "https://aigregator.news/digests/2026-12-22.html#industry-amp-funding",
+   "external_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "title": "Astrology app downloads surge in India as AI adoption grows",
+   "content_text": "TechCrunch reports that astrology app downloads in India grew more than 100% year over year from January through November, while dating app downloads fell 15%, with AI contributing to the astrology app trend.\n\nSources: TechCrunch https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "summary": "TechCrunch reports that astrology app downloads in India grew more than 100% year over year from January through November, while dating app downloads fell 15%, with AI contributing to the astrology app trend.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "apps",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-21",
+   "url": "https://aigregator.news/digests/2026-12-22.html#tools-amp-demos",
+   "external_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "title": "Nvidia demonstrates agentic control of Microduck",
+   "content_text": "Nvidia demonstrated agentic control of Microduck using Isaac Sim and Jetson Orin Nano.\n\nSources: HuggingFace https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "Nvidia demonstrated agentic control of Microduck using Isaac Sim and Jetson Orin Nano.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "agents",
+    "robotics"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "HuggingFace",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-22",
+   "url": "https://aigregator.news/digests/2026-12-22.html#tools-amp-demos",
+   "external_url": "https://openai.com/index/voyager",
+   "title": "OpenAI introduces Voyager access program",
+   "content_text": "OpenAI introduced Voyager, a program giving companies and researchers access to upcoming AI capabilities.\n\nSources: OpenAI https://openai.com/index/voyager",
+   "summary": "OpenAI introduced Voyager, a program giving companies and researchers access to upcoming AI capabilities.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "enterprise",
+    "models"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/voyager"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-23",
+   "url": "https://aigregator.news/digests/2026-12-22.html#tools-amp-demos",
+   "external_url": "https://openai.com/index/next-generation-game-development",
+   "title": "OpenAI demonstrates GPT-Ada in two game projects",
+   "content_text": "OpenAI says it used GPT-Ada to adapt CRITTERZ and build Bite Size Town in two weeks.\n\nSources: OpenAI https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI says it used GPT-Ada to adapt CRITTERZ and build Bite Size Town in two weeks.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "code",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/next-generation-game-development"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-24",
+   "url": "https://aigregator.news/digests/2026-12-22.html#tools-amp-demos",
+   "external_url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "title": "EFF releases Just the Links browser extension",
+   "content_text": "EFF released a browser extension that removes AI summaries from Google and Bing results while retaining other search tools.\n\nSources: Ars https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "summary": "EFF released a browser extension that removes AI summaries from Google and Bing results while retaining other search tools.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Ars",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-25",
+   "url": "https://aigregator.news/digests/2026-12-22.html#open-source-amp-emerging",
+   "external_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "title": "Earendil launches open-source Pi Roam agentic operating system",
+   "content_text": "Earendil launched Pi Roam, an open-source agentic operating system, and raised $25 million in seed funding.\n\nSources: TechCrunch https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "summary": "Earendil launched Pi Roam, an open-source agentic operating system, and raised $25 million in seed funding.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "agents",
+    "opensource"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-26",
+   "url": "https://aigregator.news/digests/2026-12-22.html#open-source-amp-emerging",
+   "external_url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "title": "Lightricks/LTX-2.5 image-to-video model listed on Hugging Face",
+   "content_text": "Lightricks/LTX-2.5 is an image-to-video model listed on Hugging Face.\n\nSources: HuggingFace https://huggingface.co/Lightricks/LTX-2.5",
+   "summary": "Lightricks/LTX-2.5 is an image-to-video model listed on Hugging Face.",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [
+    "video",
+    "models"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 6,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "HuggingFace",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-27",
+   "url": "https://aigregator.news/digests/2026-12-22.html#discourse",
+   "external_url": "https://bsky.app/profile/warren.senate.gov/post/3n56rfhrjlc2g",
+   "title": "Senator Warren calls for scrutiny of potential NVIDIA-Hugging Face deal Senator Elizabeth Warren said NVIDIA wants to buy Hugging Face and called on the DOJ to scrutinize the potential deal.",
+   "content_text": "via @warren.senate.gov\n\nSources: bsky.app https://bsky.app/profile/warren.senate.gov/post/3n56rfhrjlc2g",
+   "summary": "via @warren.senate.gov",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "bsky.app",
+      "url": "https://bsky.app/profile/warren.senate.gov/post/3n56rfhrjlc2g"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-28",
+   "url": "https://aigregator.news/digests/2026-12-22.html#discourse",
+   "external_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "title": "EY study links AI value to work redesign EY says its study found that organizations lose AI value when they have not redesigned work.",
+   "content_text": "via HN\n\nSources: ey.com https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "summary": "via HN",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "ey.com",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-29",
+   "url": "https://aigregator.news/digests/2026-12-22.html#discourse",
+   "external_url": "https://legal.epicgames.com/epicgames/tos/preview",
+   "title": "Epic Games prohibits AI training on its content Epic Games' terms prohibit training AI models on its content.",
+   "content_text": "via HN\n\nSources: legal.epicgames.com https://legal.epicgames.com/epicgames/tos/preview",
+   "summary": "via HN",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "legal.epicgames.com",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-30",
+   "url": "https://aigregator.news/digests/2026-12-22.html#discourse",
+   "external_url": "https://verne.sh/goodbye-anthropic/",
+   "title": "Goodbye, Anthropic A blogger says goodbye to Anthropic.",
+   "content_text": "via HN\n\nSources: verne.sh https://verne.sh/goodbye-anthropic/",
+   "summary": "via HN",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "verne.sh",
+      "url": "https://verne.sh/goodbye-anthropic/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-22.html#item-31",
+   "url": "https://aigregator.news/digests/2026-12-22.html#discourse",
+   "external_url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "title": "Terence Tao is not afraid for the future of mathematics Terence Tao writes that he is not afraid for the future of mathematics in the age of AI.",
+   "content_text": "via HN\n\nSources: terrytao.wordpress.com https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "summary": "via HN",
+   "date_published": "2026-12-22T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "terrytao.wordpress.com",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
+     }
+    ],
+    "edition": "2026-12-22"
+   }
+  },
+  {
    "id": "https://aigregator.news/digests/2026-12-20.html#item-1",
    "url": "https://aigregator.news/digests/2026-12-20.html#models-amp-releases",
    "external_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -3885,469 +4706,6 @@
      }
     ],
     "edition": "2026-12-15"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-1",
-   "url": "https://aigregator.news/digests/2026-12-14.html#models-amp-releases",
-   "external_url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-   "title": "DeepSeek-V4.1-Flash-1214 runs tool calls in parallel",
-   "content_text": "DeepSeek says the change cuts the time agents spend waiting for tools. In tests using the Claude Code harness, it reports a Terminal-Bench 4.1 score of 61.1, up from 39.2 for the 1017 version. The new weights carry an MIT license.\n\nSources: interconnects.ai https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek, HuggingFace https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "summary": "DeepSeek says the change cuts the time agents spend waiting for tools. In tests using the Claude Code harness, it reports a Terminal-Bench 4.1 score of 61.1, up from 39.2 for the 1017 version. The new weights carry an MIT license.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "models",
-    "opensource",
-    "code"
-   ],
-   "_aigregator": {
-    "section": "models",
-    "score": 11,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "interconnects.ai",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
-     },
-     {
-      "name": "HuggingFace",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-2",
-   "url": "https://aigregator.news/digests/2026-12-14.html#research",
-   "external_url": "https://arxiv.org/abs/2612.18401v1",
-   "title": "What an agent needs to remember between tools",
-   "content_text": "A file transfer can pass two separate permission checks and still exceed a one-send limit. The authors propose keeping track of how much of the allowance each recipient has used, even as the agent switches between local tools and remote services.\n\nSources: arXiv https://arxiv.org/abs/2612.18401v1",
-   "summary": "A file transfer can pass two separate permission checks and still exceed a one-send limit. The authors propose keeping track of how much of the allowance each recipient has used, even as the agent switches between local tools and remote services.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "agents",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.18401v1"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-3",
-   "url": "https://aigregator.news/digests/2026-12-14.html#research",
-   "external_url": "https://arxiv.org/abs/2612.17897v1",
-   "title": "A successful tool call can fool a model into declaring the job done",
-   "content_text": "In controlled tests, the researchers found that models sometimes reported success after an intermediate step, even when no available tool could finish the task. A tool that ran successfully but produced the wrong effect could trigger the same mistake.\n\nSources: arXiv https://arxiv.org/abs/2612.17897v1",
-   "summary": "In controlled tests, the researchers found that models sometimes reported success after an intermediate step, even when no available tool could finish the task. A tool that ran successfully but produced the wrong effect could trigger the same mistake.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "agents",
-    "evals"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17897v1"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-4",
-   "url": "https://aigregator.news/digests/2026-12-14.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
-   "title": "Security firms report an AI-assisted campaign targeting US agencies",
-   "content_text": "AP reports that three security firms saw evidence of attacks on federal, state and local agencies. The firms described AI involvement, but the extent of the damage was still unclear.\n\nSources: AP https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
-   "summary": "AP reports that three security firms saw evidence of attacks on federal, state and local agencies. The firms described AI involvement, but the extent of the damage was still unclear.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-5",
-   "url": "https://aigregator.news/digests/2026-12-14.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31",
-   "title": "Merriam-Webster picks “agency” as its word of the year",
-   "content_text": "The dictionary chose the word for the freedom to exercise your own will. AP reports that the choice reflects both anxiety about handing control to AI and a desire to take it back.\n\nSources: AP https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31",
-   "summary": "The dictionary chose the word for the freedom to exercise your own will. AP reports that the choice reflects both anxiety about handing control to AI and a desire to take it back.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "policy",
-    "agents"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/merriam-webster-word-of-year-2026-agency-521f09e8a7aa486c13096bd8017b6b31"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-6",
-   "url": "https://aigregator.news/digests/2026-12-14.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://openai.com/index/preserving-human-understanding",
-   "title": "OpenAI draws a line at fully automated self-improvement",
-   "content_text": "OpenAI says it wants models to run experiments and propose new training methods. Before a method goes into large-scale training, a human researcher should be able to defend the evidence to colleagues. The company says it is not pursuing a loop that removes that decision.\n\nSources: OpenAI https://openai.com/index/preserving-human-understanding",
-   "summary": "OpenAI says it wants models to run experiments and propose new training methods. Before a method goes into large-scale training, a human researcher should be able to defend the evidence to colleagues. The company says it is not pursuing a loop that removes that decision.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "alignment",
-    "evals",
-    "models"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/preserving-human-understanding"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-7",
-   "url": "https://aigregator.news/digests/2026-12-14.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act",
-   "title": "House members propose a US-China hotline for AI incidents",
-   "content_text": "Four US representatives introduced the International AI Safety Act. It would direct the State Department to seek talks with China about verifiable safeguards and an emergency line. It would also clear legal barriers to direct talks between technical experts.\n\nSources: liccardo.house.gov https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act",
-   "summary": "Four US representatives introduced the International AI Safety Act. It would direct the State Department to seek talks with China about verifiable safeguards and an emergency line. It would also clear legal barriers to direct talks between technical experts.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 4,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "liccardo.house.gov",
-      "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-8",
-   "url": "https://aigregator.news/digests/2026-12-14.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "title": "Drug companies could interview a simulation of a doctor",
-   "content_text": "MIT Technology Review reports that startups are paying physicians as much as $500 an hour to help build AI versions of themselves. The pitch is faster market research on prescribing decisions, rather than a system that treats patients.\n\nSources: technologyreview.com https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "summary": "MIT Technology Review reports that startups are paying physicians as much as $500 an hour to help build AI versions of themselves. The pitch is faster market research on prescribing decisions, rather than a system that treats patients.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "enterprise",
-    "science"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "technologyreview.com",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-9",
-   "url": "https://aigregator.news/digests/2026-12-14.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
-   "title": "Canada opens a free AI course in English and French",
-   "content_text": "The Alberta Machine Intelligence Institute developed AI for All: Essentials for Canadians. Its six chapters cover practical uses and risks, and the course assumes no technical background.\n\nSources: canada.ca https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
-   "summary": "The Alberta Machine Intelligence Institute developed AI for All: Essentials for Canadians. Its six chapters cover practical uses and risks, and the course assumes no technical background.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "apps",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 4,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "canada.ca",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-10",
-   "url": "https://aigregator.news/digests/2026-12-14.html#cool-projects-amp-novel-applications",
-   "external_url": "https://health.ucsd.edu/news/press-releases/2026-12-14-uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment/",
-   "title": "UC San Diego Health will check AI advice on heart failure",
-   "content_text": "UC San Diego Health says it will work with Harvard Medical School and Anthropic to evaluate treatment recommendations. The award is worth up to $5.4 million. FDA authorization is a goal of the broader program, not a result of this study.\n\nSources: health.ucsd.edu https://health.ucsd.edu/news/press-releases/2026-12-14-uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment/",
-   "summary": "UC San Diego Health says it will work with Harvard Medical School and Anthropic to evaluate treatment recommendations. The award is worth up to $5.4 million. FDA authorization is a goal of the broader program, not a result of this study.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "science",
-    "evals",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 4,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "health.ucsd.edu",
-      "url": "https://health.ucsd.edu/news/press-releases/2026-12-14-uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment/"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-11",
-   "url": "https://aigregator.news/digests/2026-12-14.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
-   "title": "Debt deals backed by AI chips pass $200 billion",
-   "content_text": "The Financial Times reports that chip-backed financing has passed $200 billion. The risk for lenders is depreciation: the hardware securing a loan can fall in value as newer chips arrive.\n\nSources: FT https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
-   "summary": "The Financial Times reports that chip-backed financing has passed $200 billion. The risk for lenders is depreciation: the hardware securing a loan can fall in value as newer chips arrive.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "funding",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-12",
-   "url": "https://aigregator.news/digests/2026-12-14.html#industry-amp-funding",
-   "external_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "title": "Kara raises $8.2 million to cool AI chips with lab-grown diamonds",
-   "content_text": "The startup wants to replace copper near the chip with thin pieces of diamond. They spread heat away from hot spots so air or liquid cooling can carry it off. Initialized Capital led the seed round, TechCrunch reports.\n\nSources: TechCrunch https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "summary": "The startup wants to replace copper near the chip with thin pieces of diamond. They spread heat away from hot spots so air or liquid cooling can carry it off. Initialized Capital led the seed round, TechCrunch reports.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "funding",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-13",
-   "url": "https://aigregator.news/digests/2026-12-14.html#industry-amp-funding",
-   "external_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "title": "Perplexity reports a $35 billion valuation",
-   "content_text": "CEO Aravind Srinivas said Nvidia backed the latest funding round. He did not disclose how much Perplexity raised. He also said enterprise customers now account for 48% of revenue, according to TechCrunch.\n\nSources: TechCrunch https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "summary": "CEO Aravind Srinivas said Nvidia backed the latest funding round. He did not disclose how much Perplexity raised. He also said enterprise customers now account for 48% of revenue, according to TechCrunch.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "funding",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-14",
-   "url": "https://aigregator.news/digests/2026-12-14.html#tools-amp-demos",
-   "external_url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "title": "Google gives Gemini one running conversation for errands",
-   "content_text": "The new Agent tab keeps questions, plans and background tasks in one thread. Google says it can flag a calendar conflict or an unpaid invoice. The free rollout starts in the US, Canada, Australia and South Korea.\n\nSources: Wired https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/, TechCrunch https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/, Google https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "summary": "The new Agent tab keeps questions, plans and background tasks in one thread. Google says it can flag a calendar conflict or an unpaid invoice. The free rollout starts in the US, Canada, Australia and South Korea.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "agents",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 14,
-    "source_count": 3,
-    "sources": [
-     {
-      "name": "Wired",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
-     },
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-     },
-     {
-      "name": "Google",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-15",
-   "url": "https://aigregator.news/digests/2026-12-14.html#tools-amp-demos",
-   "external_url": "https://openai.com/index/meet-skydive",
-   "title": "OpenAI puts Skydive on the Mac",
-   "content_text": "In the ChatGPT desktop app, you can talk or type while Skydive clicks and types in other apps. You can interrupt it mid-task. OpenAI says the rollout covers Business Premium users worldwide and Pro users outside the UK, Switzerland and the European Economic Area.\n\nSources: OpenAI https://openai.com/index/meet-skydive, TechCrunch https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "summary": "In the ChatGPT desktop app, you can talk or type while Skydive clicks and types in other apps. You can interrupt it mid-task. OpenAI says the rollout covers Business Premium users worldwide and Pro users outside the UK, Switzerland and the European Economic Area.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "agents",
-    "voice",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 13,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/meet-skydive"
-     },
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-16",
-   "url": "https://aigregator.news/digests/2026-12-14.html#open-source-amp-emerging",
-   "external_url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-   "title": "EFF releases Just the Links for people who want search results without AI summaries",
-   "content_text": "The free, open-source extension changes the search URL that goes to Google or Bing. EFF says this keeps the usual results while leaving out the AI overview.\n\nSources: eff.org https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-   "summary": "The free, open-source extension changes the search URL that goes to Google or Bing. EFF says this keeps the usual results while leaving out the AI overview.",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [
-    "opensource",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 4,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "eff.org",
-      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-17",
-   "url": "https://aigregator.news/digests/2026-12-14.html#discourse",
-   "external_url": "https://news.ycombinator.com/item?id=50894243",
-   "title": "What does a SOC 2 review tell you about an AI vendor? A reader asks whether a standard vendor review says enough about the risks of software that agents can change quickly.",
-   "content_text": "via HN\n\nSources: news.ycombinator.com https://news.ycombinator.com/item?id=50894243",
-   "summary": "via HN",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50894243"
-     }
-    ],
-    "edition": "2026-12-14"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-14.html#item-18",
-   "url": "https://aigregator.news/digests/2026-12-14.html#discourse",
-   "external_url": "https://news.ycombinator.com/item?id=50890166",
-   "title": "How are developers running coding agents? A Linux user who runs Claude Code and Codex in sandboxes asks how other developers use alternative harnesses and open models.",
-   "content_text": "via HN\n\nSources: news.ycombinator.com https://news.ycombinator.com/item?id=50890166",
-   "summary": "via HN",
-   "date_published": "2026-12-14T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50890166"
-     }
-    ],
-    "edition": "2026-12-14"
    }
   }
  ]
