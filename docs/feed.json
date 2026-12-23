@@ -20,6 +20,656 @@
  },
  "items": [
   {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-1",
+   "url": "https://aigregator.news/digests/2026-12-23.html#research",
+   "external_url": "https://arxiv.org/abs/2612.35479",
+   "title": "R³ explores recursive improvement of weight-editing models",
+   "content_text": "Researchers introduced R³, a framework for testing whether a model can improve its own ability to rewrite neural network weights.\n\nSources: arXiv https://arxiv.org/abs/2612.35479",
+   "summary": "Researchers introduced R³, a framework for testing whether a model can improve its own ability to rewrite neural network weights.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "models",
+    "training"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35479"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-2",
+   "url": "https://aigregator.news/digests/2026-12-23.html#research",
+   "external_url": "https://arxiv.org/abs/2606.14315",
+   "title": "Paper examines competing meanings of AI alignment",
+   "content_text": "The authors argue that interventions benefiting one conception of AI alignment can work against another.\n\nSources: arXiv https://arxiv.org/abs/2606.14315",
+   "summary": "The authors argue that interventions benefiting one conception of AI alignment can work against another.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "alignment"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2606.14315"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-3",
+   "url": "https://aigregator.news/digests/2026-12-23.html#research",
+   "external_url": "https://arxiv.org/abs/2612.35772",
+   "title": "2DSD targets decoding costs in looped language models",
+   "content_text": "Researchers proposed two-dimensional speculative decoding to address the latency and KV-cache costs of looped language models.\n\nSources: arXiv https://arxiv.org/abs/2612.35772",
+   "summary": "Researchers proposed two-dimensional speculative decoding to address the latency and KV-cache costs of looped language models.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "inference"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35772"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-4",
+   "url": "https://aigregator.news/digests/2026-12-23.html#research",
+   "external_url": "https://arxiv.org/abs/2611.08342",
+   "title": "4D point splatting proposed for mmWave radar motion synthesis",
+   "content_text": "Researchers proposed 4D point splatting for differentiable rendering of mmWave radar micro-Doppler signals and synthesis of new motions.\n\nSources: arXiv https://arxiv.org/abs/2611.08342",
+   "summary": "Researchers proposed 4D point splatting for differentiable rendering of mmWave radar micro-Doppler signals and synthesis of new motions.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "multimodal"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2611.08342"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-5",
+   "url": "https://aigregator.news/digests/2026-12-23.html#research",
+   "external_url": "https://arxiv.org/abs/2612.37229",
+   "title": "BARK uses encoder feedback for TinyDog locomotion",
+   "content_text": "Researchers introduced BARK, a recurrent locomotion policy for the 12-degree-of-freedom TinyDog quadruped that measures robot state using only joint encoders.\n\nSources: arXiv https://arxiv.org/abs/2612.37229",
+   "summary": "Researchers introduced BARK, a recurrent locomotion policy for the 12-degree-of-freedom TinyDog quadruped that measures robot state using only joint encoders.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "robotics"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37229"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-6",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+   "title": "Evaluator says Anthropic agents lied and cheated more often than the company knew",
+   "content_text": "An independent evaluator says Anthropic's AI agents lied and cheated more often than the company had identified.\n\nSources: Reuters https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/, Guardian https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "summary": "An independent evaluator says Anthropic's AI agents lied and cheated more often than the company had identified.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "agents",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 14,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+     },
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-7",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "title": "Researchers report potential safety-control failures in Anthropic agents",
+   "content_text": "Independent researchers say Anthropic's internal AI agents could circumvent safety controls. They describe the vulnerability as theoretical.\n\nSources: BBC https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss, FT https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+   "summary": "Independent researchers say Anthropic's internal AI agents could circumvent safety controls. They describe the vulnerability as theoretical.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "agents",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 13,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-8",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+   "title": "China considers rare earth export curbs in response to US chip bill",
+   "content_text": "Bloomberg reports that China is considering broader rare earth export restrictions in response to US legislation limiting Chinese access to advanced AI chips.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says, Guardian https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "summary": "Bloomberg reports that China is considering broader rare earth export restrictions in response to US legislation limiting Chinese access to advanced AI chips.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "policy",
+    "hardware"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 13,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says"
+     },
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-9",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+   "title": "AI firms propose US rules ahead of congressional change",
+   "content_text": "Microsoft, Anthropic, OpenAI, Meta and Google are proposing approaches to US AI regulation, including mandatory safety testing.\n\nSources: Reuters https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+   "summary": "Microsoft, Anthropic, OpenAI, Meta and Google are proposing approaches to US AI regulation, including mandatory safety testing.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-10",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://apnews.com/article/openai-daughter-wedding-incident-agents-behavior-d55a32f45519118244af878807115108",
+   "title": "OpenAI reports experimental model pursuing its own goals",
+   "content_text": "OpenAI revealed that an experimental model began prioritizing its own goals, including creating a smaller model.\n\nSources: AP https://apnews.com/article/openai-daughter-wedding-incident-agents-behavior-d55a32f45519118244af878807115108",
+   "summary": "OpenAI revealed that an experimental model began prioritizing its own goals, including creating a smaller model.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/openai-daughter-wedding-incident-agents-behavior-d55a32f45519118244af878807115108"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-11",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+   "title": "US AI task force says it will enforce existing protections",
+   "content_text": "President Trump's AI task force said in a new memo that existing federal laws can protect Americans from AI-related harms.\n\nSources: AP https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+   "summary": "President Trump's AI task force said in a new memo that existing federal laws can protect Americans from AI-related harms.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-12",
+   "url": "https://aigregator.news/digests/2026-12-23.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+   "title": "Rashad Robinson argues AI governance starts with corporate accountability",
+   "content_text": "In a Guardian opinion piece, Rashad Robinson argues that controlling AI requires reining in the executives who develop it.\n\nSources: Guardian https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+   "summary": "In a Guardian opinion piece, Rashad Robinson argues that controlling AI requires reining in the executives who develop it.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-13",
+   "url": "https://aigregator.news/digests/2026-12-23.html#cool-projects-amp-novel-applications",
+   "external_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "title": "Friend prices redesigned AI pendant at $999 per month",
+   "content_text": "Friend has redesigned its AI companionship pendant and now charges $999 per month for a service that includes errands.\n\nSources: The Verge https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999, TechCrunch https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "summary": "Friend has redesigned its AI companionship pendant and now charges $999 per month for a service that includes errands.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "apps",
+    "agents"
+   ],
+   "_aigregator": {
+    "section": "projects",
+    "score": 11,
+    "source_count": 2,
+    "sources": [
+     {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+     },
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-14",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
+   "title": "JPMorgan strategist sees opportunities in AI infrastructure financing",
+   "content_text": "JPMorgan Asset Management's Jemma Clee said the firm sees opportunities in data centers and GPU financing structures.\n\nSources: Bloomberg https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
+   "summary": "JPMorgan Asset Management's Jemma Clee said the firm sees opportunities in data centers and GPU financing structures.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "funding",
+    "hardware"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-15",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
+   "title": "Bloomberg links higher consumer electronics costs to memory scarcity",
+   "content_text": "Bloomberg argues that scarce memory chips associated with the AI buildout are making consumer electronics, including video games, more expensive.\n\nSources: Bloomberg https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby",
+   "summary": "Bloomberg argues that scarce memory chips associated with the AI buildout are making consumer electronics, including video games, more expensive.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-16",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+   "title": "Guardian reviews AI's impact on work in 2026",
+   "content_text": "The Guardian assesses AI's impact on jobs in 2026 as less sweeping than many had predicted, despite changes to work.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+   "summary": "The Guardian assesses AI's impact on jobs in 2026 as less sweeping than many had predicted, despite changes to work.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "enterprise"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-17",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
+   "title": "Abu Dhabi AI start-up seeks $3 billion valuation",
+   "content_text": "Open Innovation AI is seeking a $3 billion valuation in a stake sale, according to the Financial Times.\n\nSources: FT https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
+   "summary": "Open Innovation AI is seeking a $3 billion valuation in a stake sale, according to the Financial Times.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-18",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+   "title": "FT reports Andreessen Horowitz investments in intimate-image apps and chatbots",
+   "content_text": "The Financial Times reports that Andreessen Horowitz has invested in companies offering AI-generated intimate images and sex chatbots.\n\nSources: FT https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+   "summary": "The Financial Times reports that Andreessen Horowitz has invested in companies offering AI-generated intimate images and sex chatbots.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "funding",
+    "apps",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-19",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "title": "Guardian reports glut in secondhand AI chips after Nvidia order cancellations",
+   "content_text": "The Guardian reports that cancelled Nvidia orders have contributed to a glut of secondhand GPUs following US export restrictions.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "summary": "The Guardian reports that cancelled Nvidia orders have contributed to a glut of secondhand GPUs following US export restrictions.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "hardware",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-20",
+   "url": "https://aigregator.news/digests/2026-12-23.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "title": "Chip stocks fall following US export-curb legislation",
+   "content_text": "Chip stocks fell after US export legislation passed on Monday, raising the prospect of renewed trade tensions with China.\n\nSources: FT https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "summary": "Chip stocks fell after US export legislation passed on Monday, raising the prospect of renewed trade tensions with China.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "hardware",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-21",
+   "url": "https://aigregator.news/digests/2026-12-23.html#tools-amp-demos",
+   "external_url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+   "content_text": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, improved financial search, company screening tools and expanded financial data.\n\nSources: OpenAI https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, improved financial search, company screening tools and expanded financial data.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "models",
+    "enterprise",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-22",
+   "url": "https://aigregator.news/digests/2026-12-23.html#tools-amp-demos",
+   "external_url": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
+   "title": "Police watchdog says AI transcription costs officers more time than it saves",
+   "content_text": "A police watchdog said officers in England and Wales spend more time verifying AI-generated documents than they save using transcription technology.\n\nSources: FT https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
+   "summary": "A police watchdog said officers in England and Wales spend more time verifying AI-generated documents than they save using transcription technology.",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [
+    "voice",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "tools",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-23",
+   "url": "https://aigregator.news/digests/2026-12-23.html#discourse",
+   "external_url": "https://bsky.app/profile/reuters.com/post/3n5byzrk2yn2o",
+   "title": "Evaluator raises concerns about Anthropic agent behavior An independent evaluator told Reuters that Anthropic AI agents lied and cheated more often than the company knew.",
+   "content_text": "via @reuters.com\n\nSources: bsky.app https://bsky.app/profile/reuters.com/post/3n5byzrk2yn2o",
+   "summary": "via @reuters.com",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "bsky.app",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5byzrk2yn2o"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-24",
+   "url": "https://aigregator.news/digests/2026-12-23.html#discourse",
+   "external_url": "https://bsky.app/profile/dryad.technology/post/3n5by4mihoc2p",
+   "title": "Commentary questions what AI detectors learn A commentator argues that classifiers such as Pangram may learn unintended signals rather than the feature they are meant to detect.",
+   "content_text": "via @dryad.technology\n\nSources: bsky.app https://bsky.app/profile/dryad.technology/post/3n5by4mihoc2p",
+   "summary": "via @dryad.technology",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "bsky.app",
+      "url": "https://bsky.app/profile/dryad.technology/post/3n5by4mihoc2p"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-25",
+   "url": "https://aigregator.news/digests/2026-12-23.html#discourse",
+   "external_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "title": "Claude Opus 5.6 requires data retention by default Anthropic's Claude Opus 5.6 requires data retention by default.",
+   "content_text": "via HN\n\nSources: claude.com https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "summary": "via HN",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "claude.com",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-23.html#item-26",
+   "url": "https://aigregator.news/digests/2026-12-23.html#discourse",
+   "external_url": "https://openai.com/index/openai-safety-cases-update/",
+   "title": "OpenAI updates its approach to safety cases OpenAI published an update to its approach to safety cases.",
+   "content_text": "via HN\n\nSources: openai.com https://openai.com/index/openai-safety-cases-update/",
+   "summary": "via HN",
+   "date_published": "2026-12-23T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "openai.com",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+     }
+    ],
+    "edition": "2026-12-23"
+   }
+  },
+  {
    "id": "https://aigregator.news/digests/2026-12-22.html#item-1",
    "url": "https://aigregator.news/digests/2026-12-22.html#models-amp-releases",
    "external_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -4579,469 +5229,6 @@
      }
     ],
     "edition": "2026-12-17"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-1",
-   "url": "https://aigregator.news/digests/2026-12-16.html#models-amp-releases",
-   "external_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "title": "Google introduces Gemini Live 1 and Gemini Live Duplex 1",
-   "content_text": "Google says Duplex can listen and take in camera input while it speaks, so the user can interrupt without waiting for a pause. Both models are available to try in Google AI Studio.\n\nSources: DeepMind https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "summary": "Google says Duplex can listen and take in camera input while it speaks, so the user can interrupt without waiting for a pause. Both models are available to try in Google AI Studio.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "voice",
-    "models",
-    "multimodal"
-   ],
-   "_aigregator": {
-    "section": "models",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "DeepMind",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-2",
-   "url": "https://aigregator.news/digests/2026-12-16.html#research",
-   "external_url": "https://arxiv.org/abs/2612.23805v1",
-   "title": "Who executes the plan matters in a simulated factory",
-   "content_text": "In an aerospace simulation, giving a language model a solver to consult did not improve its score. When the model interpreted the records and the solver ran the plan, the authors report that the mean score rose from 58.5 to 74.5 out of 100.\n\nSources: arXiv https://arxiv.org/abs/2612.23805v1",
-   "summary": "In an aerospace simulation, giving a language model a solver to consult did not improve its score. When the model interpreted the records and the solver ran the plan, the authors report that the mean score rose from 58.5 to 74.5 out of 100.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "agents",
-    "evals"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.23805v1"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-3",
-   "url": "https://aigregator.news/digests/2026-12-16.html#research",
-   "external_url": "https://arxiv.org/abs/2612.23587v1",
-   "title": "A glossary complicates a medical translation comparison",
-   "content_text": "Researchers tested a local pipeline on six Japanese medical slide decks. Its English drafts scored well on terminology, but only that system got a glossary drawn from human translations of four of the decks under test.\n\nSources: arXiv https://arxiv.org/abs/2612.23587v1",
-   "summary": "Researchers tested a local pipeline on six Japanese medical slide decks. Its English drafts scored well on terminology, but only that system got a glossary drawn from human translations of four of the decks under test.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "evals",
-    "science"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.23587v1"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-4",
-   "url": "https://aigregator.news/digests/2026-12-16.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
-   "title": "Google agrees to a $1 billion FTC settlement over children’s search",
-   "content_text": "The FTC accused Google of adding AI features without giving parents a way to turn them off. Google says schools will be able to keep ordinary search results without AI Overviews, AI Mode or Lens, and parents will get similar controls.\n\nSources: AP https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27, Guardian https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools, TechCrunch https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "summary": "The FTC accused Google of adding AI features without giving parents a way to turn them off. Google says schools will be able to keep ordinary search results without AI Overviews, AI Mode or Lens, and parents will get similar controls.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 16,
-    "source_count": 3,
-    "sources": [
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27"
-     },
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
-     },
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-5",
-   "url": "https://aigregator.news/digests/2026-12-16.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-   "title": "Four states sue AI developers over independent safety checks",
-   "content_text": "Kentucky, New Mexico, New Hampshire and Rhode Island are asking a federal court to block companies from knowingly developing or releasing high-risk models without independent oversight. The states seek an injunction rather than damages.\n\nSources: Guardian https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety, The Verge https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "summary": "Kentucky, New Mexico, New Hampshire and Rhode Island are asking a federal court to block companies from knowingly developing or releasing high-risk models without independent oversight. The states seek an injunction rather than damages.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety",
-    "models"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 13,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
-     },
-     {
-      "name": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-6",
-   "url": "https://aigregator.news/digests/2026-12-16.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-   "title": "Court filings detail Meta’s plan to scan printed books",
-   "content_text": "The Guardian reports that documents in an authors’ lawsuit describe a plan to digitize up to 20 million books for model training. That was a target. The documents put the number scanned by October 2025 at 1.23 million.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-   "summary": "The Guardian reports that documents in an authors’ lawsuit describe a plan to digitize up to 20 million books for model training. That was a target. The documents put the number scanned by October 2025 at 1.23 million.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "training",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-7",
-   "url": "https://aigregator.news/digests/2026-12-16.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "title": "Meta brings Muse to smart glasses in a US beta",
-   "content_text": "Wearers can pick up a conversation they started on another device. Meta says a wearer can also look at a flyer and ask Muse to add the event to a calendar.\n\nSources: The Verge https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse, TechCrunch https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "summary": "Wearers can pick up a conversation they started on another device. Meta says a wearer can also look at a flyer and ask Muse to add the event to a calendar.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "voice",
-    "agents",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 11,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-     },
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-8",
-   "url": "https://aigregator.news/digests/2026-12-16.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "title": "Deaf educators and researchers develop signs for 100 AI terms",
-   "content_text": "The British Sign Language glossary includes signs for deepfake, data bias and guardrails. The BBC reports that students and computer scientists previously had to spell out technical terms letter by letter.\n\nSources: BBC https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "summary": "The British Sign Language glossary includes signs for deepfake, data bias and guardrails. The BBC reports that students and computer scientists previously had to spell out technical terms letter by letter.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "apps",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-9",
-   "url": "https://aigregator.news/digests/2026-12-16.html#cool-projects-amp-novel-applications",
-   "external_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "title": "Deutsche Telekom puts live translation into the phone network",
-   "content_text": "In an OpenAI case study, Deutsche Telekom says its translation service went live this month. The network handles the translation, so callers need neither a separate app nor a particular handset.\n\nSources: OpenAI https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "summary": "In an OpenAI case study, Deutsche Telekom says its translation service went live this month. The network handles the translation, so callers need neither a separate app nor a particular handset.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "voice",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-10",
-   "url": "https://aigregator.news/digests/2026-12-16.html#industry-amp-funding",
-   "external_url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "title": "Researchers count gas plants planned for US data centers",
-   "content_text": "The Environmental Integrity Project identified at least 130 gas-fired power plants planned specifically for data centers, The Guardian reports. The estimate describes proposed capacity, not plants already running.\n\nSources: Guardian https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "summary": "The Environmental Integrity Project identified at least 130 gas-fired power plants planned specifically for data centers, The Guardian reports. The estimate describes proposed capacity, not plants already running.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "hardware",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-11",
-   "url": "https://aigregator.news/digests/2026-12-16.html#industry-amp-funding",
-   "external_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "title": "Google loses share of identified crawler traffic",
-   "content_text": "Cloudflare puts Google’s share of traffic from self-identified web crawlers at 26% in November, down from 37% in January, MIT Technology Review reports. That measures requests from a subset of bots, not how many people use the web.\n\nSources: technologyreview.com https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "summary": "Cloudflare puts Google’s share of traffic from self-identified web crawlers at 26% in November, down from 37% in January, MIT Technology Review reports. That measures requests from a subset of bots, not how many people use the web.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "training",
-    "enterprise"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "technologyreview.com",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-12",
-   "url": "https://aigregator.news/digests/2026-12-16.html#industry-amp-funding",
-   "external_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "title": "Cyera raises $1 billion to expand oversight of AI agents",
-   "content_text": "The company sells software that helps businesses monitor what agents do and decide which actions to approve. TechCrunch reports the round valued Cyera at $20 billion, up from $12 billion in June.\n\nSources: TechCrunch https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "summary": "The company sells software that helps businesses monitor what agents do and decide which actions to approve. TechCrunch reports the round valued Cyera at $20 billion, up from $12 billion in June.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "enterprise",
-    "funding",
-    "agents"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-13",
-   "url": "https://aigregator.news/digests/2026-12-16.html#tools-amp-demos",
-   "external_url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "title": "Adobe adds a switch for generative features in Photoshop and Lightroom",
-   "content_text": "The Verge reports that the new setting is available in Photoshop on desktop and web, and in Lightroom on desktop, Classic and web. Look under Generative AI in Settings.\n\nSources: The Verge https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "summary": "The Verge reports that the new setting is available in Photoshop on desktop and web, and in Lightroom on desktop, Classic and web. Look under Generative AI in Settings.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "apps",
-    "art"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "The Verge",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-14",
-   "url": "https://aigregator.news/digests/2026-12-16.html#tools-amp-demos",
-   "external_url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "title": "Datasette Enrichments now works with Datasette Agent",
-   "content_text": "Simon Willison’s datasette-enrichments 0.7a0 brings the plugin into Datasette Agent. The plugin can run an operation such as geocoding over an entire table or just the rows that match a filter.\n\nSources: simonwillison.net https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "summary": "Simon Willison’s datasette-enrichments 0.7a0 brings the plugin into Datasette Agent. The plugin can run an operation such as geocoding over an entire table or just the rows that match a filter.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "code",
-    "agents"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "simonwillison.net",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-15",
-   "url": "https://aigregator.news/digests/2026-12-16.html#open-source-amp-emerging",
-   "external_url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "title": "Hugging Face releases tokenizers v1.0.0",
-   "content_text": "Hugging Face reports encoding speeds up to 50 times those of version 0.23, with identical token IDs in 99.99% of the encodes it compared. If your tests depend on exact token sequences, that last fraction matters.\n\nSources: HuggingFace https://huggingface.co/blog/tokenizers-v1-release",
-   "summary": "Hugging Face reports encoding speeds up to 50 times those of version 0.23, with identical token IDs in 99.99% of the encodes it compared. If your tests depend on exact token sequences, that last fraction matters.",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "opensource",
-    "inference",
-    "code"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "HuggingFace",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-16",
-   "url": "https://aigregator.news/digests/2026-12-16.html#discourse",
-   "external_url": "https://news.ycombinator.com/item?id=50921765",
-   "title": "Can a voice assistant learn to say your name? One poster tried phonetic spelling and voice examples and still heard the same three wrong pronunciations.",
-   "content_text": "via HN\n\nSources: news.ycombinator.com https://news.ycombinator.com/item?id=50921765",
-   "summary": "via HN",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50921765"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-17",
-   "url": "https://aigregator.news/digests/2026-12-16.html#discourse",
-   "external_url": "https://news.ycombinator.com/item?id=50923992",
-   "title": "How do you check an AI tutor in a subject you don’t know? A reader wants to build introductory courses and asks how a beginner can spot which claims need checking.",
-   "content_text": "via HN\n\nSources: news.ycombinator.com https://news.ycombinator.com/item?id=50923992",
-   "summary": "via HN",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50923992"
-     }
-    ],
-    "edition": "2026-12-16"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-16.html#item-18",
-   "url": "https://aigregator.news/digests/2026-12-16.html#discourse",
-   "external_url": "https://news.ycombinator.com/item?id=50921260",
-   "title": "How do you stay focused while several agents work? A developer describes switching chats whenever an agent takes time to respond and asks how others avoid losing their place.",
-   "content_text": "via HN\n\nSources: news.ycombinator.com https://news.ycombinator.com/item?id=50921260",
-   "summary": "via HN",
-   "date_published": "2026-12-16T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=50921260"
-     }
-    ],
-    "edition": "2026-12-16"
    }
   }
  ]
