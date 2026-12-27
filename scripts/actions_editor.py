@@ -51,7 +51,23 @@ _PUBLIC_GATES = {
     'invalid head': 'headline-fields',
     'invalid news id': 'headline-id',
     'curation gate rejected the draft': 'curation',
+    'weekly evidence exceeds prompt budget': 'weekly-prompt-budget',
+    'not enough eligible stories for news and quiet sections': 'weekly-candidates',
+    'theme must cite selected news': 'weekly-theme-evidence',
+    'weekly delta limit exceeded': 'weekly-delta-limit',
 }
+# Weekly validation includes a field/section in its exception. Emit only these
+# fixed combinations, never an arbitrary field name or model-supplied value.
+_PUBLIC_GATES.update({f'{prefix}: {value}': f'{label}-{value}'
+                      for prefix, label, values in (
+                          ('invalid weekly prose', 'weekly-prose',
+                           ('subtitle', 'mattered', 'title', 'summary', 'theme')),
+                          ('invalid weekly fields', 'weekly-fields',
+                           ('roundup', 'news', 'social', 'quiet', 'theme')),
+                          ('invalid weekly count', 'weekly-count', ('news', 'social', 'quiet', 'theme')),
+                          ('invalid weekly evidence', 'weekly-evidence', ('news', 'social', 'quiet', 'theme')),
+                          ('duplicate or wrong-section evidence', 'weekly-duplicate', ('news', 'social', 'quiet')),
+                      ) for value in values})
 
 
 class _BatchFormatError(ValueError):
