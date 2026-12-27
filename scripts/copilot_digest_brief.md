@@ -21,11 +21,11 @@ PHASE 1 — GATHER
 ═══════════════════════════════════════════
   /home/brian/projects/AIgregator/.venv/bin/python scripts/gather.py
 
-gather.py runs every source fetcher (RSS, arXiv, Reddit, Bluesky, HN, Kagi wires, Polymarket, GitHub/HF open-source) concurrently as isolated subprocesses, each with a 90s hard timeout, atomic writes, and a status manifest, into today's date-scoped run dir. It prints the run dir and a per-source summary to stderr.
+gather.py runs every source fetcher (RSS, arXiv, Bluesky, HN, Kagi wires, Polymarket, GitHub/HF open-source) concurrently as isolated subprocesses, each with a 90s hard timeout, atomic writes, and a status manifest, into today's date-scoped run dir. It prints the run dir and a per-source summary to stderr.
 
 Then read the manifest: run `/home/brian/projects/AIgregator/.venv/bin/python scripts/run_dir.py`, take the path it prints, and read <that path>/gather_manifest.json. The manifest maps each source to OK / EMPTY / TIMEOUT / FAIL:
-- A few sources EMPTY/FAIL on a given day (Reddit egress blocks, weekend arXiv, a flaky wire) is NORMAL. Note which, and PROCEED. Do not retry, debug, or rewrite a fetcher. Partial data still ships a good digest.
-- Only a systemic failure is fatal: if 2 or FEWER of the 8 sources are OK, stop and print "STATUS: FAIL gather systemic (<manifest summary>)".
+- A few sources EMPTY/FAIL on a given day (weekend arXiv, a flaky wire) is NORMAL. Note which, and PROCEED. Do not retry, debug, or rewrite a fetcher. Partial data still ships a good digest.
+- Only a systemic failure is fatal: if 2 or FEWER of the 7 sources are OK, stop and print "STATUS: FAIL gather systemic (<manifest summary>)".
 
 ═══════════════════════════════════════════
 PHASE 2 — MERGE + TRANSLATE

@@ -1,23 +1,18 @@
-"""Novelty gate + project-discovery ordering (Cool Projects / Open Source overhaul).
+"""Novelty gate (Cool Projects / Open Source overhaul).
 
 Regressions guarded:
-- the same repos/models (hermes-agent, Qwen, openclaw) filled Open Source for 3 weeks;
-- r/BestGitHubRepos was fetched last and lost to Reddit 429s on every run.
+- the same repos/models (hermes-agent, Qwen, openclaw) filled Open Source for 3 weeks.
 """
 import sys
 import tempfile
 import unittest
-import urllib.error
 from datetime import date
 from pathlib import Path
-from unittest.mock import patch
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
-sys.path.insert(0, str(REPO / "scripts" / "fetchers"))
 
 import novelty  # noqa: E402
-import reddit  # noqa: E402
 
 TODAY = date(2026, 11, 10)
 
@@ -73,48 +68,6 @@ class NoveltyTests(unittest.TestCase):
         seen = novelty.recent_identities(TODAY)
         self.assertIn("gh:nousresearch/hermes-agent", seen)
         self.assertIn("hf:qwen/qwen3.8-27b", seen)
-
-
-class RedditOrderTests(unittest.TestCase):
-    def test_project_sub_is_fetched_first(self):
-        calls = []
-
-        def fake_fetch(url, _up):
-            calls.append(url)
-            raise OSError("synthetic")
-
-        with patch.object(reddit, "fetch", side_effect=fake_fetch), \
-             patch.object(reddit, "atomic_write_json"), \
-             patch.object(reddit, "out_path", return_value="/tmp/x.json"), \
-             patch.object(reddit.time, "sleep"):
-            reddit.main()
-        self.assertIn(f"/r/{reddit.PROJECT_SUB}/", calls[0])
-
-    def test_429_waits_and_retries_once_then_succeeds(self):
-        state = {"n": 0}
-        sleeps = []
-
-        def fake_fetch(url, _up):
-            if f"/r/{reddit.PROJECT_SUB}/" in url:
-                state["n"] += 1
-                if state["n"] == 1:
-                    raise urllib.error.HTTPError(url, 429, "Too Many Requests", {"Retry-After": "7"}, None)
-                return '<feed xmlns="http://www.w3.org/2005/Atom"></feed>'
-            raise OSError("synthetic")
-
-        with patch.object(reddit, "fetch", side_effect=fake_fetch), \
-             patch.object(reddit, "atomic_write_json"), \
-             patch.object(reddit, "out_path", return_value="/tmp/x.json"), \
-             patch.object(reddit.time, "sleep", side_effect=sleeps.append):
-            rc = reddit.main()
-        self.assertEqual(state["n"], 2)       # original + exactly one retry
-        self.assertIn(7.0, sleeps)            # honored Retry-After
-        self.assertEqual(rc, 0)               # one healthy feed is not a total outage
-
-    def test_retry_after_is_capped(self):
-        err = urllib.error.HTTPError("u", 429, "x", {"Retry-After": "3600"}, None)
-        self.assertEqual(reddit._retry_after(err), reddit.RATE_LIMIT_WAIT_MAX)
-        self.assertIsNone(reddit._retry_after(urllib.error.HTTPError("u", 500, "x", {}, None)))
 
 
 if __name__ == "__main__":

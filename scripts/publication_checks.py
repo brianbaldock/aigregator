@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 import gather
 from project_discovery import PROJECT_SUB, _repo_identity
 
-EXPECTED_SOURCES = {"rss", "arxiv", "reddit", "bsky", "hn", "kagi", "polymarket", "opensource"}
+EXPECTED_SOURCES = {"rss", "arxiv", "bsky", "hn", "kagi", "polymarket", "opensource"}
 
 
 def _report():

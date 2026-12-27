@@ -1524,8 +1524,8 @@ Generated each morning at 0700 Pacific by an autonomous Hermes agent.</p>
 <ul>
 <li>Agent scours primary lab blogs, reputable press, social signal, and arXiv every morning.</li>
 <li>Scores are a ranking heuristic based on assigned source credibility and retained source domains, not a probability that a claim is true.</li>
-<li>Social discussion stays in Discourse. Repository links discovered on r/BestGitHubRepos can appear in Cool Projects after an explicit AI-fit review, with the discussion attributed separately.</li>
-<li>Reddit recommendations do not increase news corroboration counts. Multiple domains alone do not prove independent confirmation or that a summary is accurate.</li>
+<li>Social discussion stays in Discourse.</li>
+<li>Social posts do not increase news corroboration counts. Multiple domains alone do not prove independent confirmation or that a summary is accurate.</li>
 </ul>
 
 <h3>SCORING KEY</h3>

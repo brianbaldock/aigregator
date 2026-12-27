@@ -24,6 +24,8 @@ GLOBAL_DEADLINE = 150
 
 OUTPUT_FILE = {
     "rss": "rss_items.json", "arxiv": "arxiv_items.json",
+    # reddit is no longer fetched (RSS retired 2026-11-13). The name stays so the
+    # loader and lineage check still agree on where such rows would come from.
     "reddit": "reddit_items.json", "bsky": "bsky_items.json",
     "hn": "hn_items.json", "polymarket": "polymarket.json",
     "opensource": "opensource.json",
@@ -35,7 +37,6 @@ def _sources(run_dir: str):
     return [
         ("rss", [sys.executable, os.path.join(FETCHERS, "rss.py")], {}),
         ("arxiv", [sys.executable, os.path.join(FETCHERS, "arxiv.py")], {}),
-        ("reddit", [sys.executable, os.path.join(FETCHERS, "reddit.py")], {}),
         ("bsky", [sys.executable, os.path.join(FETCHERS, "bsky.py")], {}),
         ("hn", [sys.executable, os.path.join(FETCHERS, "hn.py")], {}),
         ("kagi", [sys.executable, os.path.join(FETCHERS, "kagi.py")], {}),

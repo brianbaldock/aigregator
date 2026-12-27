@@ -8,7 +8,7 @@ merge_score.py would choke on: we write to <path>.tmp, fsync, then os.rename
 which gather.py records as a failure in the manifest rather than a silent empty.
 
 Also centralizes the urllib timeout + UA so socket-level behavior does not drift
-across the eight fetchers (Terra rubber-duck review, 2026-07-22).
+across the fetchers (Terra rubber-duck review, 2026-07-22).
 """
 from __future__ import annotations
 import json
