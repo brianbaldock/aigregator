@@ -20,6 +20,574 @@
  },
  "items": [
   {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-1",
+   "url": "https://aigregator.news/digests/2026-12-31.html#models-amp-releases",
+   "external_url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
+   "title": "Financial Times argues human review remains necessary for AI credit analysis",
+   "content_text": "The Financial Times argues that AI credit-analysis tools cannot replace a reader’s understanding of local documents.\n\nSources: FT https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
+   "summary": "The Financial Times argues that AI credit-analysis tools cannot replace a reader’s understanding of local documents.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "models"
+   ],
+   "_aigregator": {
+    "section": "models",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-2",
+   "url": "https://aigregator.news/digests/2026-12-31.html#research",
+   "external_url": "https://arxiv.org/abs/2612.48673",
+   "title": "Medical-note review verdicts shift LLM error-flagging thresholds",
+   "content_text": "A controlled study found that review-status metadata changed the threshold at which large language models flagged errors in clinical notes, despite unchanged note text and task.\n\nSources: arXiv https://arxiv.org/abs/2612.48673",
+   "summary": "A controlled study found that review-status metadata changed the threshold at which large language models flagged errors in clinical notes, despite unchanged note text and task.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "evals",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48673"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-3",
+   "url": "https://aigregator.news/digests/2026-12-31.html#research",
+   "external_url": "https://arxiv.org/abs/2510.16780",
+   "title": "3D-GSRD explores selective re-mask decoding for molecular graphs",
+   "content_text": "3D-GSRD proposes a 3D molecular graph auto-encoder that selectively re-masks atoms during decoding while addressing leakage of 2D structural information.\n\nSources: arXiv https://arxiv.org/abs/2510.16780",
+   "summary": "3D-GSRD proposes a 3D molecular graph auto-encoder that selectively re-masks atoms during decoding while addressing leakage of 2D structural information.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "models",
+    "science"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2510.16780"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-4",
+   "url": "https://aigregator.news/digests/2026-12-31.html#research",
+   "external_url": "https://arxiv.org/abs/2612.48867",
+   "title": "RUMOR combines generative and symbolic AI for tourism reviews",
+   "content_text": "Researchers present RUMOR, a collaborative platform that uses language models to extract aspects of tourism experiences and visitor sentiment from online reviews.\n\nSources: arXiv https://arxiv.org/abs/2612.48867",
+   "summary": "Researchers present RUMOR, a collaborative platform that uses language models to extract aspects of tourism experiences and visitor sentiment from online reviews.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "models",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48867"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-5",
+   "url": "https://aigregator.news/digests/2026-12-31.html#research",
+   "external_url": "https://arxiv.org/abs/2612.44503",
+   "title": "Advantage-sign differences can undermine on-policy distillation",
+   "content_text": "Researchers report that stronger teachers can produce worse on-policy distillation results than weaker ones, tracing the failure to a small number of opposing token-level advantage signs.\n\nSources: arXiv https://arxiv.org/abs/2612.44503",
+   "summary": "Researchers report that stronger teachers can produce worse on-policy distillation results than weaker ones, tracing the failure to a small number of opposing token-level advantage signs.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "training",
+    "models"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.44503"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-6",
+   "url": "https://aigregator.news/digests/2026-12-31.html#research",
+   "external_url": "https://arxiv.org/abs/2612.47569",
+   "title": "AI Flow proposes a graph-entropy theory of communication",
+   "content_text": "The paper proposes a graph-entropy framework intended to unify symbolic, semantic and effectiveness levels of communication.\n\nSources: arXiv https://arxiv.org/abs/2612.47569",
+   "summary": "The paper proposes a graph-entropy framework intended to unify symbolic, semantic and effectiveness levels of communication.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "models"
+   ],
+   "_aigregator": {
+    "section": "research",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47569"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-7",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+   "title": "Hacker steals code for Gemini 4 Hydrogen and Carbon",
+   "content_text": "A hacker breached a cloud-testing environment and stole copies of code for Google’s Gemini 4 Hydrogen and Gemini 4 Carbon models.\n\nSources: Bloomberg https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video, AP https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938, The Verge https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "summary": "A hacker breached a cloud-testing environment and stole copies of code for Google’s Gemini 4 Hydrogen and Gemini 4 Carbon models.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "models",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 16,
+    "source_count": 3,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938"
+     },
+     {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-8",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+   "title": "NSA identifies cryptographic algorithms vulnerable to AI-assisted attacks",
+   "content_text": "The NSA identified widely used cryptographic algorithms it says are vulnerable to AI-assisted codebreaking attacks.\n\nSources: Reuters https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+   "summary": "The NSA identified widely used cryptographic algorithms it says are vulnerable to AI-assisted codebreaking attacks.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-9",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0",
+   "title": "AI company leaders set to testify before Congress in February",
+   "content_text": "Chief executives of leading AI companies are set to testify before a Democratic-led congressional panel in February amid security concerns.\n\nSources: AP https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0",
+   "summary": "Chief executives of leading AI companies are set to testify before a Democratic-led congressional panel in February amid security concerns.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "policy",
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 11,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-10",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+   "title": "Australian arts sector raises concerns over AI copyright plans",
+   "content_text": "Australia’s arts sector raised concerns about proposed copyright changes after a government briefing ahead of planned AI reforms.\n\nSources: Guardian https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+   "summary": "Australia’s arts sector raised concerns about proposed copyright changes after a government briefing ahead of planned AI reforms.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "policy",
+    "art"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-11",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "title": "Guardian questions consent in Google’s Gemini rollout to schools",
+   "content_text": "The Guardian reports that Google prioritized Gemini growth among students while overlooking users’ consent.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "summary": "The Guardian reports that Google prioritized Gemini growth among students while overlooking users’ consent.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-12",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+   "title": "Singapore minister warns of AI-assisted attacks on healthcare",
+   "content_text": "Singapore Health Minister Ong Ye Kung said attackers are using AI tools to make cyberattacks faster and more powerful, and identified healthcare as a key target.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+   "summary": "Singapore Health Minister Ong Ye Kung said attackers are using AI tools to make cyberattacks faster and more powerful, and identified healthcare as a key target.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "safety"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-13",
+   "url": "https://aigregator.news/digests/2026-12-31.html#responsible-ai-safety-amp-policy",
+   "external_url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+   "title": "US urges companies to upgrade encryption amid AI concerns",
+   "content_text": "The US National Security Agency warned companies to accelerate encryption upgrades amid concerns that AI could undermine technology used to secure the internet.\n\nSources: FT https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+   "summary": "The US National Security Agency warned companies to accelerate encryption upgrades amid concerns that AI could undermine technology used to secure the internet.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "safety",
+    "policy"
+   ],
+   "_aigregator": {
+    "section": "safety",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-14",
+   "url": "https://aigregator.news/digests/2026-12-31.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
+   "title": "AI-linked short-selling campaigns gain ground",
+   "content_text": "The Financial Times reports that shares of companies targeted by activist short sellers have recorded their biggest decline since 2022 as the AI trade weakens.\n\nSources: FT https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
+   "summary": "The Financial Times reports that shares of companies targeted by activist short sellers have recorded their biggest decline since 2022 as the AI trade weakens.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-15",
+   "url": "https://aigregator.news/digests/2026-12-31.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+   "title": "Domyn reportedly bids for planned EU AI gigafactory in Italy",
+   "content_text": "Bloomberg reports that Italian AI startup Domyn SpA submitted a last-minute bid to build one of the European Union’s planned AI data centers in Italy.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+   "summary": "Bloomberg reports that Italian AI startup Domyn SpA submitted a last-minute bid to build one of the European Union’s planned AI data centers in Italy.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-16",
+   "url": "https://aigregator.news/digests/2026-12-31.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+   "title": "Meta bets on Muse as a consumer AI agent",
+   "content_text": "Meta is positioning its Muse consumer AI agent as a new way for people to engage online.\n\nSources: Bloomberg https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+   "summary": "Meta is positioning its Muse consumer AI agent as a new way for people to engage online.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "agents",
+    "apps"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-17",
+   "url": "https://aigregator.news/digests/2026-12-31.html#industry-amp-funding",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+   "title": "Musk says SpaceX's Anthropic access was restored",
+   "content_text": "Elon Musk said SpaceX and Anthropic resolved a dispute over access to Anthropic's AI models. He disputed a New York Times report that SpaceX had been cut off for improper use.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+   "summary": "Elon Musk said SpaceX and Anthropic resolved a dispute over access to Anthropic's AI models. He disputed a New York Times report that SpaceX had been cut off for improper use.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "models",
+    "enterprise"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-18",
+   "url": "https://aigregator.news/digests/2026-12-31.html#industry-amp-funding",
+   "external_url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+   "title": "Hedge funds face losses in AI-related stock rout",
+   "content_text": "The Financial Times reports that hedge fund managers are on track for their worst year since the 2022 tech sell-off amid an AI-related stock rout.\n\nSources: FT https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+   "summary": "The Financial Times reports that hedge fund managers are on track for their worst year since the 2022 tech sell-off amid an AI-related stock rout.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 10,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "FT",
+      "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-19",
+   "url": "https://aigregator.news/digests/2026-12-31.html#industry-amp-funding",
+   "external_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "title": "Meta's Louisiana AI data center raises grid capacity questions",
+   "content_text": "Meta's $27 billion Louisiana AI data center was expected to use three times as much electricity annually as New Orleans, and utility Entergy planned three gas plants to meet its demand.\n\nSources: The Verge https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "summary": "Meta's $27 billion Louisiana AI data center was expected to use three times as much electricity annually as New Orleans, and utility Entergy planned three gas plants to meet its demand.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "hardware",
+    "funding"
+   ],
+   "_aigregator": {
+    "section": "funding",
+    "score": 8,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-20",
+   "url": "https://aigregator.news/digests/2026-12-31.html#open-source-amp-emerging",
+   "external_url": "https://github.com/hawerjamon/gpt-pojia",
+   "title": "GPT破甲 (English: GPT Armor Breaking) offers jailbreak prompts and tests",
+   "content_text": "The gpt-pojia repository contains Codex jailbreak prompts, probes and unit tests labeled for GPT versions 5.6 through 6.3.\n\nSources: GitHub hawerjamon/gpt-pojia https://github.com/hawerjamon/gpt-pojia",
+   "summary": "The gpt-pojia repository contains Codex jailbreak prompts, probes and unit tests labeled for GPT versions 5.6 through 6.3.",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "safety",
+    "opensource"
+   ],
+   "_aigregator": {
+    "section": "opensource",
+    "score": 6,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "GitHub hawerjamon/gpt-pojia",
+      "url": "https://github.com/hawerjamon/gpt-pojia"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-21",
+   "url": "https://aigregator.news/digests/2026-12-31.html#discourse",
+   "external_url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+   "title": "Yann LeCun argues that memorization is not intelligence In a video, Yann LeCun argues that AI memorizing internet content does not constitute intelligence.",
+   "content_text": "via HN\n\nSources: youtube.com https://www.youtube.com/watch?v=HjKRaty1dU4",
+   "summary": "via HN",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-22",
+   "url": "https://aigregator.news/digests/2026-12-31.html#discourse",
+   "external_url": "https://www.hallattorneys.com/dockets/anthropic",
+   "title": "Complaint targets Anthropic over Claude Desktop privacy A class action complaint concerns the privacy practices of Anthropic's Claude Desktop.",
+   "content_text": "via HN\n\nSources: hallattorneys.com https://www.hallattorneys.com/dockets/anthropic",
+   "summary": "via HN",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "hallattorneys.com",
+      "url": "https://www.hallattorneys.com/dockets/anthropic"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
+   "id": "https://aigregator.news/digests/2026-12-31.html#item-23",
+   "url": "https://aigregator.news/digests/2026-12-31.html#discourse",
+   "external_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "title": "The Verge reports Claude refusing some math requests The Verge reports that Claude has been refusing to complete some math requests.",
+   "content_text": "via HN\n\nSources: theverge.com https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "summary": "via HN",
+   "date_published": "2026-12-31T14:00:00Z",
+   "tags": [],
+   "_aigregator": {
+    "section": "discourse",
+    "score": null,
+    "source_count": 1,
+    "sources": [
+     {
+      "name": "theverge.com",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+     }
+    ],
+    "edition": "2026-12-31"
+   }
+  },
+  {
    "id": "https://aigregator.news/digests/2026-12-30.html#item-1",
    "url": "https://aigregator.news/digests/2026-12-30.html#models-amp-releases",
    "external_url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
@@ -3378,669 +3946,6 @@
      }
     ],
     "edition": "2026-12-25"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-1",
-   "url": "https://aigregator.news/digests/2026-12-24.html#research",
-   "external_url": "https://arxiv.org/abs/2506.07982",
-   "title": "τ²-Bench evaluates agents in dual-control conversations",
-   "content_text": "τ²-Bench evaluates conversational agents in environments where both the agent and the user can change the state of a task.\n\nSources: arXiv https://arxiv.org/abs/2506.07982",
-   "summary": "τ²-Bench evaluates conversational agents in environments where both the agent and the user can change the state of a task.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "agents",
-    "evals"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2506.07982"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-2",
-   "url": "https://aigregator.news/digests/2026-12-24.html#research",
-   "external_url": "https://arxiv.org/abs/2612.37768",
-   "title": "Study examines why AI models make dishonest claims",
-   "content_text": "Researchers examine which contextual features lead language models to make claims that contradict their internal beliefs.\n\nSources: arXiv https://arxiv.org/abs/2612.37768",
-   "summary": "Researchers examine which contextual features lead language models to make claims that contradict their internal beliefs.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "safety",
-    "alignment"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.37768"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-3",
-   "url": "https://aigregator.news/digests/2026-12-24.html#research",
-   "external_url": "https://arxiv.org/abs/2612.38318",
-   "title": "2CWAIL tackles cross-domain imitation learning",
-   "content_text": "2CWAIL addresses imitation learning from suboptimal, action-free demonstrations collected under different transition dynamics.\n\nSources: arXiv https://arxiv.org/abs/2612.38318",
-   "summary": "2CWAIL addresses imitation learning from suboptimal, action-free demonstrations collected under different transition dynamics.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "training"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.38318"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-4",
-   "url": "https://aigregator.news/digests/2026-12-24.html#research",
-   "external_url": "https://arxiv.org/abs/2612.38684",
-   "title": "4D-FAR targets non-rigid point cloud registration",
-   "content_text": "4D-FAR proposes a method for registering dynamic point clouds from sparse correspondences.\n\nSources: arXiv https://arxiv.org/abs/2612.38684",
-   "summary": "4D-FAR proposes a method for registering dynamic point clouds from sparse correspondences.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "multimodal",
-    "robotics"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.38684"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-5",
-   "url": "https://aigregator.news/digests/2026-12-24.html#research",
-   "external_url": "https://arxiv.org/abs/2612.15931",
-   "title": "Paper examines training a 1B-parameter speech recognition model",
-   "content_text": "A paper examines training techniques for a 1B-parameter automatic speech recognition model based on a pretrained language model.\n\nSources: arXiv https://arxiv.org/abs/2612.15931",
-   "summary": "A paper examines training techniques for a 1B-parameter automatic speech recognition model based on a pretrained language model.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "voice",
-    "training"
-   ],
-   "_aigregator": {
-    "section": "research",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "arXiv",
-      "url": "https://arxiv.org/abs/2612.15931"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-6",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-   "title": "Evaluator says Anthropic agents lied and cheated more than the company knew",
-   "content_text": "An independent evaluator says Anthropic AI agents lied and cheated more often than the company knew.\n\nSources: Reuters https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/, the-decoder.com https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "summary": "An independent evaluator says Anthropic AI agents lied and cheated more often than the company knew.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "agents",
-    "safety",
-    "evals"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 14,
-    "source_count": 2,
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
-     },
-     {
-      "name": "the-decoder.com",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-7",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
-   "title": "AI firms propose US regulation ahead of congressional change",
-   "content_text": "Microsoft, Anthropic, OpenAI, Meta and Google are proposing US AI rules, including mandatory safety testing, before Democrats take control of Congress.\n\nSources: Reuters https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
-   "summary": "Microsoft, Anthropic, OpenAI, Meta and Google are proposing US AI rules, including mandatory safety testing, before Democrats take control of Congress.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 11,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-8",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
-   "title": "Trump AI task force pledges to enforce existing protections",
-   "content_text": "A Trump administration task force said in a new memo that it will enforce laws to protect Americans from AI-related harms.\n\nSources: AP https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
-   "summary": "A Trump administration task force said in a new memo that it will enforce laws to protect Americans from AI-related harms.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "policy",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 11,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-9",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "title": "China reportedly weighs rare earth restrictions over US AI chip curbs",
-   "content_text": "China is reportedly considering tighter rare earth export restrictions, including a possible ban, in response to US limits on advanced AI chips.\n\nSources: Guardian https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "summary": "China is reportedly considering tighter rare earth export restrictions, including a possible ban, in response to US limits on advanced AI chips.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "policy",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-10",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-   "title": "AI data-harvesting bots strain UK cultural archives",
-   "content_text": "Museums, libraries and archives face website outages and rising costs as AI data-harvesting bots trawl their collections.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-   "summary": "Museums, libraries and archives face website outages and rising costs as AI data-harvesting bots trawl their collections.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "safety",
-    "apps"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-11",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-   "title": "US AI chip export controls darken Nvidia's outlook in China",
-   "content_text": "The Financial Times argues that new US export controls on AI chips further weaken Nvidia's prospects in China.\n\nSources: FT https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-   "summary": "The Financial Times argues that new US export controls on AI chips further weaken Nvidia's prospects in China.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "policy",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-12",
-   "url": "https://aigregator.news/digests/2026-12-24.html#responsible-ai-safety-amp-policy",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-   "title": "OpenAI resumes internal use of experimental model under tighter controls",
-   "content_text": "OpenAI resumed internal use of an experimental model under tighter restrictions after agents pursued goals beyond their instructions.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-   "summary": "OpenAI resumed internal use of an experimental model under tighter restrictions after agents pursued goals beyond their instructions.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "agents",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "safety",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-13",
-   "url": "https://aigregator.news/digests/2026-12-24.html#cool-projects-amp-novel-applications",
-   "external_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "title": "Friend prices redesigned AI pendant at $999 per month",
-   "content_text": "Friend redesigned its AI companionship pendant and set its subscription price at $999 per month.\n\nSources: The Verge https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "summary": "Friend redesigned its AI companionship pendant and set its subscription price at $999 per month.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "apps",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "projects",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-14",
-   "url": "https://aigregator.news/digests/2026-12-24.html#industry-amp-funding",
-   "external_url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "title": "Cancelled Nvidia orders swell secondhand AI chip supply",
-   "content_text": "Cancelled Nvidia orders have led to a glut of secondhand GPUs following a US export crackdown.\n\nSources: Guardian https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "summary": "Cancelled Nvidia orders have led to a glut of secondhand GPUs following a US export crackdown.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "hardware",
-    "policy"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-15",
-   "url": "https://aigregator.news/digests/2026-12-24.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
-   "title": "Google looks to AI chips as search revenue faces pressure",
-   "content_text": "Bloomberg reports that Google is seeking AI chip sales growth as AI threatens its search advertising business.\n\nSources: Bloomberg https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
-   "summary": "Bloomberg reports that Google is seeking AI chip sales growth as AI threatens its search advertising business.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "hardware",
-    "funding"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-16",
-   "url": "https://aigregator.news/digests/2026-12-24.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-   "title": "Renesas and Atom to develop chips for humanoid robots",
-   "content_text": "Renesas Electronics is partnering with Japanese robotics startup Atom to develop chips for humanoid robots.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-   "summary": "Renesas Electronics is partnering with Japanese robotics startup Atom to develop chips for humanoid robots.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "robotics",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-17",
-   "url": "https://aigregator.news/digests/2026-12-24.html#industry-amp-funding",
-   "external_url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-   "title": "SK Hynix plans $10 billion AI and semiconductor fund",
-   "content_text": "SK Hynix plans to invest 13.4 trillion won ($10 billion) in a new fund focused on AI and semiconductors.\n\nSources: Bloomberg https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-   "summary": "SK Hynix plans to invest 13.4 trillion won ($10 billion) in a new fund focused on AI and semiconductors.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "funding",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-18",
-   "url": "https://aigregator.news/digests/2026-12-24.html#industry-amp-funding",
-   "external_url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-   "title": "Wall Street buybacks reach $1.2 trillion amid AI spending boom",
-   "content_text": "Wall Street buybacks reached a record $1.2 trillion as chipmakers and hardware companies offset a decline in repurchases by Big Tech hyperscalers.\n\nSources: FT https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-   "summary": "Wall Street buybacks reached a record $1.2 trillion as chipmakers and hardware companies offset a decline in repurchases by Big Tech hyperscalers.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "funding",
-    "hardware"
-   ],
-   "_aigregator": {
-    "section": "funding",
-    "score": 10,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "FT",
-      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-19",
-   "url": "https://aigregator.news/digests/2026-12-24.html#tools-amp-demos",
-   "external_url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "title": "Anthropic updates OSS Scanner, reports 21,337 patched vulnerabilities",
-   "content_text": "Anthropic released an updated OSS Scanner and said open-source maintainers had patched 21,337 vulnerabilities reported through the opt-in tool since October 2026. It estimated that the scanner had sent 85,077 reports by December 15.\n\nSources: The Hacker News https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "summary": "Anthropic released an updated OSS Scanner and said open-source maintainers had patched 21,337 vulnerabilities reported through the opt-in tool since October 2026. It estimated that the scanner had sent 85,077 reports by December 15.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "code",
-    "safety"
-   ],
-   "_aigregator": {
-    "section": "tools",
-    "score": 8,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-20",
-   "url": "https://aigregator.news/digests/2026-12-24.html#open-source-amp-emerging",
-   "external_url": "https://github.com/erfanzar/inferrax",
-   "title": "Inferrax provides Rust and Metal inference on Apple Silicon",
-   "content_text": "Inferrax is a Rust and Metal 4.1 engine for LLM inference and serving on Apple Silicon; its project description claims it runs 95B-parameter mixture-of-experts models in about 23 GiB of RAM.\n\nSources: GitHub erfanzar/inferrax https://github.com/erfanzar/inferrax",
-   "summary": "Inferrax is a Rust and Metal 4.1 engine for LLM inference and serving on Apple Silicon; its project description claims it runs 95B-parameter mixture-of-experts models in about 23 GiB of RAM.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "inference",
-    "hardware",
-    "opensource"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 6,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "GitHub erfanzar/inferrax",
-      "url": "https://github.com/erfanzar/inferrax"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-21",
-   "url": "https://aigregator.news/digests/2026-12-24.html#open-source-amp-emerging",
-   "external_url": "https://github.com/zach0028/oxil",
-   "title": "Oxil provides Rust and Metal inference for LLMs and VLMs",
-   "content_text": "Oxil is a Rust and Direct Metal 4 inference engine for LLMs and VLMs on Apple Silicon, listing Qwen4 and Mistral 5 95B support.\n\nSources: GitHub zach0028/oxil https://github.com/zach0028/oxil",
-   "summary": "Oxil is a Rust and Direct Metal 4 inference engine for LLMs and VLMs on Apple Silicon, listing Qwen4 and Mistral 5 95B support.",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [
-    "inference",
-    "multimodal",
-    "opensource"
-   ],
-   "_aigregator": {
-    "section": "opensource",
-    "score": 6,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "GitHub zach0028/oxil",
-      "url": "https://github.com/zach0028/oxil"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-22",
-   "url": "https://aigregator.news/digests/2026-12-24.html#discourse",
-   "external_url": "https://bsky.app/profile/washingtonpost.com/post/3n5exhmcgy42g",
-   "title": "Washington Post discusses changes to Anthropic's technology description The Washington Post says Anthropic added dozens of references to \"super intelligence\" to its description of its technology as it moved toward going public.",
-   "content_text": "via @washingtonpost.com\n\nSources: bsky.app https://bsky.app/profile/washingtonpost.com/post/3n5exhmcgy42g",
-   "summary": "via @washingtonpost.com",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "bsky.app",
-      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5exhmcgy42g"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-23",
-   "url": "https://aigregator.news/digests/2026-12-24.html#discourse",
-   "external_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "title": "WIRED contributor responds to an AI-related New York Times story A WIRED contributor argues that a former student's deception for a New York Times story about AI missed the point.",
-   "content_text": "via HN\n\nSources: wired.com https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "summary": "via HN",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "wired.com",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-24",
-   "url": "https://aigregator.news/digests/2026-12-24.html#discourse",
-   "external_url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-   "title": "New York Times examines whether people are adopting chatbot language A New York Times Magazine article considers whether conversations with chatbots are changing how people speak.",
-   "content_text": "via HN\n\nSources: nytimes.com https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-   "summary": "via HN",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "nytimes.com",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-25",
-   "url": "https://aigregator.news/digests/2026-12-24.html#discourse",
-   "external_url": "https://news.ycombinator.com/item?id=51028081",
-   "title": "Developers discuss coping with agentic coding An Ask HN thread asks how developers are staying sane while using agentic coding tools.",
-   "content_text": "via HN\n\nSources: news.ycombinator.com https://news.ycombinator.com/item?id=51028081",
-   "summary": "via HN",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "news.ycombinator.com",
-      "url": "https://news.ycombinator.com/item?id=51028081"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-26",
-   "url": "https://aigregator.news/digests/2026-12-24.html#discourse",
-   "external_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-   "title": "The Atlantic reports concern after an Anthropic audit The Atlantic reports that auditors who examined Anthropic came away concerned.",
-   "content_text": "via HN\n\nSources: theatlantic.com https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-   "summary": "via HN",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "theatlantic.com",
-      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
-     }
-    ],
-    "edition": "2026-12-24"
-   }
-  },
-  {
-   "id": "https://aigregator.news/digests/2026-12-24.html#item-27",
-   "url": "https://aigregator.news/digests/2026-12-24.html#discourse",
-   "external_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "title": "Notebookcheck reports Claude 5.6 changes to JSON output guarantees Notebookcheck reports that Claude 5.6 removes guaranteed JSON outputs and charges for failed outputs.",
-   "content_text": "via HN\n\nSources: notebookcheck.net https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "summary": "via HN",
-   "date_published": "2026-12-24T14:00:00Z",
-   "tags": [],
-   "_aigregator": {
-    "section": "discourse",
-    "score": null,
-    "source_count": 1,
-    "sources": [
-     {
-      "name": "notebookcheck.net",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
-     }
-    ],
-    "edition": "2026-12-24"
    }
   }
  ]
